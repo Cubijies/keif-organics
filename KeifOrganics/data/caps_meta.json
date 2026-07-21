@@ -1,0 +1,224 @@
+[
+  {
+    "num": 1,
+    "title": "Bioquímica de Conservantes",
+    "vol": "I",
+    "loaded": true
+  },
+  {
+    "num": 2,
+    "title": "Bioquímica de Estabilizantes",
+    "vol": "I",
+    "loaded": true
+  },
+  {
+    "num": 3,
+    "title": "Bioquímica de Emulsionantes",
+    "vol": "I",
+    "loaded": true
+  },
+  {
+    "num": 4,
+    "title": "Sinergias y Antagonismos",
+    "vol": "I",
+    "loaded": true
+  },
+  {
+    "num": 5,
+    "title": "PCC y HACCP",
+    "vol": "I",
+    "loaded": true
+  },
+  {
+    "num": 6,
+    "title": "Introducción General",
+    "vol": "I",
+    "loaded": true
+  },
+  {
+    "num": 7,
+    "title": "POES",
+    "vol": "II",
+    "loaded": true
+  },
+  {
+    "num": 8,
+    "title": "ARCSA Ecuador",
+    "vol": "II",
+    "loaded": true
+  },
+  {
+    "num": 9,
+    "title": "INEN Ecuador",
+    "vol": "II",
+    "loaded": true
+  },
+  {
+    "num": 10,
+    "title": "Regulación Internacional",
+    "vol": "II",
+    "loaded": true
+  },
+  {
+    "num": 11,
+    "title": "Tablas de Dosificación",
+    "vol": "III",
+    "loaded": true
+  },
+  {
+    "num": 12,
+    "title": "Fichas Técnicas",
+    "vol": "III",
+    "loaded": true
+  },
+  {
+    "num": 13,
+    "title": "Métodos Analíticos",
+    "vol": "II – EXPANSIÓN TÉCNICA REGULATORIA Y VALIDACIÓN ANALÍTICA",
+    "loaded": true
+  },
+  {
+    "num": 14,
+    "title": "BPM",
+    "vol": "II – EXPANSIÓN TÉCNICA REGULATORIA Y VALIDACIÓN ANALÍTICA",
+    "loaded": true
+  },
+  {
+    "num": 15,
+    "title": "Vida Útil",
+    "vol": "II – EXPANSIÓN TÉCNICA REGULATORIA Y VALIDACIÓN ANALÍTICA",
+    "loaded": true
+  },
+  {
+    "num": 16,
+    "title": "Análisis Económico",
+    "vol": "II – EXPANSIÓN TÉCNICA REGULATORIA Y VALIDACIÓN ANALÍTICA",
+    "loaded": true
+  },
+  {
+    "num": 17,
+    "title": "Manual de Formulación",
+    "vol": "II – EXPANSIÓN TÉCNICA REGULATORIA Y VALIDACIÓN ANALÍTICA",
+    "loaded": true
+  },
+  {
+    "num": 18,
+    "title": "Almacenamiento y Trazabilidad",
+    "vol": "II – EXPANSIÓN TÉCNICA REGULATORIA Y VALIDACIÓN ANALÍTICA",
+    "loaded": true
+  },
+  {
+    "num": 19,
+    "title": "Interacciones Aditivo-Proceso",
+    "vol": "II – EXPANSIÓN TÉCNICA REGULATORIA Y VALIDACIÓN ANALÍTICA",
+    "loaded": true
+  },
+  {
+    "num": 20,
+    "title": "Toxicología",
+    "vol": "IV",
+    "loaded": true
+  },
+  {
+    "num": 21,
+    "title": "HACCP Detallado",
+    "vol": "IV",
+    "loaded": true
+  },
+  {
+    "num": 22,
+    "title": "Análisis Sensorial",
+    "vol": "IV",
+    "loaded": true
+  },
+  {
+    "num": 23,
+    "title": "Innovación y Futuro",
+    "vol": "IV",
+    "loaded": true
+  },
+  {
+    "num": 24,
+    "title": "Aditivos en Leche",
+    "vol": "IV",
+    "loaded": true
+  },
+  {
+    "num": 25,
+    "title": "Aditivos en Fermentados",
+    "vol": "IV",
+    "loaded": true
+  },
+  {
+    "num": 26,
+    "title": "Aditivos en Quesos",
+    "vol": "IV",
+    "loaded": true
+  },
+  {
+    "num": 27,
+    "title": "Aditivos en Helados",
+    "vol": "IV",
+    "loaded": true
+  },
+  {
+    "num": 28,
+    "title": "Aditivos en Mantequilla",
+    "vol": "IV",
+    "loaded": true
+  },
+  {
+    "num": 29,
+    "title": "Aditivos en Otros Productos",
+    "vol": "IV",
+    "loaded": true
+  },
+  {
+    "num": 30,
+    "title": "Aditivos Naturales",
+    "vol": "V",
+    "loaded": true
+  },
+  {
+    "num": 31,
+    "title": "Ingredientes Emergentes",
+    "vol": "V",
+    "loaded": true
+  },
+  {
+    "num": 32,
+    "title": "Bioquímico Complementario",
+    "vol": "VI",
+    "loaded": true
+  },
+  {
+    "num": 33,
+    "title": "Formatos y Registros",
+    "vol": "VI",
+    "loaded": true
+  },
+  {
+    "num": 34,
+    "title": "Atlas de Compatibilidad",
+    "vol": "VI",
+    "loaded": true
+  },
+  {
+    "num": 35,
+    "title": "Glosario",
+    "vol": "VI",
+    "loaded": true
+  },
+  {
+    "num": 36,
+    "title": "Índice Alfabético",
+    "vol": "VI",
+    "loaded": true
+  },
+  {
+    "num": 37,
+    "title": "Bibliografía Consolidada",
+    "vol": "VI",
+    "loaded": true
+  }
+]

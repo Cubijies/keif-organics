@@ -1,0 +1,250 @@
+[
+  {
+    "aditivo": "Sorbato de Potasio",
+    "codigo_e": "E202",
+    "categoria": "Conservante",
+    "min_usd_kg": 6.5,
+    "promedio_usd_kg": 8.5,
+    "max_usd_kg": 11
+  },
+  {
+    "aditivo": "Benzoato de Sodio",
+    "codigo_e": "E211",
+    "categoria": "Conservante",
+    "min_usd_kg": 3.5,
+    "promedio_usd_kg": 5,
+    "max_usd_kg": 7
+  },
+  {
+    "aditivo": "Natamicina",
+    "codigo_e": "E235",
+    "categoria": "Conservante",
+    "min_usd_kg": 180,
+    "promedio_usd_kg": 220,
+    "max_usd_kg": 280
+  },
+  {
+    "aditivo": "Nisina",
+    "codigo_e": "E234",
+    "categoria": "Conservante",
+    "min_usd_kg": 90,
+    "promedio_usd_kg": 110,
+    "max_usd_kg": 140
+  },
+  {
+    "aditivo": "Pectina HM",
+    "codigo_e": "E440",
+    "categoria": "Estabilizante",
+    "min_usd_kg": 9,
+    "promedio_usd_kg": 12,
+    "max_usd_kg": 16
+  },
+  {
+    "aditivo": "Pectina LM",
+    "codigo_e": "E440",
+    "categoria": "Estabilizante",
+    "min_usd_kg": 10,
+    "promedio_usd_kg": 13,
+    "max_usd_kg": 17
+  },
+  {
+    "aditivo": "Pectina",
+    "codigo_e": "E440",
+    "categoria": "Estabilizante",
+    "min_usd_kg": 9,
+    "promedio_usd_kg": 12,
+    "max_usd_kg": 16
+  },
+  {
+    "aditivo": "Carragenina",
+    "codigo_e": "E407",
+    "categoria": "Estabilizante",
+    "min_usd_kg": 12,
+    "promedio_usd_kg": 15,
+    "max_usd_kg": 20
+  },
+  {
+    "aditivo": "Goma Guar",
+    "codigo_e": "E412",
+    "categoria": "Estabilizante",
+    "min_usd_kg": 7,
+    "promedio_usd_kg": 9.5,
+    "max_usd_kg": 13
+  },
+  {
+    "aditivo": "Goma Xantana",
+    "codigo_e": "E415",
+    "categoria": "Estabilizante",
+    "min_usd_kg": 12,
+    "promedio_usd_kg": 16,
+    "max_usd_kg": 22
+  },
+  {
+    "aditivo": "Lecitina de Soja",
+    "codigo_e": "E322",
+    "categoria": "Emulsionante",
+    "min_usd_kg": 7,
+    "promedio_usd_kg": 10,
+    "max_usd_kg": 14
+  },
+  {
+    "aditivo": "Lecitina",
+    "codigo_e": "E322",
+    "categoria": "Emulsionante",
+    "min_usd_kg": 7,
+    "promedio_usd_kg": 10,
+    "max_usd_kg": 14
+  },
+  {
+    "aditivo": "Mono-Digliceridos",
+    "codigo_e": "E471",
+    "categoria": "Emulsionante",
+    "min_usd_kg": 5,
+    "promedio_usd_kg": 7,
+    "max_usd_kg": 10
+  },
+  {
+    "aditivo": "Polisorbato 80",
+    "codigo_e": "E433",
+    "categoria": "Emulsionante",
+    "min_usd_kg": 14,
+    "promedio_usd_kg": 18,
+    "max_usd_kg": 24
+  },
+  {
+    "aditivo": "Acido Citrico",
+    "codigo_e": "E330",
+    "categoria": "Acidulante",
+    "min_usd_kg": 2.5,
+    "promedio_usd_kg": 3.5,
+    "max_usd_kg": 5
+  },
+  {
+    "aditivo": "Acido Lactico",
+    "codigo_e": "E270",
+    "categoria": "Acidulante",
+    "min_usd_kg": 4,
+    "promedio_usd_kg": 5.5,
+    "max_usd_kg": 7.5
+  },
+  {
+    "aditivo": "GDL",
+    "codigo_e": "E575",
+    "categoria": "Acidulante",
+    "min_usd_kg": 10,
+    "promedio_usd_kg": 13,
+    "max_usd_kg": 17
+  },
+  {
+    "aditivo": "Acido Ascorbico",
+    "codigo_e": "E300",
+    "categoria": "Antioxidante",
+    "min_usd_kg": 8,
+    "promedio_usd_kg": 11,
+    "max_usd_kg": 15
+  },
+  {
+    "aditivo": "Ascorbato de Sodio",
+    "codigo_e": "E301",
+    "categoria": "Antioxidante",
+    "min_usd_kg": 9,
+    "promedio_usd_kg": 12,
+    "max_usd_kg": 16
+  },
+  {
+    "aditivo": "Tocoferol",
+    "codigo_e": "E306",
+    "categoria": "Antioxidante",
+    "min_usd_kg": 35,
+    "promedio_usd_kg": 45,
+    "max_usd_kg": 60
+  },
+  {
+    "aditivo": "Annatto",
+    "codigo_e": "E160b",
+    "categoria": "Colorante",
+    "min_usd_kg": 90,
+    "promedio_usd_kg": 120,
+    "max_usd_kg": 160
+  },
+  {
+    "aditivo": "Carotenos",
+    "codigo_e": "E160a",
+    "categoria": "Colorante",
+    "min_usd_kg": 70,
+    "promedio_usd_kg": 95,
+    "max_usd_kg": 130
+  },
+  {
+    "aditivo": "Curcuma",
+    "codigo_e": "E100",
+    "categoria": "Colorante",
+    "min_usd_kg": 40,
+    "promedio_usd_kg": 55,
+    "max_usd_kg": 75
+  },
+  {
+    "aditivo": "Caramelo",
+    "codigo_e": "E150d",
+    "categoria": "Colorante",
+    "min_usd_kg": 6,
+    "promedio_usd_kg": 8,
+    "max_usd_kg": 11
+  },
+  {
+    "aditivo": "Aspartamo",
+    "codigo_e": "E951",
+    "categoria": "Edulcorante",
+    "min_usd_kg": 100,
+    "promedio_usd_kg": 130,
+    "max_usd_kg": 170
+  },
+  {
+    "aditivo": "Sucralosa",
+    "codigo_e": "E955",
+    "categoria": "Edulcorante",
+    "min_usd_kg": 140,
+    "promedio_usd_kg": 180,
+    "max_usd_kg": 230
+  },
+  {
+    "aditivo": "Acesulfame K",
+    "codigo_e": "E950",
+    "categoria": "Edulcorante",
+    "min_usd_kg": 60,
+    "promedio_usd_kg": 80,
+    "max_usd_kg": 110
+  },
+  {
+    "aditivo": "Citrato de Sodio",
+    "codigo_e": "E331",
+    "categoria": "Sal Fundente",
+    "min_usd_kg": 3,
+    "promedio_usd_kg": 4.5,
+    "max_usd_kg": 6.5
+  },
+  {
+    "aditivo": "Polifosfato de Sodio",
+    "codigo_e": "E452",
+    "categoria": "Sal Fundente",
+    "min_usd_kg": 4.5,
+    "promedio_usd_kg": 6,
+    "max_usd_kg": 8.5
+  },
+  {
+    "aditivo": "Aroma Fresa",
+    "codigo_e": "N/A",
+    "categoria": "Saborizante",
+    "min_usd_kg": 18,
+    "promedio_usd_kg": 25,
+    "max_usd_kg": 35
+  },
+  {
+    "aditivo": "Sal (NaCl)",
+    "codigo_e": "N/A",
+    "categoria": "Saborizante",
+    "min_usd_kg": 0.3,
+    "promedio_usd_kg": 0.5,
+    "max_usd_kg": 0.8
+  }
+]

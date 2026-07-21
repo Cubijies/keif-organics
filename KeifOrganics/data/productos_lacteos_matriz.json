@@ -1,0 +1,221 @@
+{
+  "yogur_natural_entero": {
+    "nombre": "Yogur natural entero",
+    "categoria_mercosur": "01.2.1",
+    "categoria_ue": "01.4",
+    "fda_standard": "§131.200",
+    "inen": "2395",
+    "composicion_objetivo": {
+      "grasa_pct": ">=3.0",
+      "MSNF_pct": ">=8.5",
+      "proteina_pct": ">=3.2",
+      "acidez_D_pct": "0.7-1.0",
+      "pH": "4.0-4.5"
+    },
+    "parametros_objetivo": {
+      "viscosidad_mPa_s_20C": "30-40",
+      "sinéresis_7d_pct": "<2"
+    },
+    "cultivos_tipicos": [
+      {
+        "especie": "S. thermophilus",
+        "rol": "ácido + EPS"
+      },
+      {
+        "especie": "L. bulgaricus",
+        "rol": "ácido + aroma"
+      }
+    ],
+    "estabilizantes_recomendados": [
+      {
+        "aditivo": "E412",
+        "dosis_pct": "0.2-0.4",
+        "rol": "espesante"
+      },
+      {
+        "aditivo": "E410",
+        "dosis_pct": "0.1-0.2",
+        "rol": "sinergia"
+      },
+      {
+        "aditivo": "E415",
+        "dosis_pct": "0.02-0.05",
+        "rol": "estructura"
+      }
+    ],
+    "estabilizantes_evitar": [
+      {
+        "aditivo": "E407",
+        "motivo": "textura gelatinosa"
+      }
+    ],
+    "problemas_frecuentes": [
+      "yogur_liquido",
+      "sinéresis_alta_yogur",
+      "sabor_amargo_excesivo"
+    ]
+  },
+  "yogur_fresa_entero": {
+    "nombre": "Yogur de fresa entero",
+    "categoria_mercosur": "01.2.2",
+    "categoria_ue": "01.4",
+    "fda_standard": "§131.200",
+    "inen": "2395",
+    "composicion_objetivo": {
+      "grasa_pct": ">=3.0",
+      "MSNF_pct": ">=8.5",
+      "azucar_pct": "8-12",
+      "pH": "4.0-4.5"
+    },
+    "parametros_objetivo": {
+      "viscosidad_mPa_s_20C": "30-40",
+      "sinéresis_24h_pct": "<2.5",
+      "color_L_a_b": "L>70, a>16, b>10"
+    },
+    "cultivos_tipicos": [
+      {
+        "especie": "S. thermophilus"
+      },
+      {
+        "especie": "L. bulgaricus"
+      }
+    ],
+    "estabilizantes_recomendados": [
+      {
+        "aditivo": "E412",
+        "dosis_pct": "0.3"
+      },
+      {
+        "aditivo": "E415",
+        "dosis_pct": "0.05"
+      },
+      {
+        "aditivo": "E410",
+        "dosis_pct": "0.15"
+      }
+    ],
+    "colorantes_recomendados": [
+      {
+        "aditivo": "E120",
+        "dosis_pct": "0.0125"
+      },
+      {
+        "aditivo": "E162",
+        "dosis_pct": "quantum satis"
+      }
+    ],
+    "problemas_frecuentes": [
+      "yogur_liquido",
+      "sinéresis_alta_yogur",
+      "separacion_fruta"
+    ]
+  },
+  "queso_fresco": {
+    "nombre": "Queso fresco",
+    "categoria_mercosur": "01.3.1",
+    "categoria_ue": "01.7.1",
+    "fda_standard": "§133",
+    "inen": "62",
+    "composicion_objetivo": {
+      "grasa_pct_x_ms": "40-50",
+      "humedad_pct": "55-65",
+      "sal_pct": "1.0-1.5",
+      "pH": "5.0-5.5"
+    },
+    "parametros_objetivo": {
+      "textura_TPA_dureza_N": "8-15",
+      "rendimiento_kg_leche": "10-12"
+    },
+    "cultivos_tipicos": [
+      {
+        "especie": "L. lactis mesófilo"
+      },
+      {
+        "especie": "cuajo"
+      }
+    ],
+    "conservantes_recomendados": [
+      {
+        "aditivo": "E202",
+        "dosis_pct": "0.15"
+      },
+      {
+        "aditivo": "E234",
+        "dosis_pct": "0.00125"
+      }
+    ],
+    "problemas_frecuentes": [
+      "queso_amargo",
+      "humedad_alta"
+    ]
+  },
+  "queso_fundido": {
+    "nombre": "Queso fundido/procesado",
+    "categoria_mercosur": "01.3.4",
+    "categoria_ue": "01.7.5",
+    "fda_standard": "§133.169",
+    "inen": "63",
+    "composicion_objetivo": {
+      "grasa_pct_x_ms": ">=45",
+      "humedad_pct": "40-50",
+      "sal_pct": "1.5-2.5",
+      "pH": "5.4-5.8"
+    },
+    "parametros_objetivo": {
+      "untuosidad_mm_esparcimiento": "40-60",
+      "separacion_grasa": "ninguna"
+    },
+    "sales_fundentes_recomendadas": [
+      {
+        "aditivo": "E331(iii)",
+        "dosis_pct": "1.8"
+      },
+      {
+        "aditivo": "E339(ii)",
+        "dosis_pct": "1.2"
+      }
+    ],
+    "conservantes_recomendados": [
+      {
+        "aditivo": "E202",
+        "dosis_pct": "0.1"
+      }
+    ],
+    "problemas_frecuentes": [
+      "queso_fundido_aceita"
+    ]
+  },
+  "manjar_leche": {
+    "nombre": "Manjar de leche",
+    "categoria_mercosur": "17",
+    "categoria_ue": "17",
+    "fda_standard": "N/A",
+    "inen": "693",
+    "composicion_objetivo": {
+      "grasa_pct": ">=6",
+      "Brix": "65-70",
+      "humedad_pct": "25-30",
+      "pH": "6.0-6.5"
+    },
+    "parametros_objetivo": {
+      "viscosidad_cPs_20C": "30000-50000",
+      "cristalizacion_lactosa": "ninguna",
+      "color": "caramelo oscuro"
+    },
+    "ingredientes_basicos": {
+      "leche": "60%",
+      "azucar": "20%",
+      "glucosa": "5%",
+      "bicarbonato": "0.1%"
+    },
+    "anticristalizantes_recomendados": [
+      {
+        "aditivo": "glicerol",
+        "dosis_pct": "1-2"
+      }
+    ],
+    "problemas_frecuentes": [
+      "manjar_cristalizacion"
+    ]
+  }
+}

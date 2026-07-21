@@ -1,0 +1,142 @@
+[
+  {
+    "codigo": "01",
+    "denominacion": "Productos lácteos y sucedáneos"
+  },
+  {
+    "codigo": "01.1",
+    "denominacion": "Leche pasteurizada y esterilizada sin aromatizar (incluida UHT)"
+  },
+  {
+    "codigo": "01.2",
+    "denominacion": "Productos lácteos fermentados sin aromatizar"
+  },
+  {
+    "codigo": "01.3",
+    "denominacion": "Productos lácteos fermentados sin aromatizar tratados térmicamente post-fermentación"
+  },
+  {
+    "codigo": "01.4",
+    "denominacion": "Productos lácteos fermentados aromatizados"
+  },
+  {
+    "codigo": "01.5",
+    "denominacion": "Leche deshidratada"
+  },
+  {
+    "codigo": "01.6",
+    "denominacion": "Nata y nata en polvo"
+  },
+  {
+    "codigo": "01.6.1",
+    "denominacion": "Nata pasteurizada sin aromatizar"
+  },
+  {
+    "codigo": "01.6.2",
+    "denominacion": "Productos lácteos fermentados <20% grasa"
+  },
+  {
+    "codigo": "01.6.3",
+    "denominacion": "Otras natas"
+  },
+  {
+    "codigo": "01.7",
+    "denominacion": "Queso y productos derivados"
+  },
+  {
+    "codigo": "01.7.1",
+    "denominacion": "Queso fresco"
+  },
+  {
+    "codigo": "01.7.2",
+    "denominacion": "Queso curado"
+  },
+  {
+    "codigo": "01.7.3",
+    "denominacion": "Corteza comestible de queso"
+  },
+  {
+    "codigo": "01.7.4",
+    "denominacion": "Requesón"
+  },
+  {
+    "codigo": "01.7.5",
+    "denominacion": "Queso fundido"
+  },
+  {
+    "codigo": "01.7.6",
+    "denominacion": "Productos a base de queso"
+  },
+  {
+    "codigo": "01.8",
+    "denominacion": "Sucedáneos de productos lácteos"
+  },
+  {
+    "codigo": "02",
+    "denominacion": "Grasas, aceites y emulsiones"
+  },
+  {
+    "codigo": "02.2.1",
+    "denominacion": "Mantequilla, mantequilla concentrada, grasa láctea anhidra"
+  },
+  {
+    "codigo": "03",
+    "denominacion": "Helados"
+  },
+  {
+    "codigo": "04",
+    "denominacion": "Frutas y hortalizas"
+  },
+  {
+    "codigo": "05",
+    "denominacion": "Productos de confitería"
+  },
+  {
+    "codigo": "06",
+    "denominacion": "Cereales y productos a base de cereales"
+  },
+  {
+    "codigo": "07",
+    "denominacion": "Panadería y repostería"
+  },
+  {
+    "codigo": "08",
+    "denominacion": "Carne"
+  },
+  {
+    "codigo": "09",
+    "denominacion": "Pescado"
+  },
+  {
+    "codigo": "10",
+    "denominacion": "Huevos"
+  },
+  {
+    "codigo": "11",
+    "denominacion": "Azúcares y jarabes"
+  },
+  {
+    "codigo": "12",
+    "denominacion": "Sales, especias, sopas, salsas"
+  },
+  {
+    "codigo": "13",
+    "denominacion": "Alimentos dietéticos"
+  },
+  {
+    "codigo": "14",
+    "denominacion": "Bebidas"
+  },
+  {
+    "codigo": "15",
+    "denominacion": "Aperitivos"
+  },
+  {
+    "codigo": "16",
+    "denominacion": "Preparados alimenticios"
+  },
+  {
+    "codigo": "17",
+    "denominacion": "Suplementos"
+  }
+]

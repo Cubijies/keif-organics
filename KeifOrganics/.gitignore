@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# OS files
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temp files
+*.tmp
+*.bak
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Don't ignore download/ (contains manual operativo)
+!download/

@@ -1,0 +1,207 @@
+[
+  {
+    "id": "sin_001",
+    "aditivoA": "E407",
+    "aditivoB": "E410",
+    "tipo": "SINERGIA",
+    "intensidad": 0.92,
+    "ratioOptimo": "1:1",
+    "explicacion": "Carragenina + Goma algarrobo forman gel elástico sinérgico. La carragenina aporta estructura, el algarrobo aporta elasticidad.",
+    "aplicaciones": [
+      "Yogur",
+      "Helado",
+      "Postres"
+    ],
+    "fuente": "Sworn 2009"
+  },
+  {
+    "id": "sin_002",
+    "aditivoA": "E415",
+    "aditivoB": "E410",
+    "tipo": "SINERGIA",
+    "intensidad": 0.88,
+    "ratioOptimo": "1:3",
+    "explicacion": "Xantana + Algarrobo (1:3) genera gel termorreversible muy estable en lácteos.",
+    "aplicaciones": [
+      "Yogur",
+      "Queso crema"
+    ],
+    "fuente": "Sworn 2009 DOI:10.1016/j.foodhyd.2009.03.006"
+  },
+  {
+    "id": "sin_003",
+    "aditivoA": "E412",
+    "aditivoB": "E415",
+    "tipo": "SINERGIA",
+    "intensidad": 0.75,
+    "ratioOptimo": "4:1",
+    "explicacion": "Guar + Xantana produce sinergia viscosizante importante en yogur bebible.",
+    "aplicaciones": [
+      "Yogur bebible",
+      "Leche saborizada"
+    ],
+    "fuente": "Tamime & Robinson 2007"
+  },
+  {
+    "id": "sin_004",
+    "aditivoA": "E960",
+    "aditivoB": "E955",
+    "tipo": "SINERGIA",
+    "intensidad": 0.85,
+    "ratioOptimo": "60:40",
+    "explicacion": "Stevia + Sucralosa (60:40) enmascara amargor residual de stevia y mejora perfil sensorial.",
+    "aplicaciones": [
+      "Yogur light",
+      "Manjar light",
+      "Leche saborizada"
+    ],
+    "fuente": "Porto Nunes 2015",
+    "ahorro_costo_pct": 42
+  },
+  {
+    "id": "sin_005",
+    "aditivoA": "E960",
+    "aditivoB": "E950",
+    "tipo": "SINERGIA",
+    "intensidad": 0.8,
+    "ratioOptimo": "70:30",
+    "explicacion": "Stevia + Acesulfamo K sinergia edulcorante, reduce dosis total.",
+    "aplicaciones": [
+      "Yogur light"
+    ],
+    "fuente": "Caro 2017"
+  },
+  {
+    "id": "sin_006",
+    "aditivoA": "E331(iii)",
+    "aditivoB": "E339(ii)",
+    "tipo": "SINERGIA",
+    "intensidad": 0.9,
+    "ratioOptimo": "60:40",
+    "explicacion": "Citrato trisódico + Fosfato disódico (60:40) en queso fundido da mejor untuosidad.",
+    "aplicaciones": [
+      "Queso fundido",
+      "Queso procesado"
+    ],
+    "fuente": "Guinee 2011"
+  },
+  {
+    "id": "sin_007",
+    "aditivoA": "E202",
+    "aditivoB": "E211",
+    "tipo": "SINERGIA",
+    "intensidad": 0.78,
+    "ratioOptimo": "7:3",
+    "explicacion": "Sorbato + Benzoato cobertura antimicrobiana más amplia (hongos + bacterias).",
+    "aplicaciones": [
+      "Yogur con fruta",
+      "Queso"
+    ],
+    "fuente": "Davidson 2005"
+  },
+  {
+    "id": "sin_008",
+    "aditivoA": "E300",
+    "aditivoB": "E307a",
+    "tipo": "SINERGIA",
+    "intensidad": 0.82,
+    "ratioOptimo": "3:1",
+    "explicacion": "Ascorbato + Tocoferol sinergia antioxidante agua+aceite en lácteos con grasa.",
+    "aplicaciones": [
+      "Leche UHT",
+      "Crema"
+    ],
+    "fuente": "Pokorny 2007"
+  },
+  {
+    "id": "sin_009",
+    "aditivoA": "E407",
+    "aditivoB": "E466",
+    "tipo": "SINERGIA",
+    "intensidad": 0.7,
+    "ratioOptimo": "1:1",
+    "explicacion": "Carragenina + CMC reduce sinéresis en yogur post-pasteurización.",
+    "aplicaciones": [
+      "Yogur post-pasteurizado"
+    ],
+    "fuente": "Sodini 2004"
+  },
+  {
+    "id": "sin_010",
+    "aditivoA": "E440",
+    "aditivoB": "E407",
+    "tipo": "SINERGIA",
+    "intensidad": 0.75,
+    "ratioOptimo": "2:1",
+    "explicacion": "Pectina + Carragenina estabiliza yogur bebible a pH bajo.",
+    "aplicaciones": [
+      "Yogur bebible"
+    ],
+    "fuente": "Tamime 2007"
+  },
+  {
+    "id": "ant_001",
+    "aditivoA": "E412",
+    "aditivoB": "E330",
+    "tipo": "ANTAGONISMO",
+    "intensidad": -0.65,
+    "ratioOptimo": "N/A",
+    "explicacion": "Exceso de ácido cítrico puede hidrolizar goma guar en almacenamiento prolongado, perdiendo viscosidad.",
+    "aplicaciones": [
+      "Yogur ácido"
+    ],
+    "fuente": "Imeson 2011"
+  },
+  {
+    "id": "ant_002",
+    "aditivoA": "E407",
+    "aditivoB": "E412",
+    "tipo": "ANTAGONISMO",
+    "intensidad": -0.45,
+    "ratioOptimo": "N/A",
+    "explicacion": "Guar puede competir con carragenina por agua, reduciendo fuerza de gel si dosis altas.",
+    "aplicaciones": [
+      "Postres lácteos"
+    ],
+    "fuente": "Sworn 2009"
+  },
+  {
+    "id": "ant_003",
+    "aditivoA": "E960",
+    "aditivoB": "E952",
+    "tipo": "ANTAGONISMO",
+    "intensidad": -0.55,
+    "ratioOptimo": "N/A",
+    "explicacion": "Stevia + Ciclamato genera perfil sensorial desbalanceado (amargo + metálico).",
+    "aplicaciones": [
+      "Yogur light"
+    ],
+    "fuente": "Caro 2017"
+  },
+  {
+    "id": "ant_004",
+    "aditivoA": "E171",
+    "aditivoB": "E100(i)",
+    "tipo": "ANTAGONISMO",
+    "intensidad": -0.3,
+    "ratioOptimo": "N/A",
+    "explicacion": "TiO2 (blanco) enmascara color de curcumina. Usar solo uno u otro.",
+    "aplicaciones": [
+      "Yogur coloreado"
+    ],
+    "fuente": "Saferstein 2018"
+  },
+  {
+    "id": "ant_005",
+    "aditivoA": "E412",
+    "aditivoB": "E412",
+    "tipo": "ANTAGONISMO_CONSIGO_MISMO",
+    "intensidad": -0.85,
+    "ratioOptimo": "max 0.5%",
+    "explicacion": "Goma guar >0.5% produce textura mocosa, sinéresis aumentada y mouthfeel pesado. Competencia con caseína por agua.",
+    "aplicaciones": [
+      "Yogur"
+    ],
+    "fuente": "Tamime 2007"
+  }
+]

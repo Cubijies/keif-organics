@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Fondo -->
+  <rect width="512" height="512" rx="100" fill="#2C5F8E"/>
+  <!-- Círculo ámbar con iniciales PA -->
+  <circle cx="256" cy="256" r="160" fill="#B07820"/>
+  <text x="256" y="320" text-anchor="middle" font-family="Lora, Georgia, serif" font-size="180" font-weight="700" fill="#2C5F8E" letter-spacing="-8">PA</text>
+  <!-- Pequeño acento verde lácteo -->
+  <circle cx="400" cy="120" r="20" fill="#5B9C7A"/>
+</svg>

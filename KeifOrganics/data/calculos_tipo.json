@@ -1,0 +1,232 @@
+[
+  {
+    "id": 1,
+    "nombre": "Cálculo de dosificación por porcentaje de producto",
+    "tipo": "dosificación",
+    "formula": "Cantidad_aditivo = Peso_producto × Dosis_recomendada / 100",
+    "variables": {
+      "Peso_producto": "Masa del producto en kg o g",
+      "Dosis_recomendada": "Porcentaje recomendado del aditivo (% w/w)"
+    },
+    "unidades": {
+      "resultado": "kg o g de aditivo",
+      "dosis": "% w/w"
+    },
+    "ejemplo": "Para 1000 kg de yogur con sorbato de potasio al 0.15%: 1000 × 0.15 / 100 = 1.5 kg de sorbato de potasio"
+  },
+  {
+    "id": 2,
+    "nombre": "Cálculo de dosificación por g/kg",
+    "tipo": "dosificación",
+    "formula": "Cantidad_aditivo = Peso_producto × Dosis_g_por_kg / 1000",
+    "variables": {
+      "Peso_producto": "Masa del producto en kg",
+      "Dosis_g_por_kg": "Dosis en gramos por kilogramo"
+    },
+    "unidades": {
+      "resultado": "g de aditivo",
+      "dosis": "g/kg"
+    },
+    "ejemplo": "Para 500 kg de queso con nisina 0.005 g/kg: 500 × 0.005 = 2.5 g de nisina"
+  },
+  {
+    "id": 3,
+    "nombre": "Cálculo de dilución de solución madre",
+    "tipo": "dilución",
+    "formula": "V1 × C1 = V2 × C2 → V1 = (V2 × C2) / C1",
+    "variables": {
+      "V1": "Volumen de solución madre requerido (mL)",
+      "C1": "Concentración de solución madre (%)",
+      "V2": "Volumen final deseado (mL)",
+      "C2": "Concentración final deseada (%)"
+    },
+    "unidades": {
+      "resultado": "mL de solución madre",
+      "concentraciones": "% w/v"
+    },
+    "ejemplo": "Para preparar 2000 mL de solución al 0.5% a partir de solución madre al 20%: V1 = (2000 × 0.5) / 20 = 50 mL"
+  },
+  {
+    "id": 4,
+    "nombre": "Cálculo de Ingesta Diaria Aceptable (IDA)",
+    "tipo": "IDA",
+    "formula": "Ingesta_diaria_aditivo = Consumo_alimento × Concentración_aditivo",
+    "variables": {
+      "Consumo_alimento": "Consumo diario del alimento (kg/día)",
+      "Concentración_aditivo": "Concentración de aditivo en alimento (mg/kg)"
+    },
+    "unidades": {
+      "resultado": "mg/día",
+      "comparacion": "mg/kg peso corporal/día"
+    },
+    "ejemplo": "Consumo de 0.3 kg/día de yogur con sorbato 1500 mg/kg: 0.3 × 1500 = 450 mg/día. IDA sorbato (25 mg/kg pc) para persona 70 kg = 1750 mg/día. Verificación: 450 < 1750 ✓"
+  },
+  {
+    "id": 5,
+    "nombre": "Cálculo de dilución en serie",
+    "tipo": "dilución",
+    "formula": "DF_total = DF1 × DF2 × ... × DFn",
+    "variables": {
+      "DF_total": "Factor de dilución total",
+      "DFn": "Factor de dilución de cada paso"
+    },
+    "unidades": {
+      "resultado": "adimensional"
+    },
+    "ejemplo": "Diluciones sucesivas 1:10 tres veces: DF = 10 × 10 × 10 = 1000. Concentración original 1000 ppm, concentración final = 1 ppm"
+  },
+  {
+    "id": 6,
+    "nombre": "Cálculo de mezcla de estabilizantes",
+    "tipo": "formulación",
+    "formula": "Σ (Peso_estabilizante_i × Proporción_i) = Peso_total × Dosis_total",
+    "variables": {
+      "Peso_estabilizante_i": "Cantidad de cada estabilizante (g)",
+      "Proporción_i": "Proporción de cada estabilizante en mezcla",
+      "Peso_total": "Masa del producto (kg)",
+      "Dosis_total": "Dosis total de mezcla (%)"
+    },
+    "unidades": {
+      "resultado": "g de cada estabilizante"
+    },
+    "ejemplo": "Para 1000 kg de helado con mezcla 0.2% total: carragenina 30%, guar 40%, LBG 30%. Carragenina = 1000 × 0.002 × 0.30 = 0.6 kg, Guar = 0.8 kg, LBG = 0.6 kg"
+  },
+  {
+    "id": 7,
+    "nombre": "Cálculo de consumo máximo (Teórico)",
+    "tipo": "IDA",
+    "formula": "C_max = (IDA × Peso_corporal) / Consumo_diario_alimento",
+    "variables": {
+      "IDA": "Ingesta Diaria Aceptable (mg/kg pc/día)",
+      "Peso_corporal": "Peso del consumidor (kg)",
+      "Consumo_diario_alimento": "Consumo diario del alimento (kg/día)"
+    },
+    "unidades": {
+      "resultado": "mg/kg de alimento"
+    },
+    "ejemplo": "IDA aspartamo 40 mg/kg pc, persona 60 kg, consume 0.5 kg yogur: C_max = (40 × 60) / 0.5 = 4800 mg/kg. Límite regulatorio: 1000 mg/kg. El regulador es más restrictivo."
+  },
+  {
+    "id": 8,
+    "nombre": "Cálculo de sobredosis de sales fundentes",
+    "tipo": "dosificación",
+    "formula": "P2O5_total = Σ (Cantidad_sal_i × %_P2O5_sal_i) / Peso_queso × 100",
+    "variables": {
+      "Cantidad_sal_i": "Cantidad de cada sal fundente (kg)",
+      "%_P2O5_sal_i": "Porcentaje de P2O5 en cada sal",
+      "Peso_queso": "Masa de queso (kg)"
+    },
+    "unidades": {
+      "resultado": "% P2O5 en producto final",
+      "limite": "máximo 4% P2O5"
+    },
+    "ejemplo": "Para 500 kg queso + 10 kg fosfato disódico (49% P2O5) + 5 kg trifosfato (58% P2O5): P2O5 = (10×0.49 + 5×0.58)/500×100 = (4.9+2.9)/500×100 = 1.56% P2O5"
+  },
+  {
+    "id": 9,
+    "nombre": "Cálculo de costos de aditivos",
+    "tipo": "costo",
+    "formula": "Costo_total = Σ (Cantidad_aditivo_i × Precio_unitario_i)",
+    "variables": {
+      "Cantidad_aditivo_i": "Cantidad de cada aditivo (kg)",
+      "Precio_unitario_i": "Precio por kg de cada aditivo (USD/kg)"
+    },
+    "unidades": {
+      "resultado": "USD",
+      "costo_unitario": "USD/kg de producto"
+    },
+    "ejemplo": "Para 1000 kg helado: carragenina 2 kg × 15 USD/kg = 30 USD; guar 1 kg × 8 USD/kg = 8 USD. Total = 38 USD. Costo unitario = 0.038 USD/kg"
+  },
+  {
+    "id": 10,
+    "nombre": "Cálculo de equivalencia de dulzor",
+    "tipo": "edulcorantes",
+    "formula": "Equivalente_sacarosa = Cantidad_edulcorante × Poder_edulcorante_relativo",
+    "variables": {
+      "Cantidad_edulcorante": "Cantidad de edulcorante (g o mg)",
+      "Poder_edulcorante_relativo": "Veces la dulzura de la sacarosa"
+    },
+    "unidades": {
+      "resultado": "g de sacarosa equivalente"
+    },
+    "ejemplo": "100 mg de sucralosa (600x) = 60 g de sacarosa equivalente. Para igual dulzor que 60 g azúcar: 100 mg sucralosa = 0.1 g"
+  },
+  {
+    "id": 11,
+    "nombre": "Cálculo de pH final tras adición de acidulante",
+    "tipo": "ácido-base",
+    "formula": "pH = pKa + log([A-]/[HA]) (Henderson-Hasselbalch)",
+    "variables": {
+      "pKa": "Constante de disociación del ácido",
+      "[A-]": "Concentración de base conjugada",
+      "[HA]": "Concentración de ácido"
+    },
+    "unidades": {
+      "resultado": "unidades de pH"
+    },
+    "ejemplo": "Ácido cítrico pKa1=3.13, leche con buffer [A-]/[HA] = 0.5. pH = 3.13 + log(0.5) = 3.13 - 0.30 = 2.83. En práctica requiere titulación empírica"
+  },
+  {
+    "id": 12,
+    "nombre": "Cálculo de solubilidad a temperatura de proceso",
+    "tipo": "solubilidad",
+    "formula": "S_T = S_ref × e^(ΔH/R × (1/T_ref - 1/T))",
+    "variables": {
+      "S_T": "Solubilidad a temperatura T",
+      "S_ref": "Solubilidad de referencia",
+      "ΔH": "Entalpía de disolución (J/mol)",
+      "R": "Constante gas ideal (8.314 J/mol·K)",
+      "T_ref": "Temperatura de referencia (K)",
+      "T": "Temperatura de proceso (K)"
+    },
+    "unidades": {
+      "resultado": "g/100mL"
+    },
+    "ejemplo": "Para sorbato de potasio (ΔH = 20 kJ/mol), S_ref = 58.2 g/100mL a 20°C (293K), a 60°C (333K): S_60 = 58.2 × e^(20000/8.314 × (1/293 - 1/333)) = 58.2 × e^0.985 = 154.9 g/100mL"
+  },
+  {
+    "id": 13,
+    "nombre": "Cálculo de cobertura superficial (tratamientos)",
+    "tipo": "dosificación",
+    "formula": "Dosis_superficial = Cantidad_aditivo / Área_superficie_producto",
+    "variables": {
+      "Cantidad_aditivo": "Cantidad aplicada en superficie (mg)",
+      "Área_superficie_producto": "Área tratada (dm²)"
+    },
+    "unidades": {
+      "resultado": "mg/dm²",
+      "limite_natamicina": "1 mg/dm² superficial, profundidad 2 mm"
+    },
+    "ejemplo": "Para queso de 50 cm² (5 dm²) con natamicina 2.5 mg: Dosis = 2.5/5 = 0.5 mg/dm². Límite Codex: 1 mg/dm² ✓"
+  },
+  {
+    "id": 14,
+    "nombre": "Cálculo de mezcla de buffer",
+    "tipo": "ácido-base",
+    "formula": "pH = pKa + log([sal]/[ácido])",
+    "variables": {
+      "pKa": "Constante de disociación del ácido",
+      "[sal]": "Concentración de la sal (ej: citrato)",
+      "[ácido]": "Concentración del ácido (ej: ácido cítrico)"
+    },
+    "unidades": {
+      "resultado": "unidades de pH"
+    },
+    "ejemplo": "Buffer ácido cítrico (pKa3 = 6.40) / citrato de sodio 1:1 en yogur: pH = 6.40 + log(1) = 6.40. Ajustando proporciones se obtiene pH 4.0-6.5"
+  },
+  {
+    "id": 15,
+    "nombre": "Cálculo de actividad de agua (aw) con aditivos",
+    "tipo": "conservación",
+    "formula": "aw_final = aw_inicial × (1 - Σ(moles_solutos/Σ(moles_solutos + moles_agua)))",
+    "variables": {
+      "aw_inicial": "Actividad de agua inicial",
+      "moles_solutos": "Moles de solutos (azúcar, sal, aditivos)",
+      "moles_agua": "Moles de agua"
+    },
+    "unidades": {
+      "resultado": "adimensional (0-1)"
+    },
+    "ejemplo": "Queso crema con aw_inicial 0.98, añadir sorbato 0.15% (15 g/kg, 0.1 mol/kg). Moles agua/kg = 1000/18 = 55.6 mol. aw_final = 0.98 × (1 - 0.1/(0.1+55.6)) = 0.98 × 0.998 = 0.978"
+  }
+]

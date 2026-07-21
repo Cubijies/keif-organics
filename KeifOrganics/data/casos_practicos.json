@@ -1,0 +1,346 @@
+[
+  {
+    "id": "EXCEL-01",
+    "titulo": "CASO 01  -  YOGUR BEBIBLE DE FRESA",
+    "tipo": "excel",
+    "categoria": "Formulación real",
+    "contenido": "# CASO 01  -  YOGUR BEBIBLE DE FRESA\n\n- **Volumen (L)**: 10000\n- **Rendimiento (%)**: 98\n- **Densidad (kg/L)**: 1.03\n- **Masa total (kg)**: 10300\n- **Masa real (kg)**: 10094\n## INGREDIENTES\n\n| Ingrediente | Cantidad | Unidad | Costo ($) |\n|---|---|---|---|\n| Leche entera | 8000 | L | 6400 |\n| Azucar | 1000 | kg | 800 |\n| Leche en polvo | 100 | kg | 80 |\n| TOTAL INGREDIENTES |  |  | 7280 |\n\n## ADITIVOS\n\n| Aditivo | Codigo E | Funcion | % sobre masa | Cantidad (kg) | Costo ($) |\n|---|---|---|---|---|---|\n| Pectina HM | E440 | Estabilizante | 0.002 | 20.19 | 242.26 |\n| Sorbato de Potasio | E202 | Conservante | 0.001 | 10.09 | 85.8 |\n| Carragenina | E407 | Estabilizante | 0.0003 | 3.03 | 45.42 |\n| Aroma Fresa | N/A | Aromatizante | 0.001 | 10.09 | 252.35 |\n| TOTAL ADITIVOS |  |  |  | 43.4 | 625.83 |\n| COSTO TOTAL DEL LOTE (Ingredientes + Aditivos) |  |  |  | 7905.83 |  |\n",
+    "fuente": "Sistema Aditivos Lacteos Excel - Casos Practicos"
+  },
+  {
+    "id": "EXCEL-02",
+    "titulo": "CASO 02  -  HELADO DE CHOCOLATE",
+    "tipo": "excel",
+    "categoria": "Formulación real",
+    "contenido": "# CASO 02  -  HELADO DE CHOCOLATE\n\n- **Volumen (L)**: 5000\n- **Rendimiento (%)**: 95\n- **Densidad (kg/L)**: 1.05\n- **Masa total (kg)**: 5250\n- **Masa real (kg)**: 4987.5\n## INGREDIENTES\n\n| Ingrediente | Cantidad | Unidad | Costo ($) |\n|---|---|---|---|\n| Leche entera | 3000 | L | 2400 |\n| Crema 35% | 800 | L | 640 |\n| Azucar | 600 | kg | 480 |\n| Cacao | 200 | kg | 160 |\n| TOTAL INGREDIENTES |  |  | 3680 |\n\n## ADITIVOS\n\n| Aditivo | Codigo E | Funcion | % sobre masa | Cantidad (kg) | Costo ($) |\n|---|---|---|---|---|---|\n| Goma Guar | E412 | Estabilizante | 0.002 | 9.97 | 94.76 |\n| Carragenina | E407 | Estabilizante | 0.0003 | 1.5 | 22.44 |\n| Mono-Digliceridos | E471 | Emulsionante | 0.002 | 9.97 | 69.83 |\n| Lecitina | E322 | Emulsionante | 0.0015 | 7.48 | 74.81 |\n| TOTAL ADITIVOS |  |  |  | 28.93 | 261.84 |\n| COSTO TOTAL DEL LOTE (Ingredientes + Aditivos) |  |  |  | 3941.84 |  |\n",
+    "fuente": "Sistema Aditivos Lacteos Excel - Casos Practicos"
+  },
+  {
+    "id": "EXCEL-03",
+    "titulo": "CASO 03  -  QUESO PROCESADO",
+    "tipo": "excel",
+    "categoria": "Formulación real",
+    "contenido": "# CASO 03  -  QUESO PROCESADO\n\n- **Volumen (L)**: 1000\n- **Rendimiento (%)**: 98.5\n- **Densidad (kg/L)**: 1\n- **Masa total (kg)**: 1000\n- **Masa real (kg)**: 985\n## INGREDIENTES\n\n| Ingrediente | Cantidad | Unidad | Costo ($) |\n|---|---|---|---|\n| Queso Cheddar | 400 | kg | 320 |\n| Queso Gouda | 300 | kg | 240 |\n| Queso Bajo Grasa | 200 | kg | 160 |\n| Agua | 50 | L | 40 |\n| TOTAL INGREDIENTES |  |  | 760 |\n\n## ADITIVOS\n\n| Aditivo | Codigo E | Funcion | % sobre masa | Cantidad (kg) | Costo ($) |\n|---|---|---|---|---|---|\n| Citrato de Sodio | E331 | Sal Fundente | 0.02 | 19.7 | 88.65 |\n| Polifosfato de Sodio | E452 | Sal Fundente | 0.018 | 17.73 | 106.38 |\n| Sorbato de Potasio | E202 | Conservante | 0.002 | 1.97 | 16.75 |\n| Annatto | E160b | Colorante | 0.0 | 0.0197 | 2.36 |\n| TOTAL ADITIVOS |  |  |  | 39.42 | 214.14 |\n| COSTO TOTAL DEL LOTE (Ingredientes + Aditivos) |  |  |  | 974.14 |  |\n",
+    "fuente": "Sistema Aditivos Lacteos Excel - Casos Practicos"
+  },
+  {
+    "id": "EXCEL-04",
+    "titulo": "CASO 04  -  BEBIDA LACTEA UHT",
+    "tipo": "excel",
+    "categoria": "Formulación real",
+    "contenido": "# CASO 04  -  BEBIDA LACTEA UHT\n\n- **Volumen (L)**: 50000\n- **Rendimiento (%)**: 99\n- **Densidad (kg/L)**: 1.04\n- **Masa total (kg)**: 52000\n- **Masa real (kg)**: 51480\n## INGREDIENTES\n\n| Ingrediente | Cantidad | Unidad | Costo ($) |\n|---|---|---|---|\n| Leche descremada | 40000 | L | 32000 |\n| Azucar | 3000 | kg | 2400 |\n| Cacao | 500 | kg | 400 |\n| Agua | 5000 | L | 4000 |\n| TOTAL INGREDIENTES |  |  | 38800 |\n\n## ADITIVOS\n\n| Aditivo | Codigo E | Funcion | % sobre masa | Cantidad (kg) | Costo ($) |\n|---|---|---|---|---|---|\n| Goma Guar | E412 | Estabilizante | 0.001 | 51.48 | 489.06 |\n| Pectina | E440 | Estabilizante | 0.0015 | 77.22 | 926.64 |\n| Sucralosa | E955 | Edulcorante | 0.0001 | 7.72 | 1389.96 |\n| Sorbato de Potasio | E202 | Conservante | 0.0005 | 25.74 | 218.79 |\n| TOTAL ADITIVOS |  |  |  | 162.16 | 3024.45 |\n| COSTO TOTAL DEL LOTE (Ingredientes + Aditivos) |  |  |  | 41824.45 |  |\n",
+    "fuente": "Sistema Aditivos Lacteos Excel - Casos Practicos"
+  },
+  {
+    "id": "EXCEL-05",
+    "titulo": "CASO 05  -  DULCE DE LECHE",
+    "tipo": "excel",
+    "categoria": "Formulación real",
+    "contenido": "# CASO 05  -  DULCE DE LECHE\n\n- **Volumen (L)**: 1000\n- **Rendimiento (%)**: 85\n- **Densidad (kg/L)**: 1.3\n- **Masa total (kg)**: 1300\n- **Masa real (kg)**: 1105\n## INGREDIENTES\n\n| Ingrediente | Cantidad | Unidad | Costo ($) |\n|---|---|---|---|\n| Leche entera | 800 | L | 640 |\n| Azucar | 350 | kg | 280 |\n| Glucosa | 50 | kg | 40 |\n| TOTAL INGREDIENTES |  |  | 960 |\n\n## ADITIVOS\n\n| Aditivo | Codigo E | Funcion | % sobre masa | Cantidad (kg) | Costo ($) |\n|---|---|---|---|---|---|\n| Sorbato de Potasio | E202 | Conservante | 0.001 | 1.1 | 9.39 |\n| Pectina | E440 | Estabilizante | 0.001 | 1.1 | 13.26 |\n| Acido Citrico | E330 | Acidulante | 0.0003 | 0.3315 | 1.16 |\n| TOTAL ADITIVOS |  |  |  | 2.54 | 23.81 |\n| COSTO TOTAL DEL LOTE (Ingredientes + Aditivos) |  |  |  | 983.81 |  |\n",
+    "fuente": "Sistema Aditivos Lacteos Excel - Casos Practicos"
+  },
+  {
+    "id": "EXCEL-06",
+    "titulo": "CASO 06  -  MANTEQUILLA CON SAL",
+    "tipo": "excel",
+    "categoria": "Formulación real",
+    "contenido": "# CASO 06  -  MANTEQUILLA CON SAL\n\n- **Volumen (L)**: 200\n- **Rendimiento (%)**: 80\n- **Densidad (kg/L)**: 0.91\n- **Masa total (kg)**: 182\n- **Masa real (kg)**: 145.6\n## INGREDIENTES\n\n| Ingrediente | Cantidad | Unidad | Costo ($) |\n|---|---|---|---|\n| Crema 40% | 450 | L | 360 |\n| Sal | 3 | kg | 2.4 |\n| TOTAL INGREDIENTES |  |  | 362.4 |\n\n## ADITIVOS\n\n| Aditivo | Codigo E | Funcion | % sobre masa | Cantidad (kg) | Costo ($) |\n|---|---|---|---|---|---|\n| Annatto | E160b | Colorante | 0.0 | 0.0029 | 0.3494 |\n| Tocoferol | E306 | Antioxidante | 0.0001 | 0.0116 | 0.5242 |\n| TOTAL ADITIVOS |  |  |  | 0.0146 | 0.8736 |\n| COSTO TOTAL DEL LOTE (Ingredientes + Aditivos) |  |  |  | 363.27 |  |\n",
+    "fuente": "Sistema Aditivos Lacteos Excel - Casos Practicos"
+  },
+  {
+    "id": "EXCEL-07",
+    "titulo": "CASO 07  -  FLAN / PUDDING",
+    "tipo": "excel",
+    "categoria": "Formulación real",
+    "contenido": "# CASO 07  -  FLAN / PUDDING\n\n- **Volumen (L)**: 300\n- **Rendimiento (%)**: 96\n- **Densidad (kg/L)**: 1.08\n- **Masa total (kg)**: 324\n- **Masa real (kg)**: 311.04\n## INGREDIENTES\n\n| Ingrediente | Cantidad | Unidad | Costo ($) |\n|---|---|---|---|\n| Leche entera | 250 | L | 200 |\n| Azucar | 40 | kg | 32 |\n| Huevos | 30 | kg | 24 |\n| TOTAL INGREDIENTES |  |  | 256 |\n\n## ADITIVOS\n\n| Aditivo | Codigo E | Funcion | % sobre masa | Cantidad (kg) | Costo ($) |\n|---|---|---|---|---|---|\n| Pectina | E440 | Gelificante | 0.005 | 1.56 | 18.66 |\n| Carragenina | E407 | Gelificante | 0.003 | 0.9331 | 14.0 |\n| Caramelo | E150d | Colorante | 0.0005 | 0.1555 | 1.24 |\n| TOTAL ADITIVOS |  |  |  | 2.64 | 33.9 |\n| COSTO TOTAL DEL LOTE (Ingredientes + Aditivos) |  |  |  | 289.9 |  |\n",
+    "fuente": "Sistema Aditivos Lacteos Excel - Casos Practicos"
+  },
+  {
+    "id": "EXCEL-08",
+    "titulo": "CASO 08  -  YOGUR GRIEGO",
+    "tipo": "excel",
+    "categoria": "Formulación real",
+    "contenido": "# CASO 08  -  YOGUR GRIEGO\n\n- **Volumen (L)**: 2000\n- **Rendimiento (%)**: 70\n- **Densidad (kg/L)**: 1.08\n- **Masa total (kg)**: 2160\n- **Masa real (kg)**: 1512\n## INGREDIENTES\n\n| Ingrediente | Cantidad | Unidad | Costo ($) |\n|---|---|---|---|\n| Leche entera | 1800 | L | 1440 |\n| Leche en polvo | 100 | kg | 80 |\n| Azucar | 150 | kg | 120 |\n| TOTAL INGREDIENTES |  |  | 1640 |\n\n## ADITIVOS\n\n| Aditivo | Codigo E | Funcion | % sobre masa | Cantidad (kg) | Costo ($) |\n|---|---|---|---|---|---|\n| Pectina LM | E440 | Estabilizante | 0.003 | 4.54 | 58.97 |\n| Goma Xantana | E415 | Espesante | 0.001 | 1.51 | 24.19 |\n| Sorbato de Potasio | E202 | Conservante | 0.0008 | 1.21 | 10.28 |\n| TOTAL ADITIVOS |  |  |  | 7.26 | 93.44 |\n| COSTO TOTAL DEL LOTE (Ingredientes + Aditivos) |  |  |  | 1733.44 |  |\n",
+    "fuente": "Sistema Aditivos Lacteos Excel - Casos Practicos"
+  },
+  {
+    "id": "EXCEL-09",
+    "titulo": "CASO 09  -  CREMA DE LECHE",
+    "tipo": "excel",
+    "categoria": "Formulación real",
+    "contenido": "# CASO 09  -  CREMA DE LECHE\n\n- **Volumen (L)**: 500\n- **Rendimiento (%)**: 98\n- **Densidad (kg/L)**: 0.99\n- **Masa total (kg)**: 495\n- **Masa real (kg)**: 485.1\n## INGREDIENTES\n\n| Ingrediente | Cantidad | Unidad | Costo ($) |\n|---|---|---|---|\n| Crema de leche | 500 | L | 400 |\n| TOTAL INGREDIENTES |  |  | 400 |\n\n## ADITIVOS\n\n| Aditivo | Codigo E | Funcion | % sobre masa | Cantidad (kg) | Costo ($) |\n|---|---|---|---|---|---|\n| Carragenina | E407 | Estabilizante | 0.0005 | 0.2425 | 3.64 |\n| Mono-Digliceridos | E471 | Emulsionante | 0.002 | 0.9702 | 6.79 |\n| Goma Guar | E412 | Estabilizante | 0.0005 | 0.2425 | 2.3 |\n| TOTAL ADITIVOS |  |  |  | 1.46 | 12.73 |\n| COSTO TOTAL DEL LOTE (Ingredientes + Aditivos) |  |  |  | 412.73 |  |\n",
+    "fuente": "Sistema Aditivos Lacteos Excel - Casos Practicos"
+  },
+  {
+    "id": "EXCEL-10",
+    "titulo": "CASO 10  -  LECHE CONDENSADA",
+    "tipo": "excel",
+    "categoria": "Formulación real",
+    "contenido": "# CASO 10  -  LECHE CONDENSADA\n\n- **Volumen (L)**: 800\n- **Rendimiento (%)**: 90\n- **Densidad (kg/L)**: 1.3\n- **Masa total (kg)**: 1040\n- **Masa real (kg)**: 936\n## INGREDIENTES\n\n| Ingrediente | Cantidad | Unidad | Costo ($) |\n|---|---|---|---|\n| Leche entera | 600 | L | 480 |\n| Azucar | 250 | kg | 200 |\n| TOTAL INGREDIENTES |  |  | 680 |\n\n## ADITIVOS\n\n| Aditivo | Codigo E | Funcion | % sobre masa | Cantidad (kg) | Costo ($) |\n|---|---|---|---|---|---|\n| Carragenina | E407 | Estabilizante | 0.0003 | 0.2808 | 4.21 |\n| Lecitina | E322 | Emulsionante | 0.0005 | 0.468 | 4.68 |\n| Sorbato de Potasio | E202 | Conservante | 0.0005 | 0.468 | 3.98 |\n| TOTAL ADITIVOS |  |  |  | 1.22 | 12.87 |\n| COSTO TOTAL DEL LOTE (Ingredientes + Aditivos) |  |  |  | 692.87 |  |\n",
+    "fuente": "Sistema Aditivos Lacteos Excel - Casos Practicos"
+  },
+  {
+    "id": "CALC-01",
+    "titulo": "Sorbato de potasio en yogur bebible – lote 2.500 L",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Datos: dosis objetivo 220 mg/kg como ácido sórbico – densidad yogur 1.032 kg/L – pureza sorbato 99.2%\n\nPaso 1: masa lote = 2500 L × 1.032 kg/L = 2580 kg  \nPaso 2: ácido sórbico requerido = 220 mg/kg × 2580 kg = 567,600 mg = 567.6 g  \nPaso 3: sorbato K = 567.6 / 0.7463 = 760.5 g base 100%  \nPaso 4: corrección pureza = 760.5 / 0.992 = 766.6 g comercial  \nPaso 5: solución stock 15%: agua = 766.6 / 0.15 – 766.6 = 4344 g  \nResultado: **766.6 g sorbato K comercial – disolver en 4.34 kg agua – dosificar 5.11 kg solución / 2580 kg = 1.98 g/kg**\n\nVerificación legal: 220 mg/kg ácido < 300 mg/kg Codex – cumple – [TAB-033]\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-02",
+    "titulo": "%HA sorbato vs pH – eficacia",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "pKa 4.76\n\n| pH | %HA |\n|---|---|\n| 3.5 | 94.8% |\n| 4.0 | 85.2% |\n| 4.5 | 64.6% |\n| 5.0 | 36.6% |\n| 5.5 | 15.4% |\n| 6.0 | 5.2% |\n| 6.5 | 1.7% |\n\nCálculo pH 5.0: %HA = 100/(1+10^(5.0-4.76)) = 100/(1+1.738) = 36.5%  \nConclusión: lácteos pH 4.0-4.5 óptimo – pH 6.0+ ineficaz.\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-03",
+    "titulo": "Benzoato + sorbato combinado – bebida láctea pH 4.1",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Límite suma 300 mg/kg como ácidos – formulación 60% sorbato / 40% benzoato  \nSorbato ácido = 180 mg/kg → sorbato K = 180/0.7463 = 241.2 mg/kg  \nBenzoico = 120 mg/kg → benzoato Na = 120/0.847 = 141.7 mg/kg  \nTotal sales = 382.9 mg/kg – Total ácidos = 300 mg/kg – cumple  \nAporte Na: 141.7×(23/144.11)=22.6 mg Na/kg – despreciable\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-04",
+    "titulo": "Natamicina superficie queso Gouda 4.5 kg – 22 cm Ø × 10 cm",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Superficie ≈ 2πr(h+r) = 2π×11×(10+11)= 1451 cm² = 14.5 dm²  \nDosis UE 1 mg/dm² → total 14.5 mg natamicina  \nSuspensión 250 mg/L → volumen = 14.5/250 L = 0.058 L = 58 mL por queso (inmersión 30 s)  \nResidual profundidad 5 mm: <LD 0.5 mg/kg – cumple\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-05",
+    "titulo": "Nisina queso fundido – 800 kg batch",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Dosis objetivo 8 mg/kg nisina pura – Nisaplin 1×10^6 UI/g – 1 mg pura = 40,000 UI → 1 g Nisaplin (25 mg pura) = 1×10^6 UI ✓  \nNisina pura total = 8 mg/kg × 800 kg = 6400 mg = 6.4 g  \nNisaplin = 6.4 g / 0.025 = 256 g  \nDosificación: 256 g / 800 kg = 320 mg/kg producto comercial = 12.8 mg/kg nisina pura equivalente – check máx 12.5 mg/kg → ajustar a 250 g → 7.81 mg/kg pura – cumple\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-06",
+    "titulo": "Lisozima queso Gouda – 5,000 L leche",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Dosis 25 mg/L → total = 125,000 mg = 125 g  \nSolución 2%: 125 / 0.02 = 6,250 g solución  \nAñadir 30 min pre-cuajo – 20-25°C – agitación lenta  \nCosto: 125 g × 120 USD/kg = 15 USD / 5,000 L → 0.003 USD/L  \nEtiquetado: “Contiene lisozima (huevo)” – alérgeno\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-07",
+    "titulo": "Carragenina leche chocolatada UHT – 10,000 L",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Dosis κ-carragenina 0.028%  \nm = 10,000 L × 1.033 kg/L × 0.00028 = 2,892.4 g ≈ 2.89 kg  \nDry-blend: carragenina : azúcar 1:10 → 28.9 kg azúcar carrier  \nHidratación: 72-78°C – 20 min – 1800 rpm – pre-homogeneización 180/40 bar – UHT 142°C 4 s  \nViscosidad objetivo: 4.5-7.5 mPa·s 20°C – Brookfield LV 60 rpm  \nCosto: 2.89 kg × 19 USD/kg = 54.9 USD / 10,000 L = 0.0055 USD/L\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-08",
+    "titulo": "Estabilizante helado – Mix 1,000 kg",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Fórmula: Guar 0.14% – LBG 0.12% – carragenina κ 0.018% – mono/diglicéridos 0.35% – SSL 0.08% – polisorbato 80 0.035%  \nCálculo:\n- Guar: 1.4 kg\n- LBG: 1.2 kg\n- Carragenina: 0.18 kg\n- M/DG: 3.5 kg\n- SSL: 0.8 kg\n- PS80: 0.35 kg\nTotal estabilizante-emulsificante: 7.43 kg = 0.743%  \nCosto: Guar 1.4×4.0=5.6 – LBG 1.2×19=22.8 – Carr 0.18×18=3.24 – M/DG 3.5×3.8=13.3 – SSL 0.8×5.2=4.16 – PS80 0.35×8=2.8 → **Total 51.9 USD / 1000 kg = 0.052 USD/kg mix**\n\nOverrun objetivo 95-105% – viscosidad mix envejecido 120-280 mPa·s\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-09",
+    "titulo": "Pectina HM yogur bebible estabilizado – pH 4.0 – 2,000 kg",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Dosis pectina 0.45% → 9.0 kg  \nHidratación: dry-blend 1:5 azúcar – 45 kg azúcar – dispersión alta cizalla 65-70°C – pH >6.0 durante hidratación – luego acidificar  \nProteína: 2.8% – ratio pectina:proteína = 0.45/2.8 = 0.161 – óptimo 0.14-0.20 – evita bridging floculación  \nViscosidad final: 25-55 mPa·s – estabilidad 45 días 4°C sin suero\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-10",
+    "titulo": "CMC bebida láctea ácida – cálculo viscosidad",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Grado CMC 7MFD – viscosidad 1% 800-1500 mPa·s  \nDosis 0.45% – viscosidad estimada ley potencia n=0.65, K=0.82 Pa·s^n  \nγ 50 s^-1 → η = K·γ^(n-1) = 0.82×50^(-0.35)=0.82×0.256=0.210 Pa·s=210 mPa·s (solución pura) – en sistema lácteo real 35-65 mPa·s – ajustado\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-11",
+    "titulo": "Lecitina + mono/diglicéridos – HLB requerido",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Grasa láctea O/W – HLB requerido ~8-10  \nLecitina HLB 4 – M/DG HLB 3.5 – Polisorbato 80 HLB 15  \nBlend: 60% M/DG (3.5) + 25% lecitina (5) + 15% PS80 (15)  \nHLB_blend = 0.60×3.5 + 0.25×5 + 0.15×15 = 2.1+1.25+2.25=5.6 – bajo → ajustar PS80 a 30%: HLB=0.5×3.5+0.2×5+0.3×15=1.75+1.0+4.5=7.25 – cercano – iterar\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-12",
+    "titulo": "Ácido cítrico – ajuste pH bebida láctea",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Bebida inicial pH 6.62 – objetivo pH 4.15 – buffer lácteo β ≈ 0.018 mol/L·pH (rango 6.6-4.2)  \nΔpH = 2.47 → H+ requerido ≈ β×ΔpH = 0.0445 mol/L  \nÁcido cítrico triprótico – a pH 4.15 especiación ~55% H2Cit- + 40% HCit2- → ~1.45 H+ efectivo / mol  \nmol cítrico = 0.0445/1.45 = 0.0307 mol/L → masa = 0.0307×192.12 = 5.90 g/L anhidro teórico – real por proteínas / sales: 1.8-2.6 g/L – prueba planta 2.15 g/L → pH 4.16 ✓ – factor real 0.36 del teórico – buffer caseína\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-13",
+    "titulo": "GDL queso fresco – 1,000 L leche",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Dosis GDL 1.2% sobre leche → 12 kg  \nHidrólisis: GDL + H2O → ácido glucónico – 1 mol (178.14 g) → 1 mol H+  \n12,000 g / 178.14 = 67.36 mol H+ → en 1,000 L = 0.067 mol/L  \npH descenso: inicial 6.6 → final 5.15-5.25 a 32°C 120 min – coagulación isoeléctrica caseína pH 4.6-5.2  \nRendimiento queso: 13.5-15.5% → 135-155 kg queso fresco – humedad 58-62%\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-14",
+    "titulo": "Antioxidante mantequilla – 500 kg",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Tocoferoles mixed 300 mg/kg → 150 g  \nBHA 100 mg/kg → 50 g  \nTotal antioxidante = 200 g = 0.04%  \nIncorporación: disolver tocoferoles + BHA en 5 kg butter oil 55°C – adicionar amasado – distribución CV <5%  \nPV objetivo <0.5 meq O2/kg – vida útil 12 meses 4°C / 9 meses 15°C – test Schaal 63°C: inducción >18 días\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-15",
+    "titulo": "Edulcorantes – equivalencia sacarosa yogur 1,500 kg – 7% sacarosa",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Sacarosa total = 105 kg – reemplazar 100%  \nOpción A – Aspartamo: 105,000 g / 190 = 552.6 g → uso 550-600 g – costo 0.55 kg × 24 USD = 13.2 USD  \nOpción B – Sucralosa: 105,000 / 500 = 210 g – costo 0.21×60 = 12.6 USD  \nOpción C – Estevia Reb A 97%: PE 280 → 375 g – costo 0.375×110 = 41.25 USD  \nOpción D – Blend: Acesulfame K 40% + Sucralosa 60% dulzor: 42 kg eq + 63 kg eq → Ace-K 42,000/190=221 g – Sucralosa 63,000/500=126 g – total 347 g – costo 221g×0.017 + 126g×0.06 = 3.76+7.56=11.32 USD – **óptimo costo-sabor**  \nDosis finales: Ace-K 147 mg/kg – Sucralosa 84 mg/kg – ambos < IDA\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-16",
+    "titulo": "Ingestión diaria estimada – niño 25 kg – yogur light + bebida láctea",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Consumo: yogur light 150 g/d – bebida láctea 250 mL/d (≈257.5 g)  \nAspartamo yogur 500 mg/kg → ingesta = 0.15×500 = 75 mg  \nSucralosa bebida 200 mg/kg → 0.2575×200 = 51.5 mg  \nIDE aspartamo = 75/25 = 3.0 mg/kg pc/d → %IDA = 3/50×100 = **6.0%**  \nIDE sucralosa = 51.5/25 = 2.06 mg/kg pc/d → %IDA = 2.06/15×100 = **13.7%**  \nConclusión: muy por debajo IDA – margen seguridad >7×\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-17",
+    "titulo": "Sales fundentes queso fundido – 600 kg",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "Fórmula sales: Citrato Na 1.8% – Polifosfato Na 1.0% – DSP 0.4% – total 3.2%  \nMasas:\n- Citrato Na: 600×0.018 = 10.8 kg\n- Polifosfato: 600×0.010 = 6.0 kg\n- DSP: 600×0.004 = 2.4 kg\nTotal sales: 19.2 kg  \nAporte P2O5: Polifosfato 6.0×0.65=3.90 kg – DSP 2.4×0.50=1.20 kg – total 5.10 kg → 5.10/600×100 = 0.85% = 8500 mg/kg P2O5 – límite Codex 9000 mg/kg queso / 20000 mg/kg fundido – **cumple**  \npH final objetivo 5.75 ±0.1 – ajustar con ácido cítrico / NaOH 10%\n\n---",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "CALC-18",
+    "titulo": "Costeo aditivos mix helado premium – por 1000 kg mix",
+    "tipo": "calc",
+    "categoria": "Cálculo resuelto",
+    "contenido": "| Aditivo | % | kg | USD/kg | Costo USD |\n|---|---|---|---|---|\n| Guar | 0.14 | 1.40 | 4.0 | 5.60 |\n| LBG | 0.12 | 1.20 | 19.0 | 22.80 |\n| Carragenina κ | 0.018 | 0.18 | 18.0 | 3.24 |\n| Mono/diglicéridos 90% | 0.30 | 3.00 | 4.5 | 13.50 |\n| SSL | 0.06 | 0.60 | 5.2 | 3.12 |\n| Polisorbato 80 | 0.03 | 0.30 | 8.0 | 2.40 |\n| Sorbato K (base) | 0.06 | 0.60 | 4.5 | 2.70 |\n| Ác. cítrico | 0.05 | 0.50 | 1.2 | 0.60 |\n| Carotenos 1% CWS | 0.025 | 0.25 | 45.0 | 11.25 |\n| Vainillina | 0.015 | 0.15 | 28.0 | 4.20 |\n| **Total** | **0.768** | **7.68** | – | **69.41** |\n\nCosto aditivos: **0.0694 USD/kg mix – 0.035-0.040 USD/porción 100 mL** – incidencia 1.8-2.4% costo total mix\n\n---\n\n### 9.3 Tablas complementarias\n\n#### [TAB-033] Factores conversión conservantes\n\n| Sal | Factor ácido | Inverso |\n|---|---|---|\n| Sorbato K → Ác. sórbico | 0.7463 | 1.340 |\n| Benzoato Na → Ác. benzoico | 0.8471 | 1.1805 |\n| Propionato Ca → Ác. propiónico | 0.7955 (×2) | – |\n| Sorbato Ca → Ác. sórbico | 0.749 | 1.335 |\n\n#### [TAB-034] Solubilidades ampliadas 20°C – g/100 mL\n\n| Aditivo | Agua | Etanol 95% | PG | Aceite |\n|---|---|---|---|---|\n| Sorbato K | 58.2 | 1.5 | 5.8 | <0.01 |\n| Benzoato Na | 66.0 | 2.3 | – | <0.01 |\n| Ác. sórbico | 0.16 | 12.9 | 11.5 | 0.8 |\n| Ác. cítrico anh. | 133 | 62 | 42 | Insol |\n| Ác. láctico 88% | Misc | Misc | Misc | 2.1 |\n| Ác. ascórbico | 33 | 2 | 5 | Insol |\n| Aspartamo | 1.0 | 0.1 | – | Insol |\n| Sucralosa | 28.3 | 10.1 | – | Insol |\n| CMC Na | coloidal | Insol | Insol | Insol |\n| Carragenina κ | >60°C | Insol | Insol | Insol |\n\n#### [TAB-035] Estabilidad térmica / pH – resumen 55 aditivos\n\n| FT | Aditivo | pH estable | T° máx proceso | Luz | O2 |\n|---|---|---|---|---|---|\n| 01 | Sorbato K | 2-7 | 150°C | S | R |\n| 02 | Benzoato Na | 2-7 | 180°C | R | R |\n| 05 | Natamicina | 3-9 | 80°C | SS | S |\n| 06 | Nisina | 2-7 | 121°C* | R | R |\n| 11 | Alginato Na | 4-10 | 140°C | R | R |\n| 12 | Carragenina | 4-10 | 140°C | R | R |\n| 13 | Guar | 4-10.5 | 80°C L | R | R |\n| 14 | Xan",
+    "fuente": "Anexo 99 - Anexos y Cálculos"
+  },
+  {
+    "id": "PLANTA-01",
+    "titulo": "Caso 1: Yogur bebible fresa estabilizado – 5,000 L/día – Ecuador",
+    "tipo": "planta",
+    "categoria": "Caso de planta real",
+    "contenido": "**Yogur bebible fresa estabilizado – 5,000 L/día – Ecuador**\n\nProblema: sinéresis 8-12 mL/100g 21 días – sedimentación pulpa\nSolución: Pectina HM 0.42% + CMC 0.08% – pH 4.05 – homogeneización 180 bar 65°C – UHT 98°C 30s – resultado sinéresis <1.5 mL – viscosidad 38 mPa·s – estabilidad 35 días 4°C – costo aditivo 0.0087 USD/L\n[TAB-108]",
+    "fuente": "Anexo 98 - Expansión Técnica (sección 14)"
+  },
+  {
+    "id": "PLANTA-02",
+    "titulo": "Caso 2: Queso fundido untable 55% HSMG – 1,200 kg/batch",
+    "tipo": "planta",
+    "categoria": "Caso de planta real",
+    "contenido": "**Queso fundido untable 55% HSMG – 1,200 kg/batch**\n\nSales: Citrato Na 2.2% + Polifosfato JOHA S9 1.4% + DSP 0.4% – pH 5.82 – fundido Stephan 88°C 6 min 1200 rpm – textura: firmeza 185 g – spreadability 42 mm – oiling-off 0% 30 días 25°C – melt Schreiber 6.8\n[TAB-109]",
+    "fuente": "Anexo 98 - Expansión Técnica (sección 14)"
+  },
+  {
+    "id": "PLANTA-03",
+    "titulo": "Caso 3: Helado premium overrun 100%",
+    "tipo": "planta",
+    "categoria": "Caso de planta real",
+    "contenido": "**Caso 3**\n\nHelado premium overrun 100% – reducción 22% estabilizante vía sinergia LBG/xantana/carragenina",
+    "fuente": "Anexo 98 - Expansión Técnica (sección 14)"
+  },
+  {
+    "id": "PLANTA-04",
+    "titulo": "Caso 4: Bebida láctea chocolate UHT",
+    "tipo": "planta",
+    "categoria": "Caso de planta real",
+    "contenido": "**Caso 4**\n\nBebida láctea chocolate UHT – cambio carragenina 0.035% → 0.027% + gellan 0.008% – ahorro 18%",
+    "fuente": "Anexo 98 - Expansión Técnica (sección 14)"
+  },
+  {
+    "id": "PLANTA-05",
+    "titulo": "Caso 5: Dulce de leche",
+    "tipo": "planta",
+    "categoria": "Caso de planta real",
+    "contenido": "**Caso 5**\n\nDulce de leche – control cristalización – sorbato 650 mg/kg + pectina LM 0.15%",
+    "fuente": "Anexo 98 - Expansión Técnica (sección 14)"
+  },
+  {
+    "id": "PLANTA-06",
+    "titulo": "Caso 6: Queso Gouda",
+    "tipo": "planta",
+    "categoria": "Caso de planta real",
+    "contenido": "**Caso 6**\n\nQueso Gouda – reemplazo nitrato → lisozima 25 mg/L – validación Clostridium <10 UFC/g 90 días",
+    "fuente": "Anexo 98 - Expansión Técnica (sección 14)"
+  },
+  {
+    "id": "PLANTA-07",
+    "titulo": "Caso 7: Mantequilla",
+    "tipo": "planta",
+    "categoria": "Caso de planta real",
+    "contenido": "**Caso 7**\n\nMantequilla – oxidación – tocoferoles 300 + ascórbico palmitato 150 mg/kg – PV <0.8 180 días",
+    "fuente": "Anexo 98 - Expansión Técnica (sección 14)"
+  },
+  {
+    "id": "PLANTA-08",
+    "titulo": "Caso 8: Yogur light",
+    "tipo": "planta",
+    "categoria": "Caso de planta real",
+    "contenido": "**Caso 8**\n\nYogur light – blend edulcorantes – Ace-K 180 + sucralosa 95 mg/kg – equivalencia 7% sacarosa – aceptación sensorial 7.8/9",
+    "fuente": "Anexo 98 - Expansión Técnica (sección 14)"
+  },
+  {
+    "id": "PLANTA-09",
+    "titulo": "Caso 9: Crema UHT 35%",
+    "tipo": "planta",
+    "categoria": "Caso de planta real",
+    "contenido": "**Caso 9**\n\nCrema UHT 35% – carragenina 0.022% + fosfato disódico 0.08% – estabilidad 9 meses 30°C",
+    "fuente": "Anexo 98 - Expansión Técnica (sección 14)"
+  },
+  {
+    "id": "PLANTA-10",
+    "titulo": "Caso 10: Queso fresco",
+    "tipo": "planta",
+    "categoria": "Caso de planta real",
+    "contenido": "**Caso 10**\n\nQueso fresco – nisina 8 mg/kg + sorbato sup 800 mg/kg – vida útil 45 días 4°C vs 21 control",
+    "fuente": "Anexo 98 - Expansión Técnica (sección 14)"
+  },
+  {
+    "id": "PLANTA-11",
+    "titulo": "Caso 11: Bebida láctea probiótica",
+    "tipo": "planta",
+    "categoria": "Caso de planta real",
+    "contenido": "**Caso 11**\n\nBebida láctea probiótica – CMC 0.35% – viabilidad LGG >1×10^8 UFC/mL 28 días",
+    "fuente": "Anexo 98 - Expansión Técnica (sección 14)"
+  },
+  {
+    "id": "PLANTA-12",
+    "titulo": "Caso 12: Helado keto",
+    "tipo": "planta",
+    "categoria": "Caso de planta real",
+    "contenido": "**Caso 12**\n\nHelado keto – eritritol + estevia Reb M 180 mg/kg + fibra soluble – overrun 88% – aceptable",
+    "fuente": "Anexo 98 - Expansión Técnica (sección 14)"
+  },
+  {
+    "id": "VUE-1",
+    "titulo": "PRODUCTO 1 – YOGUR BEBIBLE FRESA LIGHT",
+    "tipo": "vue",
+    "categoria": "Expediente VUE ARCSA",
+    "contenido": "**1. Identificación VUE**\n- Nombre: Yogur bebible sabor fresa – endulzado con edulcorantes – semidescremado\n- Marca: AndiYogur® Light Fresa\n- Tipo: Alimento procesado – lácteo fermentado – Categoría Codex 01.1.4 – 01.2.1\n- Presentación: Botella PET 1 L / 200 mL – doypack 900 mL\n- Vida útil: 35 días – 2-4°C\n- Lote: YYJJJPL – Año-Juliano-Planta-Línea\n\n**2. Formulación cuali-cuantitativa – 100 kg**\n\n| Ingrediente | % | Función | Proveedor | País |\n|---|---|---|---|---|\n| Leche entera pasteurizada | 78.45 | Base láctea | – | EC |\n| Leche descremada en polvo | 1.80 | Sólidos lácteos | – | – |\n| Preparado fresa | 12.00 | – | – | – |\n| – Fresa | [6.0] | Fruta | – | EC |\n| – Azúcar | [4.8] | – | – | – |\n| – Pectina HM E440 | [0.42] | estabilizante INS 440 | CP Kelco | BR |\n| – Ácido cítrico E330 | [0.12] | acidulante INS 330 | Jungbunzlauer | CO |\n| – Rojo remolacha E162 | [0.035] | colorante INS 162 | Chr. Hansen | DK |\n| – Aroma natural fresa | [0.08] | – | – | – |\n| Edulcorantes: | | | | |\n| – Sucralosa E955 | 0.018 | edulcorante INS 955 | Tate & Lyle | – |\n| – Acesulfame K E950 | 0.022 | edulcorante INS 950 | Celanese | – |\n| Estabilizante: | | | | |\n| – CMC E466 | 0.08 | estabilizante INS 466 | – | – |\n| Conservante: | | | | |\n| – Sorbato de potasio E202 | **0.022** | conservante INS 202 | Celanese | CN |\n| Cultivo láctico | 0.002 | – | Chr. Hansen | – |\n| Vitaminas A/D | 0.0006 | – | DSM | – |\n| **TOTAL** | **100.00** | | | |\n\nAditivos declarados VUE:\n- **Estabilizante (pectina INS 440) – (carboximetilcelulosa sódica INS 466)**\n- **Acidulante (ácido cítrico INS 330)**\n- **Colorante natural (rojo de remolacha INS 162)**\n- **Edulcorante (sucralosa INS 955, acesulfame de potasio INS 950)**\n- **Conservante (sorbato de potasio INS 202)**\n\nDosis aditivos vs INEN:\n- Sorbato K: 220 mg/kg ác. sórbico → **< 300 mg/kg INEN 2395 – CUMPLE**\n- Sucralosa: 180 mg/kg → < 400 mg/kg INEN 2983 – CUMPLE\n- Acesulfame K: 220 mg/kg → < 350 mg/kg – CUMPLE\n- Pectina: 4200 mg/kg – CMC 800 mg/kg – BPF – CUMPLE\n\n**3. Especificaciones PT – NTE INEN 2395:2011**\n\n| Parámetro | Especificación |\n|---|---|\n| Grasa % m/m | 1.5-2.5 |\n| Proteína % m/m | ≥2.7 |\n| Acidez °D | 70-150 |\n| pH | 3.9-4.4 |\n| Sólidos totales % | ≥11.5 |\n| Recuento BAL | ≥1×10^7 UFC/g |\n| Coliformes NMP/g | <3 |\n| E. coli | <10 UFC/g – ausencia |\n| Mohos/levaduras | <200 UFC/g |\n| Salmonella/25g | Ausencia |\n| Listeria monocytogenes | Ausencia/25g |\n| Sorbato | ≤300 mg/kg |\n| Edulcorantes | conforme INEN 2983 |\n\n**4. Etiqueta – Proyecto – INEN 1334-1 / RTE INEN 022 / RTE INEN 076**\n```\nFRENTE PRINCIPAL:\n[LOGO] AndiYogur® Light\nYOGUR BEBIBLE SABOR FRESA\nEndulzado con edulcorantes\nCont. Neto 1 L\n[Semáforo RTE INEN 022 – esquina sup. izq.]\nGRASAS  ● AMARILLO  MEDIO\nAZÚCARES ● AMARILLO  MEDIO\nSAL  ● VERDE  BAJO\n\nINGREDIENTES: Leche entera pasteurizada, preparado de fresa [fresa, azúcar, estabilizante (pectina INS 440), acidulante (ácido cítrico INS 330), colorante natural (rojo de remolacha INS 162), aromatizante n",
+    "fuente": "Dossier VUE ARCSA 2026"
+  },
+  {
+    "id": "VUE-2",
+    "titulo": "PRODUCTO 2 – QUESO FUNDIDO UNTABLE",
+    "tipo": "vue",
+    "categoria": "Expediente VUE ARCSA",
+    "contenido": "**VUE – Resumen**\n- Nombre: Queso fundido untable – con queso Cheddar\n- Marca: AndiQueso® Untable\n- Categoría: 01.6.4 – NTE INEN 2604:2012\n- Presentación: Pote PP 250 g / 500 g\n- Vida útil: 180 días – 4-10°C\n\nFormulación 100 kg:\n\n| Ingrediente | % |\n|---|---|\n| Queso Gouda maduro | 42.0 |\n| Queso Cheddar | 18.0 |\n| Agua | 24.5 |\n| Mantequilla | 6.5 |\n| Leche en polvo descremada | 3.2 |\n| **Sales emulsionantes:** | **2.9** |\n| – Citrato de sodio E331(iii) | 1.85 |\n| – Polifosfato de sodio E452(i) | 0.75 |\n| – Fosfato disódico E339(ii) | 0.30 |\n| Sal | 1.2 |\n| **Conservantes:** | |\n| – Nisina E234 | 0.0010 (10 mg/kg) |\n| – Sorbato de potasio E202 | 0.18 (1800 mg/kg ác. sórbico eq.) |\n| Colorante: Annatto E160b | 0.0015 |\n| **Total** | **100.0** |\n\nAditivos VUE: `sales emulsionantes (citrato de sodio INS 331, polifosfato de sodio INS 452(i), fosfato disódico INS 339), conservante (nisina INS 234, sorbato de potasio INS 202), colorante natural (annatto INS 160b)`\n\nCumplimiento INEN 2604:\n- Sorbatos: 1800 mg/kg < 3000 – OK\n- Nisina: 10 mg/kg < 12.5 – OK\n- Fosfatos: P2O5 = 0.75%×0.65 + 0.30%×0.50 = 6375 mg/kg < 20000 – OK\n- pH: 5.78 ±0.05\n- Humedad: ≤58% – Grasa s.e.s.: ≥45%\n\nEtiqueta: `Contiene: leche` – semáforo: **GRASAS ROJO ALTO – SAL ROJO ALTO – AZÚCARES VERDE BAJO**\n\n---",
+    "fuente": "Dossier VUE ARCSA 2026"
+  },
+  {
+    "id": "VUE-3",
+    "titulo": "PRODUCTO 3 – HELADO CREMA VAINILLA",
+    "tipo": "vue",
+    "categoria": "Expediente VUE ARCSA",
+    "contenido": "**VUE – Resumen**\n- Nombre: Helado de crema sabor vainilla\n- Marca: AndiHelado® Premium\n- NTE INEN 706:2013\n- Presentación: tarrina 1 L / 2 L\n- Vida útil: 18 meses – -18°C\n\nFormulación mix – 100 kg:\n\n| Ingrediente | % |\n|---|---|\n| Leche entera | 58.0 |\n| Crema 40% MG | 12.5 |\n| Azúcar | 14.0 |\n| Leche en polvo descremada | 6.5 |\n| Glucosa atomizada | 4.5 |\n| Yema huevo | 2.0 |\n| **Estabilizantes:** | **0.32** |\n| – Goma guar E412 | 0.14 |\n| – Goma algarrobo E410 | 0.12 |\n| – Carragenina E407 | 0.018 |\n| – CMC E466 | 0.042 |\n| **Emulsionantes:** | **0.41** |\n| – Mono y diglicéridos E471 | 0.30 |\n| – SSL E481 | 0.06 |\n| – Polisorbato 80 E433 | 0.035 |\n| – Lecitina E322 | 0.015 |\n| Vainillina | 0.015 |\n| Colorante carotenos E160a | 0.002 |\n| **Sorbato K E202** | **0.05** |\n| Total | 100.0 |\n\nAditivos: `estabilizantes (goma guar INS 412, goma de algarrobo INS 410, carragenina INS 407, carboximetilcelulosa sódica INS 466), emulsionantes (mono y diglicéridos de ácidos grasos INS 471, estearoil lactilato de sodio INS 481, polisorbato 80 INS 433, lecitina de soja INS 322), colorante (carotenos INS 160a), conservante (sorbato de potasio INS 202), aromatizante`\n\nCumplimiento INEN 706:\n- Estabilizantes suma: 3200 mg/kg < 10000 – OK\n- Emulsionantes suma: 4100 mg/kg < 10000 – OK – polisorbato 350 mg/kg < 1000 – OK\n- Sorbato: 500 mg/kg < 1000 – OK\n- Grasa láctea ≥8% – Sólidos totales ≥36%\n\nAlérgenos: **Contiene: leche, huevo, soja (lecitina) – Puede contener trazas de frutos secos, maní, gluten**\n\nSemáforo: **GRASAS AMARILLO MEDIO – AZÚCARES ROJO ALTO – SAL VERDE BAJO**\n\n---\n\n## ANEXOS DOSSIER VUE\n\n**Anexo A – Fichas técnicas aditivos FT-EC-01 a FT-EC-55**\n→ Adjunto compendio FT-ADL-EC-2026-55 – 55 fichas – firmadas RT – Rev.11\n\n**Anexo B – Certificados análisis – 3 lotes por aditivo**\n- Sorbato K – Lotes: SK-2026-041 / 042 / 043 – Pureza 99.4-99.7% – Pb <0.5 mg/kg\n- Pectina HM – …\n- Carragenina …\n→ Tabla resumen [TAB-VUE-01]\n\n**Anexo C – Certificados BPM / HACCP / FSSC 22000**\n- Planta Lácteos Andinos S.A. – FSSC 22000 – SGS EC-XXXX – vigente 15/03/2027\n- Proveedores aditivos: FSSC 22000 / ISO 22000 – listados\n\n**Anexo D – MSDS – SGA – español – 55 aditivos**\n\n**Anexo E – Declaración alérgenos – formato ARCSA**\n\n| Alérgeno | Yogur bebible | Queso fundido | Helado |\n|---|---|---|---|\n| Leche | **SÍ** | **SÍ** | **SÍ** |\n| Huevo | No | No | **SÍ (yema)** |\n| Soja | No | No | **SÍ (lecitina)** |\n| Gluten | No | No | Trazas |\n| Frutos secos | No | No | Trazas |\n| … | … | … | … |\n\n**Anexo F – Declaración OGM**\n- Almidón modificado: origen maíz – proveedor declara Non-GMO IP – Cert. 2026-XXX\n- Lecitina soja: IP Non-GMO – Cert.\n- Resto: No OGM\n\n**Anexo G – Proyecto etiquetas – arte final PDF**\n- Etiqueta Yogur 1 L – INEN 1334 – semáforo – 85×140 mm\n- Etiqueta Queso fundido 250 g\n- Etiqueta Helado 1 L\n→ Archivos: `ETQ-ARCSA-001.pdf / 002 / 003`\n\n**Anexo H – Estudios estabilidad**\n- EST-2026-014 Yogur – 4°C 45 días\n- EST-2026-022 Queso fundido – 25°C / 4°C 180 días\n-",
+    "fuente": "Dossier VUE ARCSA 2026"
+  }
+]

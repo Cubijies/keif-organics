@@ -1,0 +1,239 @@
+/* ==========================================================================
+   PROALIM · print.css — Modo impresión ISO 9001 normalizado
+   Imprime el documento (no la pantalla completa) con formato profesional
+   ========================================================================== */
+
+/* Clase utilitaria: solo imprimir elementos con .printable */
+@media print {
+  /* Ocultar TODO por defecto */
+  body * { visibility: hidden; }
+
+  /* Mostrar solo el documento imprimible y sus hijos */
+  .printable, .printable * { visibility: visible; }
+
+  /* Posicionar el documento al inicio de la página */
+  .printable {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  html, body {
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 11pt !important;
+    line-height: 1.5 !important;
+    font-family: 'Inter', Arial, sans-serif !important;
+  }
+
+  /* Evitar cortes dentro de elementos */
+  .card, .stat-card, .callout, .glosario-entry, table, tr, .formulacion-doc,
+  h1, h2, h3, h4, h5, p, blockquote, pre, ul, ol, .tbl-wrap {
+    page-break-inside: avoid;
+  }
+
+  /* Saltos de página explícitos */
+  .page-break-before { page-break-before: always; }
+  .page-break-after { page-break-after: always; }
+
+  /* Encabezados ISO 9001 */
+  h1 {
+    font-size: 18pt !important;
+    color: #000 !important;
+    border-bottom: 2pt solid #467375 !important;
+    padding-bottom: 4pt !important;
+    margin: 0 0 12pt 0 !important;
+    page-break-after: avoid;
+  }
+  h2 {
+    font-size: 14pt !important;
+    color: #467375 !important;
+    margin: 18pt 0 6pt 0 !important;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 12pt !important;
+    color: #000 !important;
+    margin: 12pt 0 4pt 0 !important;
+    page-break-after: avoid;
+  }
+  h4 {
+    font-size: 10.5pt !important;
+    color: #467375 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin: 10pt 0 3pt 0 !important;
+    page-break-after: avoid;
+  }
+
+  /* Párrafos */
+  p { margin: 0 0 6pt 0 !important; font-size: 10.5pt !important; }
+
+  /* Tablas estilo ISO 9001 */
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin: 8pt 0 !important;
+    font-size: 9.5pt !important;
+  }
+  th {
+    background: #467375 !important;
+    color: #fff !important;
+    padding: 5pt 7pt !important;
+    border: 1pt solid #000 !important;
+    text-align: left !important;
+    font-weight: 600 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  td {
+    padding: 4pt 7pt !important;
+    border: 1pt solid #555 !important;
+    vertical-align: top !important;
+  }
+  tr:nth-child(even) td {
+    background: #f4f4f0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Callouts en impresión */
+  .callout {
+    border: 1pt solid #555 !important;
+    border-left: 3pt solid #467375 !important;
+    background: #f8f8f8 !important;
+    padding: 6pt 10pt !important;
+    margin: 6pt 0 !important;
+    font-size: 10pt !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .callout-title {
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    font-size: 9pt !important;
+    color: #467375 !important;
+  }
+
+  /* Badges en B/N */
+  .badge {
+    border: 1pt solid #000 !important;
+    background: #fff !important;
+    color: #000 !important;
+    padding: 1pt 5pt !important;
+    font-size: 8.5pt !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .badge-ok { border-color: #1A4A1A !important; color: #1A4A1A !important; }
+  .badge-warn { border-color: #7A5000 !important; color: #7A5000 !important; }
+  .badge-danger { border-color: #8C2020 !important; color: #8C2020 !important; }
+  .badge-info { border-color: #467375 !important; color: #467375 !important; }
+
+  /* Glosario en impresión */
+  .glosario-entry {
+    page-break-inside: avoid;
+    padding: 4pt 0 !important;
+    border-bottom: 0.5pt solid #999 !important;
+    margin-bottom: 4pt !important;
+  }
+  .glosario-term {
+    font-weight: 700 !important;
+    font-size: 10.5pt !important;
+    color: #000 !important;
+  }
+  .glosario-def {
+    font-size: 10pt !important;
+    color: #333 !important;
+    margin-top: 2pt !important;
+  }
+
+  /* Documento formulación (paper científico) */
+  .formulacion-doc {
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+    box-shadow: none !important;
+  }
+  .formulacion-doc h1 {
+    text-align: center;
+    font-size: 16pt !important;
+  }
+  .formulacion-doc h2 {
+    font-size: 13pt !important;
+    border-bottom: 0.5pt solid #999 !important;
+  }
+  .formulacion-doc .doc-header {
+    border-bottom: 2pt solid #467375 !important;
+    padding-bottom: 8pt !important;
+    margin-bottom: 12pt !important;
+  }
+
+  /* Stat cards en impresión */
+  .stat-card {
+    border: 1pt solid #555 !important;
+    background: #fff !important;
+    padding: 6pt 10pt !important;
+    page-break-inside: avoid;
+  }
+  .stat-val { font-size: 14pt !important; color: #000 !important; }
+  .stat-label { font-size: 8.5pt !important; color: #555 !important; }
+
+  /* Links sin subrayado */
+  a { color: #000 !important; text-decoration: none !important; }
+  .xref {
+    border: 1pt solid #000 !important;
+    background: #fff !important;
+    color: #000 !important;
+    padding: 0 3pt !important;
+  }
+
+  /* Forzar mostrar secciones internas al imprimir documento específico */
+  .printable .seccion-content { display: block !important; page-break-after: always; }
+  .printable .seccion-content:last-child { page-break-after: auto; }
+
+  /* Code blocks */
+  pre {
+    background: #f4f4f0 !important;
+    border: 1pt solid #999 !important;
+    padding: 6pt !important;
+    font-size: 9pt !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  code { font-family: 'JetBrains Mono', monospace !important; font-size: 9pt !important; }
+
+  /* Encabezado y pie de página ISO 9001 (definidos vía @page) */
+  @page {
+    size: A4;
+    margin: 2cm 2cm 2.5cm 2cm;
+    @top-center {
+      content: "PROALIM · Manual Técnico de Aditivos Lácteos";
+      font-family: 'Inter', sans-serif;
+      font-size: 8pt;
+      color: #555;
+    }
+    @top-right {
+      content: "v1.2 · 2026";
+      font-family: 'Inter', sans-serif;
+      font-size: 8pt;
+      color: #555;
+    }
+    @bottom-left {
+      content: "PROALIM S.A. · Ecuador";
+      font-family: 'Inter', sans-serif;
+      font-size: 8pt;
+      color: #555;
+    }
+    @bottom-right {
+      content: "Página " counter(page) " de " counter(pages);
+      font-family: 'Inter', sans-serif;
+      font-size: 8pt;
+      color: #555;
+    }
+  }
+}

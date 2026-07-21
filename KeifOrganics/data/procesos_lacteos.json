@@ -1,0 +1,244 @@
+{
+  "yogur_fresa": {
+    "etapas": [
+      {
+        "n": 1,
+        "nombre": "Estandarización leche",
+        "objetivo_MSNF_pct": "11-13",
+        "ajuste": "Leche en polvo descremada o evaporación"
+      },
+      {
+        "n": 2,
+        "nombre": "Homogeneización",
+        "presion_bar": "180-200",
+        "temperatura_C": "65-70",
+        "objetivo": "Romper glóbulos grasa <1μm"
+      },
+      {
+        "n": 3,
+        "nombre": "Pasteurización",
+        "tipo": "HTST 90-95°C / 5-10 min",
+        "objetivo": "Desnaturalizar 70% proteínas suero"
+      },
+      {
+        "n": 4,
+        "nombre": "Inoculación",
+        "cultivo": "S. thermophilus + L. bulgaricus 1:1",
+        "dosis_UFC_mL": "2×10^7",
+        "temperatura_C": "43"
+      },
+      {
+        "n": 5,
+        "nombre": "Incubación",
+        "temperatura_C": "40-43",
+        "tiempo_h": "3-5",
+        "objetivo_pH_corte": "4.4-4.6",
+        "ajustes": {
+          "bajar_T_a_40": "+1.5h, +15% viscosidad",
+          "bajar_pH_a_4.4": "+20% viscosidad"
+        }
+      },
+      {
+        "n": 6,
+        "nombre": "Rotura gel",
+        "agitacion_rpm": "20-30 (muy baja)",
+        "tiempo_min": "5-10",
+        "objetivo": "Cortar gel sin destruir red"
+      },
+      {
+        "n": 7,
+        "nombre": "Enfriamiento",
+        "objetivo_C": "20-25",
+        "tiempo_max_min": "30",
+        "importancia": "Detiene fermentación, fija textura"
+      },
+      {
+        "n": 8,
+        "nombre": "Adición fruta",
+        "temperatura_C": "20-25",
+        "metodo": "Mezclado suave en línea"
+      },
+      {
+        "n": 9,
+        "nombre": "Envasado",
+        "temperatura_C": "10-15",
+        "atmosfera": "Vacío o N2 opcional"
+      },
+      {
+        "n": 10,
+        "nombre": "Almacenamiento",
+        "temperatura_C": "4-6",
+        "vida_util_dias": "21-28"
+      }
+    ]
+  },
+  "queso_fresco": {
+    "etapas": [
+      {
+        "n": 1,
+        "nombre": "Estandarización leche",
+        "grasa_pct": "2.5-3.0"
+      },
+      {
+        "n": 2,
+        "nombre": "Pasteurización",
+        "tipo": "HTST 72°C / 15s"
+      },
+      {
+        "n": 3,
+        "nombre": "Inoculación cultivo",
+        "cultivo": "mesófilo + cuajo",
+        "dosis": "1-2% + 0.02% cuajo"
+      },
+      {
+        "n": 4,
+        "nombre": "Coagulación",
+        "temperatura_C": "32-35",
+        "tiempo_min": "30-45",
+        "objetivo": "Cua firme"
+      },
+      {
+        "n": 5,
+        "nombre": "Corte cuajada",
+        "tamano": "1-2 cm cubos",
+        "objetivo": "Separar suero"
+      },
+      {
+        "n": 6,
+        "nombre": "Desuerado",
+        "tiempo_min": "15-30",
+        "objetivo": "Reducir 50% volumen"
+      },
+      {
+        "n": 7,
+        "nombre": "Salado",
+        "metodo": "Salmuera 20% NaCl",
+        "tiempo_h": "2-4"
+      },
+      {
+        "n": 8,
+        "nombre": "Moldeo y prensado",
+        "presion_kg_cm2": "0.5-1",
+        "tiempo_h": "2-3"
+      },
+      {
+        "n": 9,
+        "nombre": "Envasado",
+        "atmosfera": "Vacío o atmósfera modificada"
+      },
+      {
+        "n": 10,
+        "nombre": "Almacenamiento",
+        "temperatura_C": "4-6",
+        "vida_util_dias": "15-21"
+      }
+    ]
+  },
+  "queso_fundido": {
+    "etapas": [
+      {
+        "n": 1,
+        "nombre": "Selección quesos base",
+        "composicion": "Mezcla 70% maduro + 30% fresco"
+      },
+      {
+        "n": 2,
+        "nombre": "Triturado",
+        "tamano": "2-3 cm cubos"
+      },
+      {
+        "n": 3,
+        "nombre": "Mezclado con sales fundentes",
+        "citrato_fosfato": "3% total 60:40",
+        "agua": "20-30%"
+      },
+      {
+        "n": 4,
+        "nombre": "Fusión",
+        "temperatura_C": "80-85",
+        "tiempo_min": "5-8",
+        "agitacion": "Alta"
+      },
+      {
+        "n": 5,
+        "nombre": "Homogeneización",
+        "presion_bar": "100-150",
+        "objetivo": "Emulsión completa"
+      },
+      {
+        "n": 6,
+        "nombre": "Envasado",
+        "temperatura_C": "70-75",
+        "envase": "Lámina impermeable"
+      },
+      {
+        "n": 7,
+        "nombre": "Enfriamiento",
+        "temperatura_C": "4-6",
+        "tiempo_h": "12-24"
+      },
+      {
+        "n": 8,
+        "nombre": "Almacenamiento",
+        "temperatura_C": "4-6",
+        "vida_util_dias": "60-90"
+      }
+    ]
+  },
+  "manjar_leche": {
+    "etapas": [
+      {
+        "n": 1,
+        "nombre": "Mezcla ingredientes",
+        "leche": "60%",
+        "azucar": "20%",
+        "glucosa": "5%",
+        "bicarbonato": "0.1%"
+      },
+      {
+        "n": 2,
+        "nombre": "Disolución completa",
+        "temperatura_C": "60",
+        "agitacion": "Media"
+      },
+      {
+        "n": 3,
+        "nombre": "Concentración",
+        "temperatura_C": "95-105",
+        "tiempo_h": "2-3",
+        "objetivo_Brix": "65-70"
+      },
+      {
+        "n": 4,
+        "nombre": "Adición sabor/colores",
+        "temperatura_C": "80",
+        "objetivo": "Personalización"
+      },
+      {
+        "n": 5,
+        "nombre": "Enfriamiento rápido",
+        "temperatura_C": "<60",
+        "tiempo_min": "30",
+        "objetivo": "Evitar cristalización lactosa"
+      },
+      {
+        "n": 6,
+        "nombre": "Envasado",
+        "temperatura_C": "50-55",
+        "envase": "Frasco vidrio o doypack"
+      },
+      {
+        "n": 7,
+        "nombre": "Sellado y enfriado",
+        "temperatura_C": "ambiente",
+        "tiempo_h": "2-4"
+      },
+      {
+        "n": 8,
+        "nombre": "Almacenamiento",
+        "temperatura_C": "ambiente",
+        "vida_util_dias": "180-365"
+      }
+    ]
+  }
+}

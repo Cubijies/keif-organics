@@ -1,0 +1,1147 @@
+[
+  {
+    "ins": "100",
+    "nombre": "Curcuma, curcumina Caurcuma, curcumina",
+    "funciones": "COL"
+  },
+  {
+    "ins": "401",
+    "nombre": "Riboflavina Riboflavina",
+    "funciones": "COL"
+  },
+  {
+    "ins": "101",
+    "nombre": "ii | Ribofavina 5 — fosfato de sodio Riboflavina 5° fosfato de sédio",
+    "funciones": "COL"
+  },
+  {
+    "ins": "102",
+    "nombre": "Tartrazina, laca de A! Tartrazina, laca de Ai",
+    "funciones": "COL"
+  },
+  {
+    "ins": "104",
+    "nombre": "Amarillo de quinoleina Amarelo de quinoteina",
+    "funciones": "COL"
+  },
+  {
+    "ins": "710",
+    "nombre": "Amarillo sunset, amarillo ocaso FCF, laca de] Amarelo sunset, amarelo creptsculo FCF,",
+    "funciones": "COL"
+  },
+  {
+    "ins": "720",
+    "nombre": "Carmin, cochinilla, acido carminico, sales de] Carmim, cochonilha, Acido carminico, sais de",
+    "funciones": "COL"
+  },
+  {
+    "ins": "122",
+    "nombre": "Azorrubina Azorvubina",
+    "funciones": "COL"
+  },
+  {
+    "ins": "423",
+    "nombre": "Amaranto, bordeaux §, laca de Al Amaranto, bordeaux S, laca de Al",
+    "funciones": "COL"
+  },
+  {
+    "ins": "124",
+    "nombre": "Ponceau 4R, laca de Al Ponceau 4R, laca de Ai",
+    "funciones": "COL"
+  },
+  {
+    "ins": "427",
+    "nombre": "Eritrosina, laca de Al Eritrosina, jaca de Al",
+    "funciones": "COL"
+  },
+  {
+    "ins": "128",
+    "nombre": "Rojo 2G Vermelho 2G",
+    "funciones": "COL"
+  },
+  {
+    "ins": "129",
+    "nombre": "Rojo 40, rojo allura AC, laca de Al Vermelho 40, vermelho allura AC, iaca de Al",
+    "funciones": "COL"
+  },
+  {
+    "ins": "132",
+    "nombre": "Indigotina, carmin de indigo, laca de Al Indigotina, carmim de indigo, laca de Al",
+    "funciones": "COL"
+  },
+  {
+    "ins": "140",
+    "nombre": "Clorofila Ciorofila",
+    "funciones": "COL"
+  },
+  {
+    "ins": "141",
+    "nombre": "Clorofila cuprica Clorofila cuprica",
+    "funciones": "COL"
+  },
+  {
+    "ins": "741",
+    "nombre": "li | Clorofilina cuprica, sales de Na y K Clorofitina cUprica, sais de Na e K",
+    "funciones": "COL"
+  },
+  {
+    "ins": "150",
+    "nombre": "} Caramelo | —simpte Caramelo | - simples",
+    "funciones": "COL"
+  },
+  {
+    "ins": "750",
+    "nombre": "Caramelo IV — proceso sulfito- amonio Caramelo IV — processo sulfito-aménia",
+    "funciones": "COL"
+  },
+  {
+    "ins": "151",
+    "nombre": "Negro brillante BN, negro PN Negro briihante BN, negro PN",
+    "funciones": "COL"
+  },
+  {
+    "ins": "453",
+    "nombre": "_|_ Carbon vegetal Carvao vegetal",
+    "funciones": "COL"
+  },
+  {
+    "ins": "155",
+    "nombre": "_| Marrén HT Marrom HT",
+    "funciones": "COL"
+  },
+  {
+    "ins": "760",
+    "nombre": "Beta-caroteno (sintético idéntico ai natural) Beta-caroteno (sintético idéntico ao natural)",
+    "funciones": "COL"
+  },
+  {
+    "ins": "460",
+    "nombre": "li | Carotenos: extractos naturales Carotenos: extratos naturais",
+    "funciones": "COL"
+  },
+  {
+    "ins": "160",
+    "nombre": "Annatto extracto, bixina, norbixina, urucum, | Urucum, bixina, norbixina, annatto extrato e",
+    "funciones": "COL"
+  },
+  {
+    "ins": "161",
+    "nombre": "Luteina Luteina",
+    "funciones": "COL"
+  },
+  {
+    "ins": "162",
+    "nombre": "Rojo de remolacha, betaina ‘Vermelho de beterraba, betanina",
+    "funciones": "COL"
+  },
+  {
+    "ins": "4631",
+    "nombre": "Antocianinas (de frutas y hortalizas) ‘Antocianinas (de frutas e hortaligas)",
+    "funciones": "COL"
+  },
+  {
+    "ins": "763",
+    "nombre": "i | Extracto de cascara de uva Extrato de casca de uva",
+    "funciones": "COL"
+  },
+  {
+    "ins": "470",
+    "nombre": "Calcio carbonato (*) Carbonato de calcio (*)",
+    "funciones": "ANAH/EST"
+  },
+  {
+    "ins": "171",
+    "nombre": "Dioxido de titanio Diéxido de titénio",
+    "funciones": "COL"
+  },
+  {
+    "ins": "1721",
+    "nombre": "Oxido de hierro, negro (*) Oxido de ferro, preto (*)",
+    "funciones": "COL"
+  },
+  {
+    "ins": "172",
+    "nombre": "ii | Oxido de hierro, rojo (*) Oxido de ferro, vermelho (*)",
+    "funciones": "COL"
+  },
+  {
+    "ins": "472",
+    "nombre": "iti | Oxido de hierro, amarillo (*} Oxido de ferro, amarelo {*)",
+    "funciones": "COL"
+  },
+  {
+    "ins": "173",
+    "nombre": "Aluminio (*} Aluminio (*)",
+    "funciones": "COL"
+  },
+  {
+    "ins": "175",
+    "nombre": "Oro (*} Ouro (*)",
+    "funciones": "COL"
+  },
+  {
+    "ins": "180",
+    "nombre": "Litol rubina BK Lito! rubina BK",
+    "funciones": "COL"
+  },
+  {
+    "ins": "200",
+    "nombre": "__ | Acido sdérbico Acido sérbico",
+    "funciones": "CONS/ANT/EST"
+  },
+  {
+    "ins": "203",
+    "nombre": "__| Calcio sorbato Sorbato de calcio",
+    "funciones": "CONS/ANT/EST"
+  },
+  {
+    "ins": "210",
+    "nombre": "Acido benzoico Acido benzéico",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "211",
+    "nombre": "__| Sodio benzoato Benzoato de sédio",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "212",
+    "nombre": "Potasio benzoato . Benzoato de potassio",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "213",
+    "nombre": "__| Calcio benzoato Benzoato de calcio",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "214",
+    "nombre": "Etil para-hidroxibenzoato, etil parabeno Para-hidroxibenzoato de etila, etilparabeno",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "215",
+    "nombre": "Sodio etil para-hidroxibenzoato, sodio Para-hidroxibenzoato de etila de sédio,",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "216",
+    "nombre": "~~ ‘| Propil para-hidroxibenzoato, Para-hidroxibenzoato de propila,",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "217",
+    "nombre": "_ | Sodio propil para-hidroxibenzoato, sodio Para-hidroxibenzoate de propila de sédio,",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "218",
+    "nombre": "Metil para-hidroxibenzoato, metilparabeno Para-hidroxibenzoato de metila,",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "219",
+    "nombre": "Sodio metil para-hidroxibenzoato, sodio Para-hidroxibenzoato de metila de sddio,",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "234",
+    "nombre": "__{ Nisina Nisina",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "235",
+    "nombre": "__| Pimaricina, natamicina Pimaricina, natamicina",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "239",
+    "nombre": "_[ Hexametilentetramina Hexametileno tetramina",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "242",
+    "nombre": "_| Dimetil dicarbonato Dimeti dicarbonato, dicarbonato dimetilico",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "250",
+    "nombre": "__| Sodio nitrito Nitrito de sddio",
+    "funciones": "ESTCOL/CONS"
+  },
+  {
+    "ins": "251",
+    "nombre": "Sodio nitrato Nitrato de sédio",
+    "funciones": "ESTCOL/CONS"
+  },
+  {
+    "ins": "252",
+    "nombre": "___| Potasio nitrato Nitrato de potassio",
+    "funciones": "ESTCOL/CONS"
+  },
+  {
+    "ins": "260",
+    "nombre": "_| Acido acético Acido acético",
+    "funciones": "ACREG/CONS/ACI"
+  },
+  {
+    "ins": "261",
+    "nombre": "Potasio acetato Acetato de potassio",
+    "funciones": "ACREG/CONS"
+  },
+  {
+    "ins": "262",
+    "nombre": "_| Sodio diacetato, sodio hidrégeno diacetato_| Diacetato de sédio, diacetato acido de sdédio ACREG/CONS/",
+    "funciones": "SEC"
+  },
+  {
+    "ins": "270",
+    "nombre": "Acido lactico (L-, D- y DL-) Acido lactico (L-, D- y DL-)",
+    "funciones": "ACI/ACREG"
+  },
+  {
+    "ins": "280",
+    "nombre": "__| Acido propiénico Acido propiénico",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "281",
+    "nombre": "Sodio propionato Propionato de sédio",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "282",
+    "nombre": "Calcio propionato Propionato de calcio",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "283",
+    "nombre": "Potasio propionato Propionato de potassio",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "290",
+    "nombre": "_[ Carbono diéxido Didxide de carbono",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "296",
+    "nombre": "_{ Acido malico (D-,L-) Acido malico (D-,L-)",
+    "funciones": "ACREG/SEC"
+  },
+  {
+    "ins": "297",
+    "nombre": "Acido fumarico Acido fumarico",
+    "funciones": "ACREG/EST"
+  },
+  {
+    "ins": "300",
+    "nombre": "_| Acido ascérbico (L-) Acido ascérbico {L-)",
+    "funciones": "ANT/FLO/ESTCOL"
+  },
+  {
+    "ins": "301",
+    "nombre": "Sodio ascorbato Ascorbato de sédio",
+    "funciones": "ANT"
+  },
+  {
+    "ins": "302",
+    "nombre": "__| Calcio ascorbato Ascorbato de calcio",
+    "funciones": "ANT"
+  },
+  {
+    "ins": "303",
+    "nombre": "Potasio ascorbato Ascorbate de potassio",
+    "funciones": "ANT"
+  },
+  {
+    "ins": "304",
+    "nombre": "Ascorbil palmitato Palmitato de ascorbila",
+    "funciones": "ANT"
+  },
+  {
+    "ins": "305",
+    "nombre": "__| Ascorbil estearato Estearato de ascorbila",
+    "funciones": "ANT"
+  },
+  {
+    "ins": "306",
+    "nombre": "Tocoferoles: mezcla concentrada Mistura concentrada de tocoferdéis",
+    "funciones": "ANT"
+  },
+  {
+    "ins": "307",
+    "nombre": "_ | Tocoferol, alfa-tocoferol Tocoferol, alfa-tocoferol",
+    "funciones": "ANT"
+  },
+  {
+    "ins": "310",
+    "nombre": "_| Propil galato Galato de propila",
+    "funciones": "ANT"
+  },
+  {
+    "ins": "311",
+    "nombre": "Octil galato Galato de octila",
+    "funciones": "ANT"
+  },
+  {
+    "ins": "312",
+    "nombre": "Dodecil galato Galato de duodectila",
+    "funciones": "ANT"
+  },
+  {
+    "ins": "315",
+    "nombre": "_| Acido eritérbico, acido isoascérbico Acido eritérbico, acide isoascérbico",
+    "funciones": "ANT/ESTCOL"
+  },
+  {
+    "ins": "316",
+    "nombre": "__ | Sodio eritorbato, sodio isoascorbato Eritorbato de sédio, isoascorbato de sédio",
+    "funciones": "ANT/ESTCOL"
+  },
+  {
+    "ins": "319",
+    "nombre": "Ter-butil hidroquinona, TBHQ, Buti! hidroquinona terciaria, TBHQ, terc-butil",
+    "funciones": "ANT"
+  },
+  {
+    "ins": "320",
+    "nombre": "Butilhidroxianiso!, BHA, hidroxianisot Butit hidroxianiso!, BHA",
+    "funciones": "ANT"
+  },
+  {
+    "ins": "321",
+    "nombre": "Butilhidroxitolueno, BHT, hidroxitolueno Butil hidroxitoluenc, BHT",
+    "funciones": "ANT"
+  },
+  {
+    "ins": "322",
+    "nombre": "_| Lecitinas Lecitinas",
+    "funciones": "EMU/ANT/EST"
+  },
+  {
+    "ins": "329",
+    "nombre": "__| Magnesio lactato (D-,L-} Lactato de magnésio (D-,L-)",
+    "funciones": "ACREG/FLO"
+  },
+  {
+    "ins": "330",
+    "nombre": "Acido citrico Acido citrico",
+    "funciones": "ACI/ACREG/ANT/SEC"
+  },
+  {
+    "ins": "3501",
+    "nombre": "Sodio (mono) malato, sodio hidrégeno Malato Acido de sédio, malato monossédico",
+    "funciones": "ACREG/HUM"
+  },
+  {
+    "ins": "350",
+    "nombre": "li_| Sodio (di) malato Malato dissédico",
+    "funciones": "ACREG/HUM"
+  },
+  {
+    "ins": "352",
+    "nombre": "1|_| Calcio (mono) malato, calcio malato 4cido__| Malato de calcio, malato monocalcico",
+    "funciones": "ACREG"
+  },
+  {
+    "ins": "353",
+    "nombre": "__| Acido meta-tartarico Acido metatartarico",
+    "funciones": "ACREG"
+  },
+  {
+    "ins": "355",
+    "nombre": "_| Acido adipico Acido adipico",
+    "funciones": "ACREG/RAI/FIR"
+  },
+  {
+    "ins": "365",
+    "nombre": "_| Sodio fumarato Fumarato de sédio",
+    "funciones": "ACREG/EXA/ACI"
+  },
+  {
+    "ins": "380",
+    "nombre": "Amonio (tri) citrato Citrato triaménico",
+    "funciones": "ACREG"
+  },
+  {
+    "ins": "381",
+    "nombre": "Férrico aménico citrato Citrato de ferro amoniacal",
+    "funciones": "ANAH"
+  },
+  {
+    "ins": "384",
+    "nombre": "[ Isopropil citrato (mezcla) Citrato de isopropila (mistura)",
+    "funciones": "ANT/SEG/CONS"
+  },
+  {
+    "ins": "385",
+    "nombre": "Sodio (di) EDTA calcico, calcio disodio EDTA calcio dissédico,",
+    "funciones": "ANT/SEC/CONS"
+  },
+  {
+    "ins": "386",
+    "nombre": "Sodio (di) EDTA, sodio (di) etilendiamina EDTA dissédico, etilenodiaminotetraacetato",
+    "funciones": "ANT/SEC/CONS"
+  },
+  {
+    "ins": "400",
+    "nombre": "_{ Acide alginico Acido alginico",
+    "funciones": "ESP/EST/AGC/EMU/GEL"
+  },
+  {
+    "ins": "402",
+    "nombre": "Potasio alginato Aiginato de potassio",
+    "funciones": "ESP/EST/EMU/GEL"
+  },
+  {
+    "ins": "403",
+    "nombre": "Amonio aiginato Alginato de aménio",
+    "funciones": "ESP/EST/EMU/GEL"
+  },
+  {
+    "ins": "405",
+    "nombre": "__ | Propilenglicol alginato Alginato de propileno glicol",
+    "funciones": "ESP/EMU/EST/AGC"
+  },
+  {
+    "ins": "407",
+    "nombre": "_| Algas marinas Euchema procesadas Algas marinhas Euchema processadas",
+    "funciones": "ESP/EST/GEL/EMU"
+  },
+  {
+    "ins": "410",
+    "nombre": "Goma garrofin, goma caroba, goma Goma garrofina, goma caroba, goma",
+    "funciones": "ESP/EST/EMU"
+  },
+  {
+    "ins": "412",
+    "nombre": "__ | Goma guar Goma guar",
+    "funciones": "ESP/ESTIEMU/AGC"
+  },
+  {
+    "ins": "413",
+    "nombre": "Goma tragacanto, tragacanto, goma Goma tragacanto, tragacanto, goma",
+    "funciones": "ESP/EST/EMU/AGC"
+  },
+  {
+    "ins": "414",
+    "nombre": "Goma arabiga, goma acacia Goma arabica, goma acacia",
+    "funciones": "ESP/EST/EMU/AGC"
+  },
+  {
+    "ins": "415",
+    "nombre": "Goma xantica, goma xantan, goma de Goma xantana",
+    "funciones": "ESP/EST/EMU/FOA"
+  },
+  {
+    "ins": "417",
+    "nombre": "__| Goma tara Goma tara",
+    "funciones": "ESP/EST"
+  },
+  {
+    "ins": "418",
+    "nombre": "Goma gellan Goma gelana",
+    "funciones": "ESP/EST/GEL"
+  },
+  {
+    "ins": "424",
+    "nombre": "Curdlan Curdlan",
+    "funciones": "FIR/GEL/ESP/EST"
+  },
+  {
+    "ins": "425",
+    "nombre": "Goma konjak Goma konjac",
+    "funciones": "ESP/EST/EMU/GEL"
+  },
+  {
+    "ins": "430",
+    "nombre": "Polioxietilen (8) estearato, Estearato de polioxietileno (8), Estearato de",
+    "funciones": "EMU"
+  },
+  {
+    "ins": "431",
+    "nombre": "Polioxietilen (40) estearato Estearato de polioxietileno (40)",
+    "funciones": "EMU/EST"
+  },
+  {
+    "ins": "440",
+    "nombre": "Pectina, pectina amidada Pectina, pectina amidada",
+    "funciones": "ESP/EST/GEL/EMU"
+  },
+  {
+    "ins": "442",
+    "nombre": "Sales de amonio de acidos fosfatidicos Sais de aménio do acido fosfatidico",
+    "funciones": "EMU/EST"
+  },
+  {
+    "ins": "444",
+    "nombre": "__| Sacarosa acetato isobutirato Acetato isobutirato de sacarose",
+    "funciones": "EMU/EST/ACREG"
+  },
+  {
+    "ins": "445",
+    "nombre": "Esteres glicéricos de la colofonia, éster Esteres glicéricos de colofénio, goma éster,",
+    "funciones": "EMU/EST/GLA/AGC/ESP"
+  },
+  {
+    "ins": "450",
+    "nombre": "vi_| Calcio (di) pirofosfato, calcio (di) difosfato Pirofosfato dicalcico, difosfato dicalcico,",
+    "funciones": "ACREG/EMU/EST/RAV"
+  },
+  {
+    "ins": "459",
+    "nombre": "__| Beta ciclodextrina Beta ciclodextrina",
+    "funciones": "ESP/EST"
+  },
+  {
+    "ins": "461",
+    "nombre": "Metilcelulosa Metilceiulose",
+    "funciones": "ESP/EST/EMU/AGC"
+  },
+  {
+    "ins": "462",
+    "nombre": "__| Etilcelulosa Etilcelulose",
+    "funciones": "ESTIAGG"
+  },
+  {
+    "ins": "463",
+    "nombre": "Hidroxipropilcelulosa Hidroxipropilcelulose",
+    "funciones": "ESP/EST/EMU/AGC"
+  },
+  {
+    "ins": "464",
+    "nombre": "_| Hidroxipropilmetilcelulosa Hidroxipropilmetilcelulose",
+    "funciones": "ESP/EMU/EST/AGC"
+  },
+  {
+    "ins": "466",
+    "nombre": "Carboximetilcelulosa sédica Carboximetilcelulose sédica",
+    "funciones": "ESP/EST/EMU/AGC"
+  },
+  {
+    "ins": "467",
+    "nombre": "_| Etilhidroxietilcelulosa Etilhidroxietitcelulose",
+    "funciones": "ESP/EMU/EST"
+  },
+  {
+    "ins": "468",
+    "nombre": "Carboximetiicelulosa sédica reticulada, Carboximetilcelulose sédica reticulada,",
+    "funciones": "EST"
+  },
+  {
+    "ins": "469",
+    "nombre": "_ | Carboximetilcelulosa sédica hidrolizada Carboximetilcelulose sédica — hidrélise",
+    "funciones": "GLAVEST/ESP"
+  },
+  {
+    "ins": "473",
+    "nombre": "Esteres grasos de la sacarosa, Esteres graxos de sacarose, sacaroésteres,",
+    "funciones": "EMU/EST/ESP"
+  },
+  {
+    "ins": "474",
+    "nombre": "Esteres de glicerol y sacarosa, Esteres de glicerol e sacarose,",
+    "funciones": "EMU/EST/ESP"
+  },
+  {
+    "ins": "475",
+    "nombre": "Esteres de acidos grasos con poliglicero! Esteres de acidos graxos com poliglicerol,",
+    "funciones": "EMU/EST/ESP"
+  },
+  {
+    "ins": "476",
+    "nombre": "Poliglicero! polirricinoleato, ésteres de Poliglicerol polirricinoleato, ésteres de",
+    "funciones": "EMU/EST"
+  },
+  {
+    "ins": "477",
+    "nombre": "Mono y diésteres de 1,2-propilenglicol, Mono diésteres de 1,2-propileno glicol,",
+    "funciones": "EMU/EST"
+  },
+  {
+    "ins": "479",
+    "nombre": "Aceite de soja termo-oxidado con mono y Oleo de soja termo-oxidado com mono e",
+    "funciones": "EMU"
+  },
+  {
+    "ins": "4811",
+    "nombre": "Sodio estearoil lactato, sodio estearoil Estearoil lactato de sédio, estearoil lactilato",
+    "funciones": "EMU/EST/ESP"
+  },
+  {
+    "ins": "4621",
+    "nombre": "Calcio estearoil 2-lactilato, calcio estearoil Estearoil 2-lactilato de calcio, estearoil",
+    "funciones": "EMU/EST/ESP"
+  },
+  {
+    "ins": "484",
+    "nombre": "[stearil citrato Citrato de estearila",
+    "funciones": "EMU/SEC/ANESP"
+  },
+  {
+    "ins": "491",
+    "nombre": "_| Sorbitan monoestearato Monoestearato de sorbitana",
+    "funciones": "EMU/EST"
+  },
+  {
+    "ins": "492",
+    "nombre": "_| Sorbitan triestearato Triestearato de sorbitana",
+    "funciones": "EMU/EST"
+  },
+  {
+    "ins": "493",
+    "nombre": "Sorbitan monolaurato Monolaurato de sorbitana",
+    "funciones": "EMU/EST"
+  },
+  {
+    "ins": "494",
+    "nombre": "Sorbitan monooleato Monooleato de sorbitana",
+    "funciones": "EMU/EST"
+  },
+  {
+    "ins": "495",
+    "nombre": "Sorbitan monopaimitato Monopalmitato de sorbitana",
+    "funciones": "EMU/EST"
+  },
+  {
+    "ins": "500",
+    "nombre": "Sodio carbonato Carbonato de sédio",
+    "funciones": "ACREG/RAVANAH/EST"
+  },
+  {
+    "ins": "501",
+    "nombre": "Potasio carbonato Carbonato de potassio",
+    "funciones": "ACREG/EST"
+  },
+  {
+    "ins": "503",
+    "nombre": "__| Amonio carbonato Carbonato de aménio",
+    "funciones": "ACREG/RAI/EST"
+  },
+  {
+    "ins": "5041",
+    "nombre": "Magnesio carbonato, magnesio carbonato | Carbonato de magnésio, carbonato basico de",
+    "funciones": "ACREG/ANAH/ESTCOL"
+  },
+  {
+    "ins": "507",
+    "nombre": "_ | Acido clorhidrico Acido cloridrico",
+    "funciones": "ACI/ACREG"
+  },
+  {
+    "ins": "508",
+    "nombre": "Potasio cloruro Cloreto de potassio",
+    "funciones": "GEL/EST/ESP"
+  },
+  {
+    "ins": "509",
+    "nombre": "Calcio cloruro Cloreto de calcio",
+    "funciones": "EST/FIR/ESP"
+  },
+  {
+    "ins": "510",
+    "nombre": "_| Amonio cloruro Cloreto de aménio",
+    "funciones": "FLO"
+  },
+  {
+    "ins": "511",
+    "nombre": "Magnesio cloruro Cloreto de magnésio",
+    "funciones": "FIR/ESTCOL"
+  },
+  {
+    "ins": "514",
+    "nombre": "__| Sodio sulfatos Sulfatos de sédio",
+    "funciones": "ESTCOL"
+  },
+  {
+    "ins": "515",
+    "nombre": "__{ Potasio sulfatos Sulfatos de potassio",
+    "funciones": "ACREG/EXA"
+  },
+  {
+    "ins": "517",
+    "nombre": "_| Amonio sulfato Sulfato de aménio",
+    "funciones": "ELO/EST"
+  },
+  {
+    "ins": "521",
+    "nombre": "Aluminio y sodio sulfato Sulfato de aluminio e sédio",
+    "funciones": "ACREG/FIR"
+  },
+  {
+    "ins": "522",
+    "nombre": "__| Aluminio y potasio sulfato, potasio alumbre Sulfato de aluminio e potassio",
+    "funciones": "ACREG/ESTI/FIR/RAI"
+  },
+  {
+    "ins": "523",
+    "nombre": "_| Aluminio y amonio sulfato Suifato de aluminio e aménio",
+    "funciones": "EST/FIR/RAI"
+  },
+  {
+    "ins": "524",
+    "nombre": "__| Sodio hidréxido Hidréxido de sédio",
+    "funciones": "ACREG"
+  },
+  {
+    "ins": "527",
+    "nombre": "_| Amonio hidréxido Hidréxido de aménio",
+    "funciones": "ACREG"
+  },
+  {
+    "ins": "529",
+    "nombre": "_| Calcio éxido Oxido de caicio",
+    "funciones": "ACREG/FLO"
+  },
+  {
+    "ins": "530",
+    "nombre": "Magnesio oxido Oxide de magnésio",
+    "funciones": "ANAH/ACREG"
+  },
+  {
+    "ins": "535",
+    "nombre": "_| Sodio ferrocianuro Ferrocianeto de sédio",
+    "funciones": "ANAH"
+  },
+  {
+    "ins": "536",
+    "nombre": "Potasio ferrocianuro Ferrocianeto de potassio",
+    "funciones": "ANAH"
+  },
+  {
+    "ins": "538",
+    "nombre": "__| Calcio ferrocianuro Ferrocianeto de calcio",
+    "funciones": "ANAH"
+  },
+  {
+    "ins": "551",
+    "nombre": "Silicio didxido, sllice Diéxido de silfcio, silica",
+    "funciones": "ANAH"
+  },
+  {
+    "ins": "552",
+    "nombre": "__| Calcio silicato Silicato de calcio",
+    "funciones": "ANAH"
+  },
+  {
+    "ins": "553",
+    "nombre": "__| Magnesio silicato Silicato de magnésio",
+    "funciones": "ANAH"
+  },
+  {
+    "ins": "554",
+    "nombre": "Aluminio y sodio silicato, sodio Silicato de sédio e aluminio, aluminossilicato",
+    "funciones": "ANAH"
+  },
+  {
+    "ins": "556",
+    "nombre": "Calcio y aluminio silicato Silicato de calcio e aluminio",
+    "funciones": "ANAH"
+  },
+  {
+    "ins": "558",
+    "nombre": "_| Sentonita Bentonita",
+    "funciones": "ANAH"
+  },
+  {
+    "ins": "559",
+    "nombre": "_| Aluminio silicato Silicato de aluminio",
+    "funciones": "ANAH"
+  },
+  {
+    "ins": "570",
+    "nombre": "_| Acido estedrico, acido octadecanoico Acido estearico, acido octadecandico",
+    "funciones": "ANESP/GLA/FOA"
+  },
+  {
+    "ins": "576",
+    "nombre": "__| Sodio gluconato Gluconato de sédio",
+    "funciones": "SEC"
+  },
+  {
+    "ins": "577",
+    "nombre": "Potasio gluconato Gluconato de potassio",
+    "funciones": "ANT/ACREG"
+  },
+  {
+    "ins": "620",
+    "nombre": "_| Acido glutamico (L(+)}) Acido glutamico (L(+})",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "621",
+    "nombre": "Sodio (mono) glutamato, sodio glutamato | Glutamato de sédio,",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "622",
+    "nombre": "Potasio (mono) glutamato Glutamato de potassio",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "623",
+    "nombre": "_| Calcio diglutamato Diglutamato de calcio",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "624",
+    "nombre": "Monoamonio glutamato Glutamato de monoaménio",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "625",
+    "nombre": "__| Magnesio diglutamato, Digiutamato de magnésio",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "626",
+    "nombre": "Acido guanilico Acido guanilico",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "627",
+    "nombre": "Sodio (di) guanilato, sodio(di) 5- guanilato | 5'-Guanilato dissédico, guanilato diss6dico,",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "628",
+    "nombre": "_| Potasio 5’-guanilato 5'-Guanilato de potassio",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "629",
+    "nombre": "_| Calcio 5'-guanilato 5’-Guanilato de calcio",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "630",
+    "nombre": "_| Acido inosinico Acido inosinico",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "631",
+    "nombre": "Sodio (di) inosinato, sodio (di) 5’- inosinato 5-Inosinato de sddio, inosinato dissédico,",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "632",
+    "nombre": "Potasio inosinato Inosinato de potassio",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "633",
+    "nombre": "__ | Calcio 5’-inosinato 5'-inosinato de calcio",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "634",
+    "nombre": "__| Calcio §'-ribonucledtido 5'-ribonucleotideo de calcio",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "635",
+    "nombre": "Sodio-(di) 5’-ribonucledtido 5'-ribonucleotideo dissédico",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "636",
+    "nombre": "__| Maltol Maitol",
+    "funciones": "EXA/EST"
+  },
+  {
+    "ins": "900",
+    "nombre": "a | Dimetilpolisiloxano, dimetilsilicona, Dimetilsllicone, dimetilpolisitoxano,",
+    "funciones": "ANESP/ANAH"
+  },
+  {
+    "ins": "901",
+    "nombre": "Cera de abejas (blanca y amarilla) Cera de abelha (branca e amarela)",
+    "funciones": "GLA/EST/AGC"
+  },
+  {
+    "ins": "902",
+    "nombre": "Cera candelilla Cera candelilla",
+    "funciones": "GLA/AGC"
+  },
+  {
+    "ins": "903",
+    "nombre": "[Cera camauba Cera de carnauba",
+    "funciones": "GLAJAGC/ANAH/ACREG"
+  },
+  {
+    "ins": "904",
+    "nombre": "Goma laca, shellac Goma laca, shellac",
+    "funciones": "GLA/AGC"
+  },
+  {
+    "ins": "905",
+    "nombre": "_| Aceite mineral de alta viscosidad Cieo mineral de aita viscosidade",
+    "funciones": "GLA"
+  },
+  {
+    "ins": "908",
+    "nombre": "Cera de cascara de arroz Cera de casca de arroz",
+    "funciones": "GLA"
+  },
+  {
+    "ins": "913",
+    "nombre": "Lanolina Lanolina",
+    "funciones": "GLA"
+  },
+  {
+    "ins": "915",
+    "nombre": "Esteres de colofonia y glicerol-, metil-, o Esteres de colof6nia e glicero!- metil-, ou",
+    "funciones": "GLA"
+  },
+  {
+    "ins": "920",
+    "nombre": "L-Cisteina y sus sales de clorhidrato de L-Cisteina e seus sais de cloridrato de sédio",
+    "funciones": "FLO"
+  },
+  {
+    "ins": "927",
+    "nombre": "_| Azodicarbonamida Azodicarbonamida",
+    "funciones": "FLO"
+  },
+  {
+    "ins": "928",
+    "nombre": "Benzoilo perdéxido Peréxido de benzolia",
+    "funciones": "FLO"
+  },
+  {
+    "ins": "950",
+    "nombre": "Potasio acesulfamo Acesulfame de potassio",
+    "funciones": "EDU/EXA"
+  },
+  {
+    "ins": "951",
+    "nombre": "__| Aspartamo Aspartame",
+    "funciones": "EDU/EXA"
+  },
+  {
+    "ins": "952",
+    "nombre": "Acido ciclamico y sus sales de Na, Ky Ga | Acido ciclamico 6 seus sais de Na, Ke Ca",
+    "funciones": "EDU/EXA"
+  },
+  {
+    "ins": "954",
+    "nombre": "Sacarina y sus sales de Na, K y Ca Sacarina e seus sais de Na, Ke Ca",
+    "funciones": "EDU/EXA"
+  },
+  {
+    "ins": "955",
+    "nombre": "__| Sucralosa Sucralose",
+    "funciones": "EDU"
+  },
+  {
+    "ins": "957",
+    "nombre": "__| Taumatina Taumatina",
+    "funciones": "EXA/VEDU"
+  },
+  {
+    "ins": "958",
+    "nombre": "Glicirricina Glicirricina",
+    "funciones": "EDU/FOA/EXA"
+  },
+  {
+    "ins": "959",
+    "nombre": "Neohesperidina, dihidrochalcona Neohesperidina, dihidrochalcona",
+    "funciones": "EDU"
+  },
+  {
+    "ins": "960",
+    "nombre": "Esteviol glicésidos Glicosideos de esteviol",
+    "funciones": "EDU"
+  },
+  {
+    "ins": "961",
+    "nombre": "__| Neotame Neotame",
+    "funciones": "EDU/EXA"
+  },
+  {
+    "ins": "968",
+    "nombre": "_| Eritritol Eritrito}",
+    "funciones": "EDU/EXA/HUM"
+  },
+  {
+    "ins": "999",
+    "nombre": "Quilaya extracto Extrato de quilaia",
+    "funciones": "FOA/EMU"
+  },
+  {
+    "ins": "1001",
+    "nombre": "i_| Colina acetato Acetato de colina",
+    "funciones": "EMU"
+  },
+  {
+    "ins": "4001",
+    "nombre": "iii_| Colina cloruro Cloreto de colina",
+    "funciones": "EMU"
+  },
+  {
+    "ins": "1100",
+    "nombre": "| Amilasas Amilases",
+    "funciones": "FLO"
+  },
+  {
+    "ins": "1101",
+    "nombre": "iv | Ficina Fixina",
+    "funciones": "FLO/EST/EXA"
+  },
+  {
+    "ins": "1102",
+    "nombre": "_| Glucosa oxidasa Glucose oxidase",
+    "funciones": "ANT/CONS/EST"
+  },
+  {
+    "ins": "4110",
+    "nombre": "3 | Invertasas invertases",
+    "funciones": "EST/ESP"
+  },
+  {
+    "ins": "1104",
+    "nombre": "Lipasas Lipases",
+    "funciones": "EXA"
+  },
+  {
+    "ins": "1105",
+    "nombre": "Lisozima, lisozima clorhidrato Lisozima, cloridrato de lisozima",
+    "funciones": "CONS"
+  },
+  {
+    "ins": "4200",
+    "nombre": "Polidextrosas Polidextroses",
+    "funciones": "AGC/ESP/EST/HUM"
+  },
+  {
+    "ins": "1201",
+    "nombre": "Polivinilpirroligona Polivinilpirrolidona",
+    "funciones": "EST/EMU/ESP/GLA/AGC"
+  },
+  {
+    "ins": "1202",
+    "nombre": "_| Polivinitpirrolidona insoluble Polivinilpirrolidona insoluvei",
+    "funciones": "EST/ESTCOL"
+  },
+  {
+    "ins": "4203",
+    "nombre": "_| Polivinil alcohol Polivinil alcool",
+    "funciones": "GLA/ESP/EST"
+  },
+  {
+    "ins": "1204",
+    "nombre": "_| Pulluian Puliulan",
+    "funciones": "GLAESP"
+  },
+  {
+    "ins": "1505",
+    "nombre": "_| Trietil citrato, citrato de trietilo Trietiicitrato, citrato de trietila",
+    "funciones": "EST/ANESP/SEC"
+  },
+  {
+    "ins": "1518",
+    "nombre": "Triacetina, gliceril triacetato Triacetina, triacetato de gliceriia",
+    "funciones": "HUM"
+  }
+]

@@ -1,0 +1,88 @@
+/* ==========================================================================
+   PROALIM · Manual Técnico de Aditivos Lácteos
+   tokens.css — Variables CSS de diseño (paleta azul + verde sutil)
+   Basado en el script de referencia Bio-Fermentos Andino 50+
+   ========================================================================== */
+
+:root{
+  /* ── TINTA (texto) ───────────────────────────────────────────── */
+  --ink:#1A1A18;            /* Negro cálido principal */
+  --ink-2:#4A4A45;          /* Gris oscuro - texto secundario */
+  --ink-3:#7A7870;          /* Gris medio - metadatos */
+  --ink-4:#A8A69E;          /* Gris claro - placeholders */
+
+  /* ── SUPERFICIES (papel crema) ───────────────────────────────── */
+  --surface:#F8F6F1;        /* Fondo principal */
+  --surface-2:#F0EDE6;      /* Sidebar / cards suaves */
+  --surface-3:#E6E2D8;      /* Hover / surface elevado */
+  --border:#D8D4CA;         /* Bordes suaves */
+  --border-2:#C8C4BA;       /* Bordes más definidos */
+
+  /* ── KEIF ORGANICS · CIAN (primario, reemplaza azul PROALIM) ── */
+  /* Base elegida por el usuario: RGB(140,230,234) = #8CE6EA.
+     Se oscureció para --proalim y --proalim-2 (texto legible sobre
+     fondo crema); --proalim-pale conserva el tono claro original. */
+  --proalim:#467375;        /* Cian oscuro - primario (texto/iconos) */
+  --proalim-2:#355759;      /* Cian más oscuro - hover */
+  --proalim-3:#578F91;      /* Cian medio - acentos */
+  --proalim-pale:#EEFBFC;   /* Cian muy pálido - fondos activos */
+  --proalim-pale-2:#DAF7F8; /* Cian pálido - bordes activos */
+  --proalim-vivid:#8CE6EA;  /* Cian vivo original elegido - para badges/decorativos puntuales */
+
+  /* ── VERDE LÁCTEO (acentos OK, complemento sutil) ───────────── */
+  --lacteo:#5B9C7A;         /* Verde lácteo - callouts OK */
+  --lacteo-2:#3D7A5A;       /* Verde oscuro - texto OK */
+  --lacteo-pale:#E6F2EC;    /* Verde pálido - fondo OK */
+  --lacteo-pale-2:#C8E4D4;  /* Verde pálido - borde OK */
+
+  /* ── ÁMBAR (acentos cálidos - PCC, advertencias suaves) ─────── */
+  --amber:#8C5C10;          /* Ámbar oscuro - texto PCC */
+  --amber-2:#B07820;        /* Ámbar medio - bordes */
+  --amber-pale:#F5EDD8;     /* Ámbar pálido - fondo PCC */
+  --amber-pale-2:#EDD8A8;   /* Ámbar pálido - bordes PCC */
+
+  /* ── ESTADOS SEMÁNTICOS ──────────────────────────────────────── */
+  --danger:#8C2020;         /* Rojo apagado - errores críticos */
+  --danger-pale:#F5E8E8;    /* Rojo pálido - fondo error */
+  --warn:#7A5000;           /* Mostaza oscuro - alertas */
+  --warn-pale:#F5EDD0;      /* Mostaza pálido - fondo alerta */
+  --ok:#1A4A1A;             /* Verde oscuro - éxito (mantener) */
+  --ok-pale:#E0EEE0;        /* Verde pálido - fondo éxito */
+
+  /* ── LAYOUT ──────────────────────────────────────────────────── */
+  --sidebar-w:260px;        /* Ancho sidebar */
+  --header-h:56px;          /* Alto topbar */
+  --content-max:1100px;     /* Ancho máximo contenido */
+  --radius-sm:5px;
+  --radius-md:8px;
+  --radius-lg:12px;
+  --shadow-sm:0 1px 3px rgba(0,0,0,0.06);
+  --shadow-md:0 4px 12px rgba(0,0,0,0.08);
+  --shadow-lg:0 10px 30px rgba(0,0,0,0.12);
+  --transition:180ms ease;
+
+  /* ── TIPOGRAFÍA ──────────────────────────────────────────────── */
+  --font-display:'Lora',Georgia,'Times New Roman',serif;
+  --font-body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --font-mono:'JetBrains Mono','SFMono-Regular',Consolas,monospace;
+
+  /* ── ESCALA TIPOGRÁFICA ──────────────────────────────────────── */
+  --fs-xs:0.72rem;          /* 11px - metadata */
+  --fs-sm:0.78rem;          /* 12px - captions */
+  --fs-base:0.85rem;        /* 13.5px - texto base denso */
+  --fs-md:0.92rem;          /* 14.5px - texto destacado */
+  --fs-lg:1.05rem;          /* 17px - subtitulos */
+  --fs-xl:1.25rem;          /* 20px - titulos card */
+  --fs-2xl:1.8rem;          /* 29px - titulos página */
+  --fs-3xl:2.4rem;          /* 38px - titulos dashboard */
+
+  /* ── ESPACIADO ───────────────────────────────────────────────── */
+  --sp-1:4px;
+  --sp-2:8px;
+  --sp-3:12px;
+  --sp-4:16px;
+  --sp-5:24px;
+  --sp-6:32px;
+  --sp-7:48px;
+  --sp-8:64px;
+}

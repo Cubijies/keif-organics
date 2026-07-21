@@ -1,0 +1,8709 @@
+[
+  {
+    "id": 1,
+    "pais": "Ecuador",
+    "organismo": "ARCSA",
+    "norma_codigo": "ARCSA 031-2015",
+    "norma_nombre": "Reglamento Sanitario de Alimentos Procesados",
+    "tipo": "aditivos",
+    "fecha_publicacion": "2015-03-13",
+    "fecha_vigencia": "2015-09-13",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Específicas por categoría de alimento",
+    "requisitos_especiales": "Registro sanitario obligatorio, etiquetado según NTE INEN 1334",
+    "url_documento": "https://www.controlsanitario.gob.ec/arcsa-031-2015",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 3,
+        "nombre": "Yogur griego",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 6,
+        "nombre": "Queso fresco",
+        "tipo": "Queso"
+      },
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      },
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "organismo": "ARCSA",
+    "norma_codigo": "ARCSA 051-2015",
+    "norma_nombre": "Reglamento de Aditivos Alimentarios",
+    "pais": "Ecuador",
+    "tipo": "aditivos",
+    "fecha_publicacion": "2015-04-20",
+    "fecha_vigencia": "2015-10-20",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Listado positivo con límites máximos",
+    "requisitos_especiales": "Solo aditivos del Codex listados",
+    "url_documento": "https://www.controlsanitario.gob.ec/arcsa-051-2015",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 3,
+    "pais": "Ecuador",
+    "organismo": "INEN",
+    "norma_codigo": "NTE INEN 0341",
+    "norma_nombre": "Leche cruda. Requisitos",
+    "tipo": "producto",
+    "fecha_publicacion": "2012-08-15",
+    "fecha_vigencia": "2013-02-15",
+    "aditivos_cubiertos": [],
+    "dosis_maximas": "N/A (leche cruda sin aditivos)",
+    "requisitos_especiales": "Calidad composicional e higiénica",
+    "url_documento": "https://www.normalizacion.gob.ec/nte-inen-0341",
+    "aditivos_cubiertos_detalle": [],
+    "productos_aplicables": []
+  },
+  {
+    "id": 4,
+    "pais": "Ecuador",
+    "organismo": "INEN",
+    "norma_codigo": "NTE INEN 2395",
+    "norma_nombre": "Productos lácteos. Quesos. Requisitos",
+    "tipo": "producto",
+    "fecha_publicacion": "2011-11-25",
+    "fecha_vigencia": "2012-05-25",
+    "aditivos_cubiertos": [
+      3,
+      7,
+      10,
+      23,
+      24,
+      28,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Según categorización de quesos",
+    "requisitos_especiales": "Clasificación por humedad y contenido de grasa",
+    "url_documento": "https://www.normalizacion.gob.ec/nte-inen-2395",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 5,
+    "pais": "Ecuador",
+    "organismo": "INEN",
+    "norma_codigo": "NTE INEN 1334",
+    "norma_nombre": "Etiquetado de productos alimenticios para consumo humano",
+    "tipo": "etiquetado",
+    "fecha_publicacion": "2012-08-15",
+    "fecha_vigencia": "2013-08-15",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "N/A (norma de etiquetado)",
+    "requisitos_especiales": "Declaración de función del aditivo y nombre o código INS",
+    "url_documento": "https://www.normalizacion.gob.ec/nte-inen-1334",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 6,
+    "pais": "Internacional",
+    "organismo": "Codex Alimentarius",
+    "norma_codigo": "CXS 192-1995",
+    "norma_nombre": "Norma General para los Aditivos Alimentarios (GSFA)",
+    "tipo": "aditivos",
+    "fecha_publicacion": "1995-01-01",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Tablas por categoría alimentaria 01.0 (productos lácteos)",
+    "requisitos_especiales": "Armonización internacional, referencia para OMC",
+    "url_documento": "https://www.fao.org/fao-who-codexalimentarius/cxs-192-1995",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 3,
+        "nombre": "Yogur griego",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 6,
+        "nombre": "Queso fresco",
+        "tipo": "Queso"
+      },
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      },
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "pais": "Internacional",
+    "organismo": "Codex Alimentarius",
+    "norma_codigo": "CXS 243-2003",
+    "norma_nombre": "Norma para leches fermentadas",
+    "tipo": "producto",
+    "fecha_publicacion": "2003-07-15",
+    "fecha_vigencia": "2023-07-15",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      4,
+      10,
+      11,
+      13,
+      14,
+      15,
+      20,
+      23,
+      24,
+      25,
+      26,
+      27,
+      31,
+      32,
+      37,
+      48,
+      49,
+      50,
+      51
+    ],
+    "dosis_maximas": "Listado positivo para categoría 01.2.1 y 01.2.2",
+    "requisitos_especiales": "Recuento mínimo de bacterias lácticas 1x10^7 UFC/g",
+    "url_documento": "https://www.fao.org/fao-who-codexalimentarius/cxs-243-2003",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 8,
+    "pais": "Internacional",
+    "organismo": "Codex Alimentarius",
+    "norma_codigo": "CXS 283-1978",
+    "norma_nombre": "Norma General para el Queso",
+    "tipo": "producto",
+    "fecha_publicacion": "1978-01-01",
+    "fecha_vigencia": "2023-01-01",
+    "aditivos_cubiertos": [
+      3,
+      7,
+      10,
+      23,
+      24,
+      28,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Según subcategorías de queso",
+    "requisitos_especiales": "Mínimo de materia grasa de leche",
+    "url_documento": "https://www.fao.org/fao-who-codexalimentarius/cxs-283-1978",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 9,
+    "pais": "Internacional",
+    "organismo": "Codex Alimentarius",
+    "norma_codigo": "CXS 281-1971",
+    "norma_nombre": "Norma para Queso Fundido",
+    "tipo": "producto",
+    "fecha_publicacion": "1971-01-01",
+    "fecha_vigencia": "2023-01-01",
+    "aditivos_cubiertos": [
+      3,
+      7,
+      10,
+      23,
+      24,
+      25,
+      28,
+      29,
+      30,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Sales fundentes hasta 40 g/kg (como P2O5)",
+    "requisitos_especiales": "Mínimo 50% de queso en la composición",
+    "url_documento": "https://www.fao.org/fao-who-codexalimentarius/cxs-281-1971",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 10,
+    "pais": "Internacional",
+    "organismo": "Codex Alimentarius",
+    "norma_codigo": "CXS 1-1985",
+    "norma_nombre": "Norma General para el Etiquetado de Alimentos Preenvasados",
+    "tipo": "etiquetado",
+    "fecha_publicacion": "1985-01-01",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "N/A (norma de etiquetado)",
+    "requisitos_especiales": "Lista de ingredientes con función tecnológica del aditivo",
+    "url_documento": "https://www.fao.org/fao-who-codexalimentarius/cxs-1-1985",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 11,
+    "pais": "Estados Unidos",
+    "organismo": "FDA",
+    "norma_codigo": "21 CFR 172",
+    "norma_nombre": "Food Additives Permitted for Direct Addition to Food for Human Consumption",
+    "tipo": "aditivos",
+    "fecha_publicacion": "1977-04-01",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Tablas por aditivo y categoría alimentaria",
+    "requisitos_especiales": "Petición GRAS o aprobación FDA",
+    "url_documento": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-172",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 3,
+        "nombre": "Yogur griego",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 6,
+        "nombre": "Queso fresco",
+        "tipo": "Queso"
+      },
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      },
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "pais": "Estados Unidos",
+    "organismo": "FDA",
+    "norma_codigo": "21 CFR 184",
+    "norma_nombre": "Direct Food Substances Affirmed as Generally Recognized as Safe (GRAS)",
+    "tipo": "aditivos",
+    "fecha_publicacion": "1982-01-01",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      3,
+      4,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      23,
+      31,
+      32,
+      37,
+      38,
+      40
+    ],
+    "dosis_maximas": "GMP (Good Manufacturing Practices)",
+    "requisitos_especiales": "Sin límites cuantitativos para muchos GRAS",
+    "url_documento": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-184",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 13,
+    "pais": "Estados Unidos",
+    "organismo": "FDA",
+    "norma_codigo": "21 CFR 131",
+    "norma_nombre": "Milk and Cream",
+    "tipo": "producto",
+    "fecha_publicacion": "1976-01-01",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      31,
+      37,
+      38
+    ],
+    "dosis_maximas": "Limitado, según categoría",
+    "requisitos_especiales": "Estándares de identidad",
+    "url_documento": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-131",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 14,
+    "pais": "Estados Unidos",
+    "organismo": "FDA",
+    "norma_codigo": "21 CFR 133",
+    "norma_nombre": "Cheeses and Related Cheese Products",
+    "tipo": "producto",
+    "fecha_publicacion": "1976-01-01",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      3,
+      7,
+      10,
+      23,
+      24,
+      28,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Por variedad de queso",
+    "requisitos_especiales": "Estándares de identidad por variedad",
+    "url_documento": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-133",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 15,
+    "pais": "Estados Unidos",
+    "organismo": "FDA",
+    "norma_codigo": "21 CFR 101",
+    "norma_nombre": "Food Labeling",
+    "tipo": "etiquetado",
+    "fecha_publicacion": "1993-01-06",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "N/A (norma de etiquetado)",
+    "requisitos_especiales": "Nutrition Facts, declaraciones de alérgenos",
+    "url_documento": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 16,
+    "pais": "Unión Europea",
+    "organismo": "Comisión Europea",
+    "norma_codigo": "Reglamento (UE) 1333/2008",
+    "norma_nombre": "Sobre aditivos alimentarios",
+    "tipo": "aditivos",
+    "fecha_publicacion": "2008-12-31",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Anexo II, parte E por categoría",
+    "requisitos_especiales": "Carry-over principle, autorización por aditivo",
+    "url_documento": "https://eur-lex.europa.eu/eli/reg/2008/1333",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 3,
+        "nombre": "Yogur griego",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 6,
+        "nombre": "Queso fresco",
+        "tipo": "Queso"
+      },
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      },
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "pais": "Unión Europea",
+    "organismo": "Comisión Europea",
+    "norma_codigo": "Reglamento (UE) 231/2012",
+    "norma_nombre": "Especificaciones de aditivos alimentarios",
+    "tipo": "aditivos",
+    "fecha_publicacion": "2012-03-09",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Especificaciones de pureza",
+    "requisitos_especiales": "Métodos de análisis y criterios de pureza",
+    "url_documento": "https://eur-lex.europa.eu/eli/reg/2012/231",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 18,
+    "pais": "Unión Europea",
+    "organismo": "Comisión Europea",
+    "norma_codigo": "Reglamento (UE) 1169/2011",
+    "norma_nombre": "Sobre la información alimentaria facilitada al consumidor (FIC)",
+    "tipo": "etiquetado",
+    "fecha_publicacion": "2011-10-25",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "N/A (norma de etiquetado)",
+    "requisitos_especiales": "Declaración de alérgenos, código E obligatorio",
+    "url_documento": "https://eur-lex.europa.eu/eli/reg/2011/1169",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 19,
+    "pais": "Unión Europea",
+    "organismo": "Comisión Europea",
+    "norma_codigo": "Reglamento (CE) 2073/2005",
+    "norma_nombre": "Criterios microbiológicos aplicables a los productos alimenticios",
+    "tipo": "microbiología",
+    "fecha_publicacion": "2005-11-15",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [],
+    "dosis_maximas": "N/A (criterios microbiológicos)",
+    "requisitos_especiales": "Límites microbiológicos por categoría",
+    "url_documento": "https://eur-lex.europa.eu/eli/reg/2005/2073",
+    "aditivos_cubiertos_detalle": [],
+    "productos_aplicables": []
+  },
+  {
+    "id": 20,
+    "pais": "Unión Europea",
+    "organismo": "EFSA",
+    "norma_codigo": "Reglamento (UE) 257/2010",
+    "norma_nombre": "Programa de reevaluación de aditivos alimentarios",
+    "tipo": "aditivos",
+    "fecha_publicacion": "2010-03-25",
+    "fecha_vigencia": "2024-12-31",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Reevaluación científica de IDA",
+    "requisitos_especiales": "Evaluación de seguridad por EFSA",
+    "url_documento": "https://eur-lex.europa.eu/eli/reg/2010/257",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 21,
+    "pais": "MERCOSUR",
+    "organismo": "GMC MERCOSUR",
+    "norma_codigo": "Resolución GMC 11/93",
+    "norma_nombre": "Reglamento Técnico MERCOSUR sobre Aditivos Alimentarios",
+    "tipo": "aditivos",
+    "fecha_publicacion": "1993-12-13",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Listado positivo por categoría",
+    "requisitos_especiales": "Armonización entre países miembros",
+    "url_documento": "https://www.mercosur.int/resolucion-gmc-11-93",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 3,
+        "nombre": "Yogur griego",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 6,
+        "nombre": "Queso fresco",
+        "tipo": "Queso"
+      },
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      },
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "pais": "MERCOSUR",
+    "organismo": "GMC MERCOSUR",
+    "norma_codigo": "Resolución GMC 46/98",
+    "norma_nombre": "Reglamento Técnico MERCOSUR sobre Aditivos en Productos Lácteos",
+    "tipo": "aditivos",
+    "fecha_publicacion": "1998-12-09",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Tablas específicas para productos lácteos",
+    "requisitos_especiales": "Funciones tecnológicas declaradas",
+    "url_documento": "https://www.mercosur.int/resolucion-gmc-46-98",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 23,
+    "pais": "MERCOSUR",
+    "organismo": "GMC MERCOSUR",
+    "norma_codigo": "Resolución GMC 26/03",
+    "norma_nombre": "Reglamento Técnico MERCOSUR sobre Etiquetado de Alimentos Envasados",
+    "tipo": "etiquetado",
+    "fecha_publicacion": "2003-12-12",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "N/A (norma de etiquetado)",
+    "requisitos_especiales": "Declaración de función del aditivo y nombre/INS",
+    "url_documento": "https://www.mercosur.int/resolucion-gmc-26-03",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 24,
+    "pais": "MERCOSUR",
+    "organismo": "GMC MERCOSUR",
+    "norma_codigo": "Resolución GMC 79/94",
+    "norma_nombre": "Reglamento Técnico sobre Identidad y Calidad de Quesos",
+    "tipo": "producto",
+    "fecha_publicacion": "1994-12-13",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      3,
+      7,
+      10,
+      23,
+      24,
+      28,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Según variedad de queso",
+    "requisitos_especiales": "Clasificación por humedad",
+    "url_documento": "https://www.mercosur.int/resolucion-gmc-79-94",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 25,
+    "pais": "MERCOSUR",
+    "organismo": "GMC MERCOSUR",
+    "norma_codigo": "Resolución GMC 47/99",
+    "norma_nombre": "Reglamento Técnico de Identidad y Calidad de Leches Fermentadas",
+    "tipo": "producto",
+    "fecha_publicacion": "1999-12-09",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      4,
+      10,
+      11,
+      13,
+      14,
+      15,
+      20,
+      23,
+      24,
+      25,
+      26,
+      27,
+      31,
+      32,
+      37,
+      48,
+      49,
+      50,
+      51
+    ],
+    "dosis_maximas": "Listado positivo para leches fermentadas",
+    "requisitos_especiales": "Mínimo de bacterias lácticas",
+    "url_documento": "https://www.mercosur.int/resolucion-gmc-47-99",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 26,
+    "pais": "Canadá",
+    "organismo": "Health Canada",
+    "norma_codigo": "SOR/2018-69",
+    "norma_nombre": "List of Permitted Preservatives (Lists of Permitted Food Additives)",
+    "tipo": "aditivos",
+    "fecha_publicacion": "2018-06-27",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "dosis_maximas": "Listas por clase de aditivo",
+    "requisitos_especiales": "Marketing Authorization por clase",
+    "url_documento": "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/food-additives/lists-permitted",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 27,
+    "pais": "Chile",
+    "organismo": "Ministerio de Salud (MINSAL)",
+    "norma_codigo": "Decreto Supremo 977/96",
+    "norma_nombre": "Reglamento Sanitario de los Alimentos",
+    "tipo": "aditivos",
+    "fecha_publicacion": "1997-05-13",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Artículos 136-148 por categoría",
+    "requisitos_especiales": "Etiquetado de sellos para altos en azúcar/sodio/grasas",
+    "url_documento": "https://www.minsal.cl/decreto-supremo-977-96",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 28,
+    "pais": "Perú",
+    "organismo": "DIGESA",
+    "norma_codigo": "RM 591-2008/MINSA",
+    "norma_nombre": "Manual de Aditivos Alimentarios y Coadyuvantes de Elaboración",
+    "tipo": "aditivos",
+    "fecha_publicacion": "2008-08-12",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Listado positivo armonizado con Codex",
+    "requisitos_especiales": "Registro sanitario obligatorio",
+    "url_documento": "https://www.digesa.minsa.gob.pe/rm-591-2008-minsa",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 29,
+    "pais": "Colombia",
+    "organismo": "INVIMA",
+    "norma_codigo": "Resolución 11488/2011",
+    "norma_nombre": "Reglamento Técnico sobre Requisitos Sanitarios de Aditivos Alimentarios",
+    "tipo": "aditivos",
+    "fecha_publicacion": "2011-08-25",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Listado positivo por categoría",
+    "requisitos_especiales": "Registro sanitario INVIMA",
+    "url_documento": "https://www.invima.gov.co/resolucion-11488-2011",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  },
+  {
+    "id": 30,
+    "pais": "Argentina",
+    "organismo": "SENASA/ANMAT",
+    "norma_codigo": "Resolución Conjunta 17/2019 y 3/2019",
+    "norma_nombre": "Lista de Aditivos Alimentarios Autorizados",
+    "tipo": "aditivos",
+    "fecha_publicacion": "2019-02-22",
+    "fecha_vigencia": "2024-01-01",
+    "aditivos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "dosis_maximas": "Armonizado con MERCOSUR",
+    "requisitos_especiales": "Código Alimentario Argentino (CAA)",
+    "url_documento": "https://www.anmat.gov.ar/resolucion-conjunta-17-2019",
+    "aditivos_cubiertos_detalle": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ],
+    "productos_aplicables": []
+  }
+]

@@ -1,0 +1,597 @@
+{
+  "01.1": {
+    "nombre": "Leche en polvo y crema en polvo",
+    "funciones": {
+      "ANTIOXIDANTES": {
+        "300": {
+          "limite": "0.05 g/100g",
+          "nota": "solos o combinados, expresados como ácido ascórbico",
+          "aditivos": [
+            "300 Acido ascórbico L-",
+            "301 Ascorbato de sodio",
+            "304 Palmitato de ascorbilo"
+          ]
+        },
+        "307": {
+          "limite": "0.02 g/100g",
+          "nota": "solos o combinados, expresados como tocoferoles totales",
+          "aditivos": [
+            "307a Tocoferol d-α",
+            "307b Tocoferol concentrado mezcla",
+            "307c Tocoferol dl-α"
+          ]
+        }
+      },
+      "ESTABILIZANTES": {
+        "citratos": {
+          "limite": "0.5 g/100g",
+          "nota": "Solo leches en polvo reconstituidas >50°C o tratamiento UHT",
+          "aditivos": [
+            "331(i)",
+            "331(iii)",
+            "332(i)",
+            "332(ii)"
+          ]
+        },
+        "fosfatos": {
+          "limite": "0.49 g/100g",
+          "nota": "Como P2O5, solo leches reconstituidas >50°C",
+          "aditivos": [
+            "339(i)",
+            "339(ii)",
+            "339(iii)",
+            "340(i)",
+            "340(ii)",
+            "340(iii)",
+            "341(i)",
+            "341(ii)",
+            "341(iii)",
+            "342(i)",
+            "342(ii)",
+            "343(i)",
+            "343(ii)",
+            "343(iii)",
+            "450(i)",
+            "450(ii)",
+            "450(iii)",
+            "450(v)",
+            "450(vi)",
+            "450(vii)",
+            "450(ix)",
+            "451(i)",
+            "451(ii)",
+            "452(i)",
+            "452(ii)",
+            "452(iii)",
+            "452(iv)",
+            "452(v)"
+          ]
+        }
+      },
+      "EMULSIONANTES": {
+        "322(i)": {
+          "limite": "0.5 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Lecitina"
+          ]
+        },
+        "474": {
+          "limite": "2.5 g/100g",
+          "nota": "Solo crema en polvo",
+          "aditivos": [
+            "Monoglicéridos y diglicéridos"
+          ]
+        }
+      }
+    }
+  },
+  "01.2.1": {
+    "nombre": "Leches fermentadas sin adiciones",
+    "funciones": {
+      "ESTABILIZANTES": {
+        "331(iii)": {
+          "limite": "0.05 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Citrato trisódico"
+          ]
+        },
+        "471": {
+          "limite": "quantum satis",
+          "nota": "",
+          "aditivos": [
+            "Mono y diglicéridos"
+          ]
+        }
+      },
+      "ESPESANTES": {
+        "todas_gomas": {
+          "limite": "0.5 g/100g",
+          "nota": "solos o combinados",
+          "aditivos": [
+            "400-418",
+            "425",
+            "427",
+            "428",
+            "440",
+            "460(i)",
+            "460(ii)",
+            "461",
+            "463",
+            "464",
+            "465",
+            "466"
+          ]
+        }
+      }
+    }
+  },
+  "01.2.2": {
+    "nombre": "Leches fermentadas aromatizadas/con agregados",
+    "funciones": {
+      "ACIDULANTES": {
+        "270": {
+          "limite": "quantum satis",
+          "nota": "",
+          "aditivos": [
+            "Acido láctico"
+          ]
+        },
+        "296": {
+          "limite": "quantum satis",
+          "nota": "",
+          "aditivos": [
+            "Acido málico"
+          ]
+        },
+        "330": {
+          "limite": "quantum satis",
+          "nota": "",
+          "aditivos": [
+            "Acido cítrico"
+          ]
+        },
+        "334": {
+          "limite": "0.5 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Acido tartárico"
+          ]
+        }
+      },
+      "COLORANTES": {
+        "100(i)": {
+          "limite": "0.008 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Curcumina"
+          ]
+        },
+        "101": {
+          "limite": "0.003 g/100g",
+          "nota": "solos o combinados",
+          "aditivos": [
+            "Riboflavina"
+          ]
+        },
+        "110": {
+          "limite": "0.005 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Amarillo ocaso"
+          ]
+        },
+        "120": {
+          "limite": "0.01 g/100g",
+          "nota": "como ácido carmínico",
+          "aditivos": [
+            "Carmines"
+          ]
+        },
+        "122": {
+          "limite": "0.005 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Azorrubina"
+          ]
+        },
+        "124": {
+          "limite": "0.005 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Ponceau 4R"
+          ]
+        },
+        "129": {
+          "limite": "0.005 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Rojo Allura"
+          ]
+        },
+        "132": {
+          "limite": "0.005 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Indigotina"
+          ]
+        },
+        "133": {
+          "limite": "0.005 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Azul Brillante"
+          ]
+        },
+        "140": {
+          "limite": "quantum satis",
+          "nota": "",
+          "aditivos": [
+            "Clorofilas"
+          ]
+        },
+        "150a": {
+          "limite": "quantum satis",
+          "nota": "",
+          "aditivos": [
+            "Caramelo I"
+          ]
+        },
+        "150b": {
+          "limite": "0.05 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Caramelo II"
+          ]
+        },
+        "150c": {
+          "limite": "0.05 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Caramelo III"
+          ]
+        },
+        "150d": {
+          "limite": "0.05 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Caramelo IV"
+          ]
+        },
+        "160a": {
+          "limite": "0.005 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Beta-caroteno"
+          ]
+        },
+        "160b": {
+          "limite": "0.002 g/100g",
+          "nota": "como bixina/norbixina",
+          "aditivos": [
+            "Annato"
+          ]
+        },
+        "162": {
+          "limite": "quantum satis",
+          "nota": "",
+          "aditivos": [
+            "Rojo remolacha"
+          ]
+        },
+        "163": {
+          "limite": "0.01 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Extracto piel uva/grosella"
+          ]
+        },
+        "183": {
+          "limite": "0.03 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Azul jenipapo"
+          ]
+        }
+      },
+      "ESPESANTES": {
+        "todas_gomas": {
+          "limite": "0.5 g/100g",
+          "nota": "solos o combinados",
+          "aditivos": [
+            "400-418",
+            "425",
+            "427",
+            "428",
+            "440",
+            "460(i)",
+            "461",
+            "463",
+            "464",
+            "465",
+            "466"
+          ]
+        },
+        "427": {
+          "limite": "0.25 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Goma cassia"
+          ]
+        },
+        "440": {
+          "limite": "1.0 g/100g",
+          "nota": "solos o combinados",
+          "aditivos": [
+            "Pectinas"
+          ]
+        }
+      }
+    }
+  },
+  "01.3.1": {
+    "nombre": "Quesos no sometidos a maduración (frescos)",
+    "funciones": {
+      "CONSERVANTES": {
+        "sorbicos": {
+          "limite": "0.1 g/100g",
+          "nota": "como ácido sórbico",
+          "aditivos": [
+            "200",
+            "202",
+            "203"
+          ]
+        },
+        "234": {
+          "limite": "0.00125 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Nisina"
+          ]
+        },
+        "235": {
+          "limite": "0.004 g/100g",
+          "nota": "superficial, 2 mg/dm²",
+          "aditivos": [
+            "Pimaricina"
+          ]
+        },
+        "propionicos": {
+          "limite": "0.3 g/100g",
+          "nota": "como ácido propiónico, humedad ≥55%",
+          "aditivos": [
+            "280",
+            "281",
+            "282",
+            "283"
+          ]
+        }
+      },
+      "COLORANTES": {
+        "100(i)": {
+          "limite": "0.03 g/100g",
+          "nota": "solo superficie quesos",
+          "aditivos": [
+            "Curcumina"
+          ]
+        },
+        "150c": {
+          "limite": "1.5 g/100g",
+          "nota": "solo quesos aromatizados",
+          "aditivos": [
+            "Caramelo III"
+          ]
+        },
+        "150d": {
+          "limite": "5 g/100g",
+          "nota": "solo quesos aromatizados",
+          "aditivos": [
+            "Caramelo IV"
+          ]
+        },
+        "928": {
+          "limite": "0.20 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Peróxido benzoilo"
+          ]
+        }
+      },
+      "ESPESANTES": {
+        "todas_gomas": {
+          "limite": "0.5 g/100g",
+          "nota": "humedad ≥55%",
+          "aditivos": [
+            "400-418",
+            "425",
+            "427",
+            "428",
+            "440",
+            "460",
+            "466"
+          ]
+        }
+      }
+    }
+  },
+  "01.3.2": {
+    "nombre": "Quesos madurados (incl. mohos)",
+    "funciones": {
+      "CONSERVANTES": {
+        "sorbicos": {
+          "limite": "0.1 g/100g",
+          "nota": "solo superficie",
+          "aditivos": [
+            "200",
+            "202",
+            "203"
+          ]
+        },
+        "234": {
+          "limite": "0.00125 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Nisina"
+          ]
+        },
+        "235": {
+          "limite": "0.004 g/100g",
+          "nota": "superficial, 2 mg/dm²",
+          "aditivos": [
+            "Pimaricina"
+          ]
+        },
+        "nitratos": {
+          "limite": "0.0035 g/100g",
+          "nota": "como nitrato, humedad ≤45.9%",
+          "aditivos": [
+            "251",
+            "252"
+          ]
+        },
+        "propionicos": {
+          "limite": "0.3 g/100g",
+          "nota": "solo superficie",
+          "aditivos": [
+            "280",
+            "282",
+            "283"
+          ]
+        },
+        "1105": {
+          "limite": "quantum satis",
+          "nota": "humedad ≤45.9%",
+          "aditivos": [
+            "Lisozima"
+          ]
+        }
+      },
+      "AGENTE_GLASEANTE": {
+        "905c(i)": {
+          "limite": "3 g/100g",
+          "nota": "solo corteza",
+          "aditivos": [
+            "Cera microcristalina"
+          ]
+        }
+      }
+    }
+  },
+  "01.3.4": {
+    "nombre": "Quesos procesados o fundidos (incl. polvo)",
+    "funciones": {
+      "SALES_EMULSIONANTES": {
+        "citratos": {
+          "limite": "quantum satis",
+          "nota": "",
+          "aditivos": [
+            "331",
+            "332",
+            "333"
+          ]
+        },
+        "fosfatos": {
+          "limite": "2 g/100g",
+          "nota": "como P2O5, solos o combinados",
+          "aditivos": [
+            "339",
+            "340",
+            "341",
+            "342",
+            "343",
+            "450",
+            "451",
+            "452"
+          ]
+        },
+        "tartratos": {
+          "limite": "3 g/100g",
+          "nota": "como ácido tartárico",
+          "aditivos": [
+            "334",
+            "335",
+            "336",
+            "337"
+          ]
+        }
+      },
+      "EMULSIONANTES": {
+        "322(i)": {
+          "limite": "quantum satis",
+          "nota": "",
+          "aditivos": [
+            "Lecitina"
+          ]
+        },
+        "472e": {
+          "limite": "1.0 g/100g",
+          "nota": "DATEM",
+          "aditivos": [
+            "Ésteres diacetil-tartáricos"
+          ]
+        },
+        "473": {
+          "limite": "0.3 g/100g",
+          "nota": "solos o combinados",
+          "aditivos": [
+            "Sucroésteres"
+          ]
+        },
+        "475": {
+          "limite": "0.5 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Poliglicerol ésteres"
+          ]
+        },
+        "476": {
+          "limite": "0.05 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Poliglicerol polirricinoleato"
+          ]
+        }
+      },
+      "CONSERVANTES": {
+        "sorbicos": {
+          "limite": "0.1 g/100g",
+          "nota": "como ácido sórbico",
+          "aditivos": [
+            "200",
+            "202",
+            "203"
+          ]
+        },
+        "243": {
+          "limite": "0.02 g/100g",
+          "nota": "",
+          "aditivos": [
+            "Etil-Lauroil arginato"
+          ]
+        },
+        "propionicos": {
+          "limite": "0.1 g/100g",
+          "nota": "como ácido propiónico",
+          "aditivos": [
+            "280",
+            "281",
+            "282",
+            "283"
+          ]
+        }
+      },
+      "RESALTADORES_SABOR": {
+        "todos": {
+          "limite": "quantum satis",
+          "nota": "",
+          "aditivos": [
+            "620-625 glutamatos",
+            "627-629 guanilatos",
+            "630-633 inosinatos"
+          ]
+        }
+      }
+    }
+  }
+}

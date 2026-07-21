@@ -1,0 +1,1728 @@
+{
+  "NTE INEN 2395:2011": {
+    "norma_codigo": "NTE INEN 2395:2011",
+    "norma_nombre": "Leches fermentadas / yogur",
+    "total_aditivos": 55,
+    "tabla_dosis": [
+      {
+        "e": "E202",
+        "nombre": "Sorbato de potasio",
+        "funcion": "Conservante",
+        "dosis": 300
+      },
+      {
+        "e": "E211",
+        "nombre": "Benzoato sódico",
+        "funcion": "Conservante",
+        "dosis": 300
+      },
+      {
+        "e": "E250",
+        "nombre": "Nitrito sódico",
+        "funcion": "Conservante",
+        "dosis": 0
+      },
+      {
+        "e": "E251",
+        "nombre": "Nitrato sódico",
+        "funcion": "Conservante",
+        "dosis": 0
+      },
+      {
+        "e": "E235",
+        "nombre": "Natamicina / Pimaricina",
+        "funcion": "Conservante superficie",
+        "dosis": 0
+      },
+      {
+        "e": "E234",
+        "nombre": "Nisina",
+        "funcion": "Conservante bacteriocina",
+        "dosis": 0
+      },
+      {
+        "e": "E200",
+        "nombre": "Ácido sórbico",
+        "funcion": "Conservante",
+        "dosis": 300
+      },
+      {
+        "e": "E282",
+        "nombre": "Propionato cálcico",
+        "funcion": "Conservante",
+        "dosis": "-"
+      },
+      {
+        "e": "E1105",
+        "nombre": "Lisozima / Muramidasa",
+        "funcion": "Conservante enzimático",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E239",
+        "nombre": "Hexamina",
+        "funcion": "Conservante",
+        "dosis": "0"
+      },
+      {
+        "e": "E401",
+        "nombre": "Alginato Na",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E407",
+        "nombre": "Carragenina",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E412",
+        "nombre": "Guar",
+        "funcion": "Espesante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E415",
+        "nombre": "Xantana",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E440",
+        "nombre": "Pectina",
+        "funcion": "Gelificante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E466",
+        "nombre": "CMC",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E410",
+        "nombre": "LBG",
+        "funcion": "Espesante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E414",
+        "nombre": "Acacia",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E425",
+        "nombre": "Konjac",
+        "funcion": "Gelificante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E417",
+        "nombre": "Tara",
+        "funcion": "Espesante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E1400-1451",
+        "nombre": "Almidón mod",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E460(i)",
+        "nombre": "MCC",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E322",
+        "nombre": "Lecitina",
+        "funcion": "Emulsionante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E471",
+        "nombre": "M/DG",
+        "funcion": "Emulsionante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E475",
+        "nombre": "PGE",
+        "funcion": "Emulsionante",
+        "dosis": "2000"
+      },
+      {
+        "e": "E481",
+        "nombre": "SSL",
+        "funcion": "Emulsionante",
+        "dosis": "5000"
+      },
+      {
+        "e": "E433",
+        "nombre": "Tween 80",
+        "funcion": "Emulsionante",
+        "dosis": "1000"
+      },
+      {
+        "e": "E491-495",
+        "nombre": "Span",
+        "funcion": "Emulsionante",
+        "dosis": "-"
+      },
+      {
+        "e": "E484",
+        "nombre": "-",
+        "funcion": "Emulsionante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E472g",
+        "nombre": "SMG",
+        "funcion": "Emulsionante",
+        "dosis": "5000"
+      },
+      {
+        "e": "E330",
+        "nombre": "Ác. cítrico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E270",
+        "nombre": "Ác. láctico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E260",
+        "nombre": "Ác. acético",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E338",
+        "nombre": "Ác. fosfórico",
+        "funcion": "Acidulante",
+        "dosis": "BPF P2O5"
+      },
+      {
+        "e": "E575",
+        "nombre": "GDL",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E296",
+        "nombre": "Ác. málico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E300",
+        "nombre": "Vit. C",
+        "funcion": "Antioxidante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E301",
+        "nombre": "Asc. Na",
+        "funcion": "Antioxidante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E306-309",
+        "nombre": "Vit. E",
+        "funcion": "Antioxidante",
+        "dosis": "200*"
+      },
+      {
+        "e": "E320",
+        "nombre": "BHA",
+        "funcion": "Antioxidante",
+        "dosis": "-"
+      },
+      {
+        "e": "E321",
+        "nombre": "BHT",
+        "funcion": "Antioxidante",
+        "dosis": "-"
+      },
+      {
+        "e": "E160b",
+        "nombre": "Achiote",
+        "funcion": "Colorante",
+        "dosis": "10-50"
+      },
+      {
+        "e": "E160a",
+        "nombre": "Beta-caroteno",
+        "funcion": "Colorante",
+        "dosis": "100"
+      },
+      {
+        "e": "E100",
+        "nombre": "Cúrcuma",
+        "funcion": "Colorante",
+        "dosis": "150"
+      },
+      {
+        "e": "E162",
+        "nombre": "Betanina",
+        "funcion": "Colorante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E150a-d",
+        "nombre": "Caramelo",
+        "funcion": "Colorante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E140/141",
+        "nombre": "Clorofila",
+        "funcion": "Colorante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E951",
+        "nombre": "Aspartamo",
+        "funcion": "Edulcorante",
+        "dosis": 600
+      },
+      {
+        "e": "E955",
+        "nombre": "Sucralosa",
+        "funcion": "Edulcorante",
+        "dosis": 400
+      },
+      {
+        "e": "E950",
+        "nombre": "Ace-K",
+        "funcion": "Edulcorante",
+        "dosis": 350
+      },
+      {
+        "e": "E954",
+        "nombre": "Sacarina",
+        "funcion": "Edulcorante",
+        "dosis": 100
+      },
+      {
+        "e": "E960",
+        "nombre": "Estevia",
+        "funcion": "Edulcorante natural",
+        "dosis": "200"
+      },
+      {
+        "e": "E331(iii)",
+        "nombre": "Citrato Na",
+        "funcion": "Sal fundente",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E452(i)",
+        "nombre": "Polifosfato Na",
+        "funcion": "Sal fundente",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E339(ii)",
+        "nombre": "DSP",
+        "funcion": "Sal fundente",
+        "dosis": "BPF"
+      }
+    ]
+  },
+  "NTE INEN 1528:2012": {
+    "norma_codigo": "NTE INEN 1528:2012",
+    "norma_nombre": "Quesos frescos no madurados",
+    "total_aditivos": 55,
+    "tabla_dosis": [
+      {
+        "e": "E202",
+        "nombre": "Sorbato de potasio",
+        "funcion": "Conservante",
+        "dosis": 1000
+      },
+      {
+        "e": "E211",
+        "nombre": "Benzoato sódico",
+        "funcion": "Conservante",
+        "dosis": "No"
+      },
+      {
+        "e": "E250",
+        "nombre": "Nitrito sódico",
+        "funcion": "Conservante",
+        "dosis": 0
+      },
+      {
+        "e": "E251",
+        "nombre": "Nitrato sódico",
+        "funcion": "Conservante",
+        "dosis": 50
+      },
+      {
+        "e": "E235",
+        "nombre": "Natamicina / Pimaricina",
+        "funcion": "Conservante superficie",
+        "dosis": "2 mg/dm2 Sí"
+      },
+      {
+        "e": "E234",
+        "nombre": "Nisina",
+        "funcion": "Conservante bacteriocina",
+        "dosis": 12.5
+      },
+      {
+        "e": "E200",
+        "nombre": "Ácido sórbico",
+        "funcion": "Conservante",
+        "dosis": 1000
+      },
+      {
+        "e": "E282",
+        "nombre": "Propionato cálcico",
+        "funcion": "Conservante",
+        "dosis": "3000 sup"
+      },
+      {
+        "e": "E1105",
+        "nombre": "Lisozima / Muramidasa",
+        "funcion": "Conservante enzimático",
+        "dosis": "BPF 500 mg/kg"
+      },
+      {
+        "e": "E239",
+        "nombre": "Hexamina",
+        "funcion": "Conservante",
+        "dosis": "0"
+      },
+      {
+        "e": "E401",
+        "nombre": "Alginato Na",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E407",
+        "nombre": "Carragenina",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E412",
+        "nombre": "Guar",
+        "funcion": "Espesante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E415",
+        "nombre": "Xantana",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E440",
+        "nombre": "Pectina",
+        "funcion": "Gelificante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E466",
+        "nombre": "CMC",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E410",
+        "nombre": "LBG",
+        "funcion": "Espesante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E414",
+        "nombre": "Acacia",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E425",
+        "nombre": "Konjac",
+        "funcion": "Gelificante",
+        "dosis": "-"
+      },
+      {
+        "e": "E417",
+        "nombre": "Tara",
+        "funcion": "Espesante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E1400-1451",
+        "nombre": "Almidón mod",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E460(i)",
+        "nombre": "MCC",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E322",
+        "nombre": "Lecitina",
+        "funcion": "Emulsionante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E471",
+        "nombre": "M/DG",
+        "funcion": "Emulsionante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E475",
+        "nombre": "PGE",
+        "funcion": "Emulsionante",
+        "dosis": "-"
+      },
+      {
+        "e": "E481",
+        "nombre": "SSL",
+        "funcion": "Emulsionante",
+        "dosis": "-"
+      },
+      {
+        "e": "E433",
+        "nombre": "Tween 80",
+        "funcion": "Emulsionante",
+        "dosis": "-"
+      },
+      {
+        "e": "E491-495",
+        "nombre": "Span",
+        "funcion": "Emulsionante",
+        "dosis": "-"
+      },
+      {
+        "e": "E484",
+        "nombre": "-",
+        "funcion": "Emulsionante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E472g",
+        "nombre": "SMG",
+        "funcion": "Emulsionante",
+        "dosis": "10000"
+      },
+      {
+        "e": "E330",
+        "nombre": "Ác. cítrico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E270",
+        "nombre": "Ác. láctico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E260",
+        "nombre": "Ác. acético",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E338",
+        "nombre": "Ác. fosfórico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E575",
+        "nombre": "GDL",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E296",
+        "nombre": "Ác. málico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E300",
+        "nombre": "Vit. C",
+        "funcion": "Antioxidante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E301",
+        "nombre": "Asc. Na",
+        "funcion": "Antioxidante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E306-309",
+        "nombre": "Vit. E",
+        "funcion": "Antioxidante",
+        "dosis": "-"
+      },
+      {
+        "e": "E320",
+        "nombre": "BHA",
+        "funcion": "Antioxidante",
+        "dosis": "-"
+      },
+      {
+        "e": "E321",
+        "nombre": "BHT",
+        "funcion": "Antioxidante",
+        "dosis": "-"
+      },
+      {
+        "e": "E160b",
+        "nombre": "Achiote",
+        "funcion": "Colorante",
+        "dosis": "20-50"
+      },
+      {
+        "e": "E160a",
+        "nombre": "Beta-caroteno",
+        "funcion": "Colorante",
+        "dosis": "35"
+      },
+      {
+        "e": "E100",
+        "nombre": "Cúrcuma",
+        "funcion": "Colorante",
+        "dosis": "-"
+      },
+      {
+        "e": "E162",
+        "nombre": "Betanina",
+        "funcion": "Colorante",
+        "dosis": "-"
+      },
+      {
+        "e": "E150a-d",
+        "nombre": "Caramelo",
+        "funcion": "Colorante",
+        "dosis": "-"
+      },
+      {
+        "e": "E140/141",
+        "nombre": "Clorofila",
+        "funcion": "Colorante",
+        "dosis": "-"
+      },
+      {
+        "e": "E951",
+        "nombre": "Aspartamo",
+        "funcion": "Edulcorante",
+        "dosis": 0
+      },
+      {
+        "e": "E955",
+        "nombre": "Sucralosa",
+        "funcion": "Edulcorante",
+        "dosis": 0
+      },
+      {
+        "e": "E950",
+        "nombre": "Ace-K",
+        "funcion": "Edulcorante",
+        "dosis": 0
+      },
+      {
+        "e": "E954",
+        "nombre": "Sacarina",
+        "funcion": "Edulcorante",
+        "dosis": 0
+      },
+      {
+        "e": "E960",
+        "nombre": "Estevia",
+        "funcion": "Edulcorante natural",
+        "dosis": "0"
+      },
+      {
+        "e": "E331(iii)",
+        "nombre": "Citrato Na",
+        "funcion": "Sal fundente",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E452(i)",
+        "nombre": "Polifosfato Na",
+        "funcion": "Sal fundente",
+        "dosis": "9000"
+      },
+      {
+        "e": "E339(ii)",
+        "nombre": "DSP",
+        "funcion": "Sal fundente",
+        "dosis": "BPF"
+      }
+    ]
+  },
+  "NTE INEN 2604:2012": {
+    "norma_codigo": "NTE INEN 2604:2012",
+    "norma_nombre": "Queso fundido / procesado",
+    "total_aditivos": 55,
+    "tabla_dosis": [
+      {
+        "e": "E202",
+        "nombre": "Sorbato de potasio",
+        "funcion": "Conservante",
+        "dosis": 3000
+      },
+      {
+        "e": "E211",
+        "nombre": "Benzoato sódico",
+        "funcion": "Conservante",
+        "dosis": "No"
+      },
+      {
+        "e": "E250",
+        "nombre": "Nitrito sódico",
+        "funcion": "Conservante",
+        "dosis": 0
+      },
+      {
+        "e": "E251",
+        "nombre": "Nitrato sódico",
+        "funcion": "Conservante",
+        "dosis": 0
+      },
+      {
+        "e": "E235",
+        "nombre": "Natamicina / Pimaricina",
+        "funcion": "Conservante superficie",
+        "dosis": "No"
+      },
+      {
+        "e": "E234",
+        "nombre": "Nisina",
+        "funcion": "Conservante bacteriocina",
+        "dosis": 12.5
+      },
+      {
+        "e": "E200",
+        "nombre": "Ácido sórbico",
+        "funcion": "Conservante",
+        "dosis": 2000
+      },
+      {
+        "e": "E282",
+        "nombre": "Propionato cálcico",
+        "funcion": "Conservante",
+        "dosis": "-"
+      },
+      {
+        "e": "E1105",
+        "nombre": "Lisozima / Muramidasa",
+        "funcion": "Conservante enzimático",
+        "dosis": "-"
+      },
+      {
+        "e": "E239",
+        "nombre": "Hexamina",
+        "funcion": "Conservante",
+        "dosis": "0"
+      },
+      {
+        "e": "E401",
+        "nombre": "Alginato Na",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E407",
+        "nombre": "Carragenina",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E412",
+        "nombre": "Guar",
+        "funcion": "Espesante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E415",
+        "nombre": "Xantana",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E440",
+        "nombre": "Pectina",
+        "funcion": "Gelificante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E466",
+        "nombre": "CMC",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E410",
+        "nombre": "LBG",
+        "funcion": "Espesante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E414",
+        "nombre": "Acacia",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E425",
+        "nombre": "Konjac",
+        "funcion": "Gelificante",
+        "dosis": "-"
+      },
+      {
+        "e": "E417",
+        "nombre": "Tara",
+        "funcion": "Espesante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E1400-1451",
+        "nombre": "Almidón mod",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E460(i)",
+        "nombre": "MCC",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E322",
+        "nombre": "Lecitina",
+        "funcion": "Emulsionante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E471",
+        "nombre": "M/DG",
+        "funcion": "Emulsionante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E475",
+        "nombre": "PGE",
+        "funcion": "Emulsionante",
+        "dosis": "-"
+      },
+      {
+        "e": "E481",
+        "nombre": "SSL",
+        "funcion": "Emulsionante",
+        "dosis": "10000"
+      },
+      {
+        "e": "E433",
+        "nombre": "Tween 80",
+        "funcion": "Emulsionante",
+        "dosis": "-"
+      },
+      {
+        "e": "E491-495",
+        "nombre": "Span",
+        "funcion": "Emulsionante",
+        "dosis": "-"
+      },
+      {
+        "e": "E484",
+        "nombre": "-",
+        "funcion": "Emulsionante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E472g",
+        "nombre": "SMG",
+        "funcion": "Emulsionante",
+        "dosis": "10000"
+      },
+      {
+        "e": "E330",
+        "nombre": "Ác. cítrico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E270",
+        "nombre": "Ác. láctico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E260",
+        "nombre": "Ác. acético",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E338",
+        "nombre": "Ác. fosfórico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E575",
+        "nombre": "GDL",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E296",
+        "nombre": "Ác. málico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E300",
+        "nombre": "Vit. C",
+        "funcion": "Antioxidante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E301",
+        "nombre": "Asc. Na",
+        "funcion": "Antioxidante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E306-309",
+        "nombre": "Vit. E",
+        "funcion": "Antioxidante",
+        "dosis": "-"
+      },
+      {
+        "e": "E320",
+        "nombre": "BHA",
+        "funcion": "Antioxidante",
+        "dosis": "-"
+      },
+      {
+        "e": "E321",
+        "nombre": "BHT",
+        "funcion": "Antioxidante",
+        "dosis": "-"
+      },
+      {
+        "e": "E160b",
+        "nombre": "Achiote",
+        "funcion": "Colorante",
+        "dosis": "50"
+      },
+      {
+        "e": "E160a",
+        "nombre": "Beta-caroteno",
+        "funcion": "Colorante",
+        "dosis": "35"
+      },
+      {
+        "e": "E100",
+        "nombre": "Cúrcuma",
+        "funcion": "Colorante",
+        "dosis": "-"
+      },
+      {
+        "e": "E162",
+        "nombre": "Betanina",
+        "funcion": "Colorante",
+        "dosis": "-"
+      },
+      {
+        "e": "E150a-d",
+        "nombre": "Caramelo",
+        "funcion": "Colorante",
+        "dosis": "-"
+      },
+      {
+        "e": "E140/141",
+        "nombre": "Clorofila",
+        "funcion": "Colorante",
+        "dosis": "-"
+      },
+      {
+        "e": "E951",
+        "nombre": "Aspartamo",
+        "funcion": "Edulcorante",
+        "dosis": 0
+      },
+      {
+        "e": "E955",
+        "nombre": "Sucralosa",
+        "funcion": "Edulcorante",
+        "dosis": 0
+      },
+      {
+        "e": "E950",
+        "nombre": "Ace-K",
+        "funcion": "Edulcorante",
+        "dosis": 0
+      },
+      {
+        "e": "E954",
+        "nombre": "Sacarina",
+        "funcion": "Edulcorante",
+        "dosis": 0
+      },
+      {
+        "e": "E960",
+        "nombre": "Estevia",
+        "funcion": "Edulcorante natural",
+        "dosis": "0"
+      },
+      {
+        "e": "E331(iii)",
+        "nombre": "Citrato Na",
+        "funcion": "Sal fundente",
+        "dosis": "40000"
+      },
+      {
+        "e": "E452(i)",
+        "nombre": "Polifosfato Na",
+        "funcion": "Sal fundente",
+        "dosis": "20000"
+      },
+      {
+        "e": "E339(ii)",
+        "nombre": "DSP",
+        "funcion": "Sal fundente",
+        "dosis": "BPF"
+      }
+    ]
+  },
+  "NTE INEN 706:2013": {
+    "norma_codigo": "NTE INEN 706:2013",
+    "norma_nombre": "Helados",
+    "total_aditivos": 55,
+    "tabla_dosis": [
+      {
+        "e": "E202",
+        "nombre": "Sorbato de potasio",
+        "funcion": "Conservante",
+        "dosis": 1000
+      },
+      {
+        "e": "E211",
+        "nombre": "Benzoato sódico",
+        "funcion": "Conservante",
+        "dosis": "-"
+      },
+      {
+        "e": "E250",
+        "nombre": "Nitrito sódico",
+        "funcion": "Conservante",
+        "dosis": 0
+      },
+      {
+        "e": "E251",
+        "nombre": "Nitrato sódico",
+        "funcion": "Conservante",
+        "dosis": 0
+      },
+      {
+        "e": "E235",
+        "nombre": "Natamicina / Pimaricina",
+        "funcion": "Conservante superficie",
+        "dosis": 0
+      },
+      {
+        "e": "E234",
+        "nombre": "Nisina",
+        "funcion": "Conservante bacteriocina",
+        "dosis": 0
+      },
+      {
+        "e": "E200",
+        "nombre": "Ácido sórbico",
+        "funcion": "Conservante",
+        "dosis": 1000
+      },
+      {
+        "e": "E282",
+        "nombre": "Propionato cálcico",
+        "funcion": "Conservante",
+        "dosis": "-"
+      },
+      {
+        "e": "E1105",
+        "nombre": "Lisozima / Muramidasa",
+        "funcion": "Conservante enzimático",
+        "dosis": "-"
+      },
+      {
+        "e": "E239",
+        "nombre": "Hexamina",
+        "funcion": "Conservante",
+        "dosis": "0"
+      },
+      {
+        "e": "E401",
+        "nombre": "Alginato Na",
+        "funcion": "Estabilizante",
+        "dosis": "10000"
+      },
+      {
+        "e": "E407",
+        "nombre": "Carragenina",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E412",
+        "nombre": "Guar",
+        "funcion": "Espesante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E415",
+        "nombre": "Xantana",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E440",
+        "nombre": "Pectina",
+        "funcion": "Gelificante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E466",
+        "nombre": "CMC",
+        "funcion": "Estabilizante",
+        "dosis": "10000"
+      },
+      {
+        "e": "E410",
+        "nombre": "LBG",
+        "funcion": "Espesante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E414",
+        "nombre": "Acacia",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E425",
+        "nombre": "Konjac",
+        "funcion": "Gelificante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E417",
+        "nombre": "Tara",
+        "funcion": "Espesante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E1400-1451",
+        "nombre": "Almidón mod",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E460(i)",
+        "nombre": "MCC",
+        "funcion": "Estabilizante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E322",
+        "nombre": "Lecitina",
+        "funcion": "Emulsionante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E471",
+        "nombre": "M/DG",
+        "funcion": "Emulsionante",
+        "dosis": "10000"
+      },
+      {
+        "e": "E475",
+        "nombre": "PGE",
+        "funcion": "Emulsionante",
+        "dosis": "5000"
+      },
+      {
+        "e": "E481",
+        "nombre": "SSL",
+        "funcion": "Emulsionante",
+        "dosis": "5000"
+      },
+      {
+        "e": "E433",
+        "nombre": "Tween 80",
+        "funcion": "Emulsionante",
+        "dosis": "1000"
+      },
+      {
+        "e": "E491-495",
+        "nombre": "Span",
+        "funcion": "Emulsionante",
+        "dosis": "5000"
+      },
+      {
+        "e": "E484",
+        "nombre": "-",
+        "funcion": "Emulsionante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E472g",
+        "nombre": "SMG",
+        "funcion": "Emulsionante",
+        "dosis": "5000"
+      },
+      {
+        "e": "E330",
+        "nombre": "Ác. cítrico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E270",
+        "nombre": "Ác. láctico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E260",
+        "nombre": "Ác. acético",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E338",
+        "nombre": "Ác. fosfórico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E575",
+        "nombre": "GDL",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E296",
+        "nombre": "Ác. málico",
+        "funcion": "Acidulante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E300",
+        "nombre": "Vit. C",
+        "funcion": "Antioxidante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E301",
+        "nombre": "Asc. Na",
+        "funcion": "Antioxidante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E306-309",
+        "nombre": "Vit. E",
+        "funcion": "Antioxidante",
+        "dosis": "500*"
+      },
+      {
+        "e": "E320",
+        "nombre": "BHA",
+        "funcion": "Antioxidante",
+        "dosis": "200*"
+      },
+      {
+        "e": "E321",
+        "nombre": "BHT",
+        "funcion": "Antioxidante",
+        "dosis": "200*"
+      },
+      {
+        "e": "E160b",
+        "nombre": "Achiote",
+        "funcion": "Colorante",
+        "dosis": "20"
+      },
+      {
+        "e": "E160a",
+        "nombre": "Beta-caroteno",
+        "funcion": "Colorante",
+        "dosis": "100"
+      },
+      {
+        "e": "E100",
+        "nombre": "Cúrcuma",
+        "funcion": "Colorante",
+        "dosis": "150"
+      },
+      {
+        "e": "E162",
+        "nombre": "Betanina",
+        "funcion": "Colorante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E150a-d",
+        "nombre": "Caramelo",
+        "funcion": "Colorante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E140/141",
+        "nombre": "Clorofila",
+        "funcion": "Colorante",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E951",
+        "nombre": "Aspartamo",
+        "funcion": "Edulcorante",
+        "dosis": 800
+      },
+      {
+        "e": "E955",
+        "nombre": "Sucralosa",
+        "funcion": "Edulcorante",
+        "dosis": 320
+      },
+      {
+        "e": "E950",
+        "nombre": "Ace-K",
+        "funcion": "Edulcorante",
+        "dosis": 800
+      },
+      {
+        "e": "E954",
+        "nombre": "Sacarina",
+        "funcion": "Edulcorante",
+        "dosis": 100
+      },
+      {
+        "e": "E960",
+        "nombre": "Estevia",
+        "funcion": "Edulcorante natural",
+        "dosis": "270"
+      },
+      {
+        "e": "E331(iii)",
+        "nombre": "Citrato Na",
+        "funcion": "Sal fundente",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E452(i)",
+        "nombre": "Polifosfato Na",
+        "funcion": "Sal fundente",
+        "dosis": "BPF"
+      },
+      {
+        "e": "E339(ii)",
+        "nombre": "DSP",
+        "funcion": "Sal fundente",
+        "dosis": "BPF"
+      }
+    ]
+  },
+  "ARCSA Ecuador": {
+    "norma_codigo": "ARCSA-DE-067-2015",
+    "norma_nombre": "Normativa Sanitaria Alimentos Procesados",
+    "total_aditivos": 53,
+    "tabla_dosis": [
+      {
+        "e": "E202",
+        "nombre": "Sorbato de potasio",
+        "funcion": "Conservante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "conservante (sorbato de potasio INS 202)"
+      },
+      {
+        "e": "E211",
+        "nombre": "Benzoato sódico",
+        "funcion": "Conservante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "conservante (benzoato de sodio INS 211)"
+      },
+      {
+        "e": "E251",
+        "nombre": "Nitrato sódico",
+        "funcion": "Conservante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "conservante (INS 251)"
+      },
+      {
+        "e": "E235",
+        "nombre": "Natamicina / Pimaricina",
+        "funcion": "Conservante superficie",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "conservante de superficie (natamicina INS 235)"
+      },
+      {
+        "e": "E234",
+        "nombre": "Nisina",
+        "funcion": "Conservante bacteriocina",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "conservante (nisina INS 234)"
+      },
+      {
+        "e": "E200",
+        "nombre": "Ácido sórbico",
+        "funcion": "Conservante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "conservante (INS 200)"
+      },
+      {
+        "e": "E282",
+        "nombre": "Propionato cálcico",
+        "funcion": "Conservante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "conservante (INS 282)"
+      },
+      {
+        "e": "E1105",
+        "nombre": "Lisozima / Muramidasa",
+        "funcion": "Conservante enzimático",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "conservante (lisozima de huevo)"
+      },
+      {
+        "e": "E401",
+        "nombre": "Alginato Na",
+        "funcion": "Estabilizante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "estabilizante (INS 401)"
+      },
+      {
+        "e": "E407",
+        "nombre": "Carragenina",
+        "funcion": "Estabilizante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "estabilizante (INS 407)"
+      },
+      {
+        "e": "E412",
+        "nombre": "Guar",
+        "funcion": "Espesante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "espesante (INS 412)"
+      },
+      {
+        "e": "E415",
+        "nombre": "Xantana",
+        "funcion": "Estabilizante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "estabilizante (INS 415)"
+      },
+      {
+        "e": "E440",
+        "nombre": "Pectina",
+        "funcion": "Gelificante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "estabilizante (pectina INS 440)"
+      },
+      {
+        "e": "E466",
+        "nombre": "CMC",
+        "funcion": "Estabilizante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "estabilizante (INS 466)"
+      },
+      {
+        "e": "E410",
+        "nombre": "LBG",
+        "funcion": "Espesante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "espesante (INS 410)"
+      },
+      {
+        "e": "E414",
+        "nombre": "Acacia",
+        "funcion": "Estabilizante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "estabilizante (INS 414)"
+      },
+      {
+        "e": "E425",
+        "nombre": "Konjac",
+        "funcion": "Gelificante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "espesante (INS 425)"
+      },
+      {
+        "e": "E417",
+        "nombre": "Tara",
+        "funcion": "Espesante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "espesante (INS 417)"
+      },
+      {
+        "e": "E1400-1451",
+        "nombre": "Almidón mod",
+        "funcion": "Estabilizante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "espesante (almidón modificado INS …) + OGM si maíz"
+      },
+      {
+        "e": "E460(i)",
+        "nombre": "MCC",
+        "funcion": "Estabilizante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "estabilizante (INS 460)"
+      },
+      {
+        "e": "E322",
+        "nombre": "Lecitina",
+        "funcion": "Emulsionante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "emulsionante (lecitina de soja INS 322)"
+      },
+      {
+        "e": "E471",
+        "nombre": "M/DG",
+        "funcion": "Emulsionante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "emulsionante (INS 471)"
+      },
+      {
+        "e": "E475",
+        "nombre": "PGE",
+        "funcion": "Emulsionante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "emulsionante (INS 475)"
+      },
+      {
+        "e": "E481",
+        "nombre": "SSL",
+        "funcion": "Emulsionante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "emulsionante (INS 481)"
+      },
+      {
+        "e": "E433",
+        "nombre": "Tween 80",
+        "funcion": "Emulsionante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "emulsionante (INS 433)"
+      },
+      {
+        "e": "E491-495",
+        "nombre": "Span",
+        "funcion": "Emulsionante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "emulsionante (INS 49x)"
+      },
+      {
+        "e": "E484",
+        "nombre": "-",
+        "funcion": "Emulsionante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "emulsionante (INS 484)"
+      },
+      {
+        "e": "E472g",
+        "nombre": "SMG",
+        "funcion": "Emulsionante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "emulsionante (INS 472g)"
+      },
+      {
+        "e": "E330",
+        "nombre": "Ác. cítrico",
+        "funcion": "Acidulante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "acidulante / regulador acidez (INS 330)"
+      },
+      {
+        "e": "E270",
+        "nombre": "Ác. láctico",
+        "funcion": "Acidulante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "acidulante (INS 270)"
+      },
+      {
+        "e": "E260",
+        "nombre": "Ác. acético",
+        "funcion": "Acidulante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "acidulante (INS 260)"
+      },
+      {
+        "e": "E338",
+        "nombre": "Ác. fosfórico",
+        "funcion": "Acidulante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "acidulante (INS 338)"
+      },
+      {
+        "e": "E575",
+        "nombre": "GDL",
+        "funcion": "Acidulante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "acidulante (INS 575)"
+      },
+      {
+        "e": "E296",
+        "nombre": "Ác. málico",
+        "funcion": "Acidulante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "acidulante (INS 296)"
+      },
+      {
+        "e": "E300",
+        "nombre": "Vit. C",
+        "funcion": "Antioxidante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "antioxidante (INS 300)"
+      },
+      {
+        "e": "E301",
+        "nombre": "Asc. Na",
+        "funcion": "Antioxidante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "antioxidante (INS 301)"
+      },
+      {
+        "e": "E306-309",
+        "nombre": "Vit. E",
+        "funcion": "Antioxidante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "antioxidante (INS 306)"
+      },
+      {
+        "e": "E320",
+        "nombre": "BHA",
+        "funcion": "Antioxidante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "antioxidante (INS 320)"
+      },
+      {
+        "e": "E321",
+        "nombre": "BHT",
+        "funcion": "Antioxidante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "antioxidante (INS 321)"
+      },
+      {
+        "e": "E160b",
+        "nombre": "Achiote",
+        "funcion": "Colorante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "colorante natural (annatto INS 160b)"
+      },
+      {
+        "e": "E160a",
+        "nombre": "Beta-caroteno",
+        "funcion": "Colorante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "colorante (INS 160a)"
+      },
+      {
+        "e": "E100",
+        "nombre": "Cúrcuma",
+        "funcion": "Colorante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "colorante natural (cúrcuma INS 100)"
+      },
+      {
+        "e": "E162",
+        "nombre": "Betanina",
+        "funcion": "Colorante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "colorante natural (INS 162)"
+      },
+      {
+        "e": "E150a-d",
+        "nombre": "Caramelo",
+        "funcion": "Colorante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "colorante (caramelo INS 150x)"
+      },
+      {
+        "e": "E140/141",
+        "nombre": "Clorofila",
+        "funcion": "Colorante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "colorante (INS 140/141)"
+      },
+      {
+        "e": "E951",
+        "nombre": "Aspartamo",
+        "funcion": "Edulcorante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "edulcorante (aspartamo INS 951)"
+      },
+      {
+        "e": "E955",
+        "nombre": "Sucralosa",
+        "funcion": "Edulcorante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "edulcorante (sucralosa INS 955)"
+      },
+      {
+        "e": "E950",
+        "nombre": "Ace-K",
+        "funcion": "Edulcorante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "edulcorante (acesulfame K INS 950)"
+      },
+      {
+        "e": "E954",
+        "nombre": "Sacarina",
+        "funcion": "Edulcorante",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "edulcorante (sacarina INS 954)"
+      },
+      {
+        "e": "E960",
+        "nombre": "Estevia",
+        "funcion": "Edulcorante natural",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "edulcorante natural (glucósidos de esteviol INS 960)"
+      },
+      {
+        "e": "E331(iii)",
+        "nombre": "Citrato Na",
+        "funcion": "Sal fundente",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "regulador acidez / sal emulsionante (INS 331)"
+      },
+      {
+        "e": "E452(i)",
+        "nombre": "Polifosfato Na",
+        "funcion": "Sal fundente",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "sal emulsionante (INS 452)"
+      },
+      {
+        "e": "E339(ii)",
+        "nombre": "DSP",
+        "funcion": "Sal fundente",
+        "dosis": "Autorizado ARCSA",
+        "etiqueta": "estabilizante (INS 339)"
+      }
+    ]
+  }
+}

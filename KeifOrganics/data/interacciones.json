@@ -1,0 +1,7202 @@
+[
+  {
+    "id": 1,
+    "aditivo_1_id": 1,
+    "aditivo_2_id": 2,
+    "tipo": "sinergia",
+    "efecto": "Efecto antimicrobiano ampliado contra mohos, levaduras y bacterias",
+    "mecanismo": "Combinación de espectros antimicrobianos complementarios",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      3,
+      5,
+      9,
+      14
+    ],
+    "aditivo_1": {
+      "id": 1,
+      "nombre": "Sorbato de potasio",
+      "codigo_e": "E202",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 2,
+      "nombre": "Benzoato de sodio",
+      "codigo_e": "E211",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 3,
+        "nombre": "Yogur griego",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "aditivo_1_id": 1,
+    "aditivo_2_id": 8,
+    "tipo": "sinergia",
+    "efecto": "Mayor eficacia antifúngica con menor dosis total",
+    "mecanismo": "Mismo mecanismo, pH-dependiente, permite reducir dosis individual",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      3,
+      5,
+      9,
+      14
+    ],
+    "aditivo_1": {
+      "id": 1,
+      "nombre": "Sorbato de potasio",
+      "codigo_e": "E202",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 8,
+      "nombre": "Ácido sórbico",
+      "codigo_e": "E200",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 3,
+        "nombre": "Yogur griego",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "aditivo_1_id": 2,
+    "aditivo_2_id": 9,
+    "tipo": "sinergia",
+    "efecto": "Sinergismo antimicrobiano en medio ácido",
+    "mecanismo": "Forma ácida activa compartida, pH óptimo similar",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      1,
+      5,
+      9,
+      14
+    ],
+    "aditivo_1": {
+      "id": 2,
+      "nombre": "Benzoato de sodio",
+      "codigo_e": "E211",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 9,
+      "nombre": "Ácido benzoico",
+      "codigo_e": "E210",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "aditivo_1_id": 3,
+    "aditivo_2_id": 7,
+    "tipo": "sinergia",
+    "efecto": "Protección antifúngica total en quesos",
+    "mecanismo": "Natamicina superficial + propionato interno",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      7,
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 3,
+      "nombre": "Natamicina",
+      "codigo_e": "E235",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 7,
+      "nombre": "Propionato de calcio",
+      "codigo_e": "E282",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "aditivo_1_id": 4,
+    "aditivo_2_id": 10,
+    "tipo": "sinergia",
+    "efecto": "Sinergia antibacteriana en quesos y leches fermentadas",
+    "mecanismo": "Bacteriocinas con diferentes blancos",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      7,
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 4,
+      "nombre": "Nisina",
+      "codigo_e": "E234",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 10,
+      "nombre": "Lisozima",
+      "codigo_e": "E1105",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "aditivo_1_id": 5,
+    "aditivo_2_id": 6,
+    "tipo": "sinergia",
+    "efecto": "Antimicrobiano y antioxidante combinado",
+    "mecanismo": "Comparten mecanismo sulfito, reducción de dosis",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      1,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 5,
+      "nombre": "Dióxido de azufre",
+      "codigo_e": "E220",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 6,
+      "nombre": "Sulfito de sodio",
+      "codigo_e": "E221",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "aditivo_1_id": 1,
+    "aditivo_2_id": 32,
+    "tipo": "sinergia",
+    "efecto": "Sorbato + ácido láctico: conservación mejorada",
+    "mecanismo": "Ácido reduce pH, aumenta forma activa del sorbato",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      3,
+      5,
+      8
+    ],
+    "aditivo_1": {
+      "id": 1,
+      "nombre": "Sorbato de potasio",
+      "codigo_e": "E202",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 32,
+      "nombre": "Ácido láctico",
+      "codigo_e": "E270",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 3,
+        "nombre": "Yogur griego",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "aditivo_1_id": 2,
+    "aditivo_2_id": 31,
+    "tipo": "sinergia",
+    "efecto": "Benzoato + ácido cítrico: eficiencia antimicrobiana mejorada",
+    "mecanismo": "pH óptimo para benzoato con tampón cítrico",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      1,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 2,
+      "nombre": "Benzoato de sodio",
+      "codigo_e": "E211",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "aditivo_1_id": 4,
+    "aditivo_2_id": 32,
+    "tipo": "sinergia",
+    "efecto": "Nisina + ácido láctico: inhibición de patógenos",
+    "mecanismo": "Sinergia contra Listeria, Bacillus",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      7,
+      8
+    ],
+    "aditivo_1": {
+      "id": 4,
+      "nombre": "Nisina",
+      "codigo_e": "E234",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 32,
+      "nombre": "Ácido láctico",
+      "codigo_e": "E270",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "aditivo_1_id": 7,
+    "aditivo_2_id": 10,
+    "tipo": "sinergia",
+    "efecto": "Propionato + lisozima: protección integral",
+    "mecanismo": "Diferentes blancos microbianos",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      7,
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 7,
+      "nombre": "Propionato de calcio",
+      "codigo_e": "E282",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 10,
+      "nombre": "Lisozima",
+      "codigo_e": "E1105",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "aditivo_1_id": 11,
+    "aditivo_2_id": 13,
+    "tipo": "sinergia",
+    "efecto": "Gel elástico de alta firmeza (kappa + LBG)",
+    "mecanismo": "Locus bean gum inhibe sinéresis de kappa-carragenina",
+    "intensidad": "Muy alta",
+    "productos_aplicables": [
+      2,
+      4,
+      10,
+      11,
+      15
+    ],
+    "aditivo_1": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 13,
+      "nombre": "Goma garrofín",
+      "codigo_e": "E410",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "aditivo_1_id": 11,
+    "aditivo_2_id": 14,
+    "tipo": "sinergia",
+    "efecto": "Mayor cuerpo y cremosidad",
+    "mecanismo": "Guar potencia efecto espesante",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 14,
+      "nombre": "Goma guar",
+      "codigo_e": "E412",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "aditivo_1_id": 12,
+    "aditivo_2_id": 16,
+    "tipo": "sinergia",
+    "efecto": "Gel elástico resistente a congelación",
+    "mecanismo": "Iota-carragenina + alginato forman red interpenetrada",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      4,
+      10,
+      11,
+      15
+    ],
+    "aditivo_1": {
+      "id": 12,
+      "nombre": "Carragenina iota",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 16,
+      "nombre": "Alginato de sodio",
+      "codigo_e": "E401",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "aditivo_1_id": 13,
+    "aditivo_2_id": 15,
+    "tipo": "sinergia",
+    "efecto": "Espesante pseudoplástico optimizado",
+    "mecanismo": "Gomas forman red cooperativa",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 13,
+      "nombre": "Goma garrofín",
+      "codigo_e": "E410",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 15,
+      "nombre": "Goma xantana",
+      "codigo_e": "E415",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "aditivo_1_id": 14,
+    "aditivo_2_id": 15,
+    "tipo": "sinergia",
+    "efecto": "Estabilidad mejorada en helados",
+    "mecanismo": "Galactomanano + xantana muy sinérgicas",
+    "intensidad": "Muy alta",
+    "productos_aplicables": [
+      10,
+      11,
+      15
+    ],
+    "aditivo_1": {
+      "id": 14,
+      "nombre": "Goma guar",
+      "codigo_e": "E412",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 15,
+      "nombre": "Goma xantana",
+      "codigo_e": "E415",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "aditivo_1_id": 11,
+    "aditivo_2_id": 17,
+    "tipo": "sinergia",
+    "efecto": "Gel firme con menor temperatura de gelificación",
+    "mecanismo": "Agar + kappa-carragenina cooperatividad",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 17,
+      "nombre": "Agar-agar",
+      "codigo_e": "E406",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "aditivo_1_id": 18,
+    "aditivo_2_id": 11,
+    "tipo": "sinergia",
+    "efecto": "Gel termorreversible con textura mejorada",
+    "mecanismo": "Gelatina + carragenina red proteica-polisacárido",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 18,
+      "nombre": "Gelatina",
+      "codigo_e": "E441",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "aditivo_1_id": 19,
+    "aditivo_2_id": 16,
+    "tipo": "sinergia",
+    "efecto": "Gel estable en medio ácido",
+    "mecanismo": "Pectina LM + alginato requieren calcio",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 19,
+      "nombre": "Pectina de bajo metoxilo",
+      "codigo_e": "E440ii",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 16,
+      "nombre": "Alginato de sodio",
+      "codigo_e": "E401",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "aditivo_1_id": 20,
+    "aditivo_2_id": 14,
+    "tipo": "sinergia",
+    "efecto": "Estabilizante de baja viscosidad",
+    "mecanismo": "Goma arábiga + guar reducen sinéresis",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      4
+    ],
+    "aditivo_1": {
+      "id": 20,
+      "nombre": "Goma arábiga",
+      "codigo_e": "E414",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 14,
+      "nombre": "Goma guar",
+      "codigo_e": "E412",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "aditivo_1_id": 21,
+    "aditivo_2_id": 11,
+    "tipo": "sinergia",
+    "efecto": "Textura cremosa con cuerpo mejorado",
+    "mecanismo": "Almidón + carragenina red complementaria",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 21,
+      "nombre": "Almidón modificado acetilado",
+      "codigo_e": "E1422",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "aditivo_1_id": 22,
+    "aditivo_2_id": 14,
+    "tipo": "sinergia",
+    "efecto": "Estabilizante de suspensión con cuerpo",
+    "mecanismo": "MCC + guar red tridimensional",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 22,
+      "nombre": "Celulosa microcristalinaa",
+      "codigo_e": "E460i",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 14,
+      "nombre": "Goma guar",
+      "codigo_e": "E412",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "aditivo_1_id": 15,
+    "aditivo_2_id": 13,
+    "tipo": "sinergia",
+    "efecto": "Mayor estabilidad a ciclos térmicos",
+    "mecanismo": "Xantana + LBG resistente a temperatura",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 15,
+      "nombre": "Goma xantana",
+      "codigo_e": "E415",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 13,
+      "nombre": "Goma garrofín",
+      "codigo_e": "E410",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "aditivo_1_id": 23,
+    "aditivo_2_id": 24,
+    "tipo": "sinergia",
+    "efecto": "Emulsión O/W estable en helados",
+    "mecanismo": "Lecitina + monoglicéridos HLB combinado",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 23,
+      "nombre": "Lecitina de soya",
+      "codigo_e": "E322",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 24,
+      "nombre": "Mono y diglicéridos destilados",
+      "codigo_e": "E471",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "aditivo_1_id": 25,
+    "aditivo_2_id": 28,
+    "tipo": "sinergia",
+    "efecto": "Mejora de textura en quesos procesados",
+    "mecanismo": "DATEM + SSL complejantes de proteína",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 25,
+      "nombre": "Esteres de mono y diglicéridos (DATEM)",
+      "codigo_e": "E472e",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 28,
+      "nombre": "Estearoil lactilato de sodio (SSL)",
+      "codigo_e": "E481",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "aditivo_1_id": 26,
+    "aditivo_2_id": 27,
+    "tipo": "sinergia",
+    "efecto": "Emulsión muy estable, menor dosis total",
+    "mecanismo": "Polisorbatos con diferente HLB",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 26,
+      "nombre": "Polisorbato 60",
+      "codigo_e": "E435",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 27,
+      "nombre": "Polisorbato 80",
+      "codigo_e": "E433",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "aditivo_1_id": 28,
+    "aditivo_2_id": 29,
+    "tipo": "sinergia",
+    "efecto": "Mejoradores de queso procesado",
+    "mecanismo": "SSL + CSL complementarios",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 28,
+      "nombre": "Estearoil lactilato de sodio (SSL)",
+      "codigo_e": "E481",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 29,
+      "nombre": "Estearoil lactilato de calcio (CSL)",
+      "codigo_e": "E482",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "aditivo_1_id": 30,
+    "aditivo_2_id": 24,
+    "tipo": "sinergia",
+    "efecto": "Reducción de viscosidad en coberturas",
+    "mecanismo": "PGPR + monoglicéridos HLB balanceado",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 30,
+      "nombre": "Poliglicerol polirricinoleato (PGPR)",
+      "codigo_e": "E476",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 24,
+      "nombre": "Mono y diglicéridos destilados",
+      "codigo_e": "E471",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "aditivo_1_id": 23,
+    "aditivo_2_id": 25,
+    "tipo": "sinergia",
+    "efecto": "Emulsión más estable a congelación",
+    "mecanismo": "Lecitina + DATEM cooperatividad",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 23,
+      "nombre": "Lecitina de soya",
+      "codigo_e": "E322",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 25,
+      "nombre": "Esteres de mono y diglicéridos (DATEM)",
+      "codigo_e": "E472e",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "aditivo_1_id": 24,
+    "aditivo_2_id": 28,
+    "tipo": "sinergia",
+    "efecto": "Textura de crema mejorada",
+    "mecanismo": "Monoglicéridos + SSL estabilizan grasa",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      4,
+      11,
+      13
+    ],
+    "aditivo_1": {
+      "id": 24,
+      "nombre": "Mono y diglicéridos destilados",
+      "codigo_e": "E471",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 28,
+      "nombre": "Estearoil lactilato de sodio (SSL)",
+      "codigo_e": "E481",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "aditivo_1_id": 26,
+    "aditivo_2_id": 24,
+    "tipo": "sinergia",
+    "efecto": "Mayor overrun y estabilidad de espuma",
+    "mecanismo": "Polisorbato + monoglicéridos",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 26,
+      "nombre": "Polisorbato 60",
+      "codigo_e": "E435",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 24,
+      "nombre": "Mono y diglicéridos destilados",
+      "codigo_e": "E471",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "aditivo_1_id": 31,
+    "aditivo_2_id": 37,
+    "tipo": "sinergia",
+    "efecto": "Efecto antioxidante amplificado",
+    "mecanismo": "Cítrico quelata metales, regenera ascorbato",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      1,
+      2,
+      5,
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 37,
+      "nombre": "Ácido ascórbico",
+      "codigo_e": "E300",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "aditivo_1_id": 31,
+    "aditivo_2_id": 32,
+    "tipo": "sinergia",
+    "efecto": "Buffer ácido-láctico estable",
+    "mecanismo": "Sistema buffer natural",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      5,
+      7,
+      8
+    ],
+    "aditivo_1": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 32,
+      "nombre": "Ácido láctico",
+      "codigo_e": "E270",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "aditivo_1_id": 33,
+    "aditivo_2_id": 34,
+    "tipo": "sinergia",
+    "efecto": "Sabor ácido equilibrado",
+    "mecanismo": "Mezcla de ácidos con diferente perfil sensorial",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      1,
+      2,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 33,
+      "nombre": "Ácido málico",
+      "codigo_e": "E296",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 34,
+      "nombre": "Ácido tartárico",
+      "codigo_e": "E334",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "aditivo_1_id": 31,
+    "aditivo_2_id": 35,
+    "tipo": "sinergia",
+    "efecto": "pH estable y quelación de metales",
+    "mecanismo": "Sistema buffer complejo",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      1,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 35,
+      "nombre": "Ácido fosfórico",
+      "codigo_e": "E338",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "aditivo_1_id": 32,
+    "aditivo_2_id": 4,
+    "tipo": "sinergia",
+    "efecto": "Conservante antimicrobiano reforzado",
+    "mecanismo": "pH ácido + bacteriocina",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      5,
+      7,
+      8
+    ],
+    "aditivo_1": {
+      "id": 32,
+      "nombre": "Ácido láctico",
+      "codigo_e": "E270",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 4,
+      "nombre": "Nisina",
+      "codigo_e": "E234",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "aditivo_1_id": 36,
+    "aditivo_2_id": 7,
+    "tipo": "sinergia",
+    "efecto": "Conservación antifúngica en queso",
+    "mecanismo": "Acético + propionato en superficie",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      7,
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 36,
+      "nombre": "Ácido acético",
+      "codigo_e": "E260",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 7,
+      "nombre": "Propionato de calcio",
+      "codigo_e": "E282",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "aditivo_1_id": 37,
+    "aditivo_2_id": 40,
+    "tipo": "sinergia",
+    "efecto": "Protección antioxidante liposoluble e hidrosoluble",
+    "mecanismo": "Regeneración mutua de tocoferol por ascorbato",
+    "intensidad": "Muy alta",
+    "productos_aplicables": [
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 37,
+      "nombre": "Ácido ascórbico",
+      "codigo_e": "E300",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 40,
+      "nombre": "Tocoferoles mixtos",
+      "codigo_e": "E306",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "aditivo_1_id": 37,
+    "aditivo_2_id": 39,
+    "tipo": "sinergia",
+    "efecto": "Protección antioxidante en fase acuosa y lipídica",
+    "mecanismo": "Ascorbico + palmitato cubren ambas fases",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 37,
+      "nombre": "Ácido ascórbico",
+      "codigo_e": "E300",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 39,
+      "nombre": "Palmitato de ascorbilo",
+      "codigo_e": "E304",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "aditivo_1_id": 38,
+    "aditivo_2_id": 40,
+    "tipo": "sinergia",
+    "efecto": "Antioxidante con pH neutro",
+    "mecanismo": "Ascorbato de sodio + tocoferol",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 38,
+      "nombre": "Ascorbato de sodio",
+      "codigo_e": "E301",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 40,
+      "nombre": "Tocoferoles mixtos",
+      "codigo_e": "E306",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "aditivo_1_id": 40,
+    "aditivo_2_id": 41,
+    "tipo": "sinergia",
+    "efecto": "Sinergia antioxidante lipídica",
+    "mecanismo": "Tocoferol + BHT regeneración mutua",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 40,
+      "nombre": "Tocoferoles mixtos",
+      "codigo_e": "E306",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 41,
+      "nombre": "BHT (Hidroxitolueno butilado)",
+      "codigo_e": "E321",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "aditivo_1_id": 37,
+    "aditivo_2_id": 31,
+    "tipo": "sinergia",
+    "efecto": "Antioxidante reforzado con quelante",
+    "mecanismo": "Ácido cítrico quelata + ascorbico reduce",
+    "intensidad": "Muy alta",
+    "productos_aplicables": [
+      1,
+      2,
+      5,
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 37,
+      "nombre": "Ácido ascórbico",
+      "codigo_e": "E300",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "aditivo_1_id": 48,
+    "aditivo_2_id": 49,
+    "tipo": "sinergia",
+    "efecto": "Perfil dulce más natural y estable",
+    "mecanismo": "Combinación equilibrada",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      10,
+      14
+    ],
+    "aditivo_1": {
+      "id": 48,
+      "nombre": "Sucralosa",
+      "codigo_e": "E955",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 49,
+      "nombre": "Acesulfamo K",
+      "codigo_e": "E950",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "aditivo_1_id": 48,
+    "aditivo_2_id": 51,
+    "tipo": "sinergia",
+    "efecto": "Reducción de retrogusto de stevia",
+    "mecanismo": "Sucralosa enmascara retrogusto amargo",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      10,
+      14
+    ],
+    "aditivo_1": {
+      "id": 48,
+      "nombre": "Sucralosa",
+      "codigo_e": "E955",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 51,
+      "nombre": "Stevia (Glicósidos de esteviol)",
+      "codigo_e": "E960",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "aditivo_1_id": 49,
+    "aditivo_2_id": 51,
+    "tipo": "sinergia",
+    "efecto": "Perfil dulce equilibrado, sinérgico",
+    "mecanismo": "Diferentes mecanismos receptoriales",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      10,
+      14
+    ],
+    "aditivo_1": {
+      "id": 49,
+      "nombre": "Acesulfamo K",
+      "codigo_e": "E950",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 51,
+      "nombre": "Stevia (Glicósidos de esteviol)",
+      "codigo_e": "E960",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "aditivo_1_id": 50,
+    "aditivo_2_id": 51,
+    "tipo": "sinergia",
+    "efecto": "Dulzor estable en productos fermentados",
+    "mecanismo": "Stevia estable, aspartamo sinergiza",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      14
+    ],
+    "aditivo_1": {
+      "id": 50,
+      "nombre": "Aspartamo",
+      "codigo_e": "E951",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 51,
+      "nombre": "Stevia (Glicósidos de esteviol)",
+      "codigo_e": "E960",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "aditivo_1_id": 52,
+    "aditivo_2_id": 48,
+    "tipo": "sinergia",
+    "efecto": "Cuerpo y volumen mejorado",
+    "mecanismo": "Eritritol da cuerpo + sucralosa dulzor",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      10,
+      14
+    ],
+    "aditivo_1": {
+      "id": 52,
+      "nombre": "Eritritol",
+      "codigo_e": "E968",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 48,
+      "nombre": "Sucralosa",
+      "codigo_e": "E955",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "aditivo_1_id": 52,
+    "aditivo_2_id": 51,
+    "tipo": "sinergia",
+    "efecto": "Perfil dulce natural con cuerpo",
+    "mecanismo": "Eritritol + stevia perfil sensorial mejorado",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      10,
+      14
+    ],
+    "aditivo_1": {
+      "id": 52,
+      "nombre": "Eritritol",
+      "codigo_e": "E968",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 51,
+      "nombre": "Stevia (Glicósidos de esteviol)",
+      "codigo_e": "E960",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "aditivo_1_id": 53,
+    "aditivo_2_id": 54,
+    "tipo": "sinergia",
+    "efecto": "Fusión de quesos mejorada",
+    "mecanismo": "Citrato + fosfato disodico quelatan calcio",
+    "intensidad": "Muy alta",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 53,
+      "nombre": "Citrato de sodio",
+      "codigo_e": "E331",
+      "categoria": "Sal fundente"
+    },
+    "aditivo_2": {
+      "id": 54,
+      "nombre": "Fosfato disódico",
+      "codigo_e": "E339ii",
+      "categoria": "Sal fundente"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "aditivo_1_id": 53,
+    "aditivo_2_id": 55,
+    "tipo": "sinergia",
+    "efecto": "Textura fundente óptima",
+    "mecanismo": "Mezcla de citrato + fosfato trisódico",
+    "intensidad": "Muy alta",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 53,
+      "nombre": "Citrato de sodio",
+      "codigo_e": "E331",
+      "categoria": "Sal fundente"
+    },
+    "aditivo_2": {
+      "id": 55,
+      "nombre": "Fosfato trisódico",
+      "codigo_e": "E339iii",
+      "categoria": "Sal fundente"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "aditivo_1_id": 54,
+    "aditivo_2_id": 55,
+    "tipo": "sinergia",
+    "efecto": "Estabilidad de emulsión en queso procesado",
+    "mecanismo": "Fosfatos di y trisódico pH óptimo",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 54,
+      "nombre": "Fosfato disódico",
+      "codigo_e": "E339ii",
+      "categoria": "Sal fundente"
+    },
+    "aditivo_2": {
+      "id": 55,
+      "nombre": "Fosfato trisódico",
+      "codigo_e": "E339iii",
+      "categoria": "Sal fundente"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "aditivo_1_id": 53,
+    "aditivo_2_id": 28,
+    "tipo": "sinergia",
+    "efecto": "Emulsión y fusión en queso procesado",
+    "mecanismo": "Citrato + SSL efecto sinérgico",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 53,
+      "nombre": "Citrato de sodio",
+      "codigo_e": "E331",
+      "categoria": "Sal fundente"
+    },
+    "aditivo_2": {
+      "id": 28,
+      "nombre": "Estearoil lactilato de sodio (SSL)",
+      "codigo_e": "E481",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "aditivo_1_id": 54,
+    "aditivo_2_id": 28,
+    "tipo": "sinergia",
+    "efecto": "Textura fundente con mejor cuerpo",
+    "mecanismo": "Fosfato + SSL estabilizan estructura",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 54,
+      "nombre": "Fosfato disódico",
+      "codigo_e": "E339ii",
+      "categoria": "Sal fundente"
+    },
+    "aditivo_2": {
+      "id": 28,
+      "nombre": "Estearoil lactilato de sodio (SSL)",
+      "codigo_e": "E481",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "aditivo_1_id": 42,
+    "aditivo_2_id": 43,
+    "tipo": "sinergia",
+    "efecto": "Color amarillo-naranja estable",
+    "mecanismo": "Annatto + beta-caroteno perfil cromático complejo",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      7,
+      8,
+      9,
+      13
+    ],
+    "aditivo_1": {
+      "id": 42,
+      "nombre": "Annatto (Bixina)",
+      "codigo_e": "E160b",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 43,
+      "nombre": "Beta-caroteno",
+      "codigo_e": "E160a",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "aditivo_1_id": 43,
+    "aditivo_2_id": 45,
+    "tipo": "sinergia",
+    "efecto": "Color amarillo más estable a luz",
+    "mecanismo": "Beta-caroteno + riboflavina estabilidad UV",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      1,
+      2,
+      5,
+      14
+    ],
+    "aditivo_1": {
+      "id": 43,
+      "nombre": "Beta-caroteno",
+      "codigo_e": "E160a",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 45,
+      "nombre": "Riboflavina",
+      "codigo_e": "E101",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "aditivo_1_id": 44,
+    "aditivo_2_id": 42,
+    "tipo": "sinergia",
+    "efecto": "Color marrón-amarillo en dulces",
+    "mecanismo": "Caramelo + annatto perfil cromático",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      13,
+      14
+    ],
+    "aditivo_1": {
+      "id": 44,
+      "nombre": "Caramelo clase III",
+      "codigo_e": "E150c",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 42,
+      "nombre": "Annatto (Bixina)",
+      "codigo_e": "E160b",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "aditivo_1_id": 46,
+    "aditivo_2_id": 43,
+    "tipo": "sinergia",
+    "efecto": "Color blanco-amarillo en helados",
+    "mecanismo": "TiO2 + beta-caroteno opacidad y color",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 46,
+      "nombre": "Dióxido de titanio",
+      "codigo_e": "E171",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 43,
+      "nombre": "Beta-caroteno",
+      "codigo_e": "E160a",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "aditivo_1_id": 47,
+    "aditivo_2_id": 31,
+    "tipo": "sinergia",
+    "efecto": "Estabilidad de antocianinas mejorada",
+    "mecanismo": "pH ácido mantenido por ácido cítrico",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 47,
+      "nombre": "Antocianinas",
+      "codigo_e": "E163",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "aditivo_1_id": 1,
+    "aditivo_2_id": 37,
+    "tipo": "antagonismo",
+    "efecto": "Posible degradación de sorbato en presencia de alto ascorbato",
+    "mecanismo": "Radicales libres generados por oxidación de ascorbato degradan sorbato",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 1,
+      "nombre": "Sorbato de potasio",
+      "codigo_e": "E202",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 37,
+      "nombre": "Ácido ascórbico",
+      "codigo_e": "E300",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "aditivo_1_id": 5,
+    "aditivo_2_id": 4,
+    "tipo": "antagonismo",
+    "efecto": "Sulfito puede inhibir actividad de nisina",
+    "mecanismo": "Sulfito altera membrana bacteriana blando de nisina",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      7,
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 5,
+      "nombre": "Dióxido de azufre",
+      "codigo_e": "E220",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 4,
+      "nombre": "Nisina",
+      "codigo_e": "E234",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "aditivo_1_id": 11,
+    "aditivo_2_id": 26,
+    "tipo": "antagonismo",
+    "efecto": "Carragenina + polisorbato: posible precipitación",
+    "mecanismo": "Interacción iónica reduce efecto",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 26,
+      "nombre": "Polisorbato 60",
+      "codigo_e": "E435",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "aditivo_1_id": 11,
+    "aditivo_2_id": 27,
+    "tipo": "antagonismo",
+    "efecto": "Posible competencia por sitios de unión",
+    "mecanismo": "Polisorbato 80 puede desplazar carragenina",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 27,
+      "nombre": "Polisorbato 80",
+      "codigo_e": "E433",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "aditivo_1_id": 31,
+    "aditivo_2_id": 12,
+    "tipo": "antagonismo",
+    "efecto": "pH ácido puede degradar iota-carragenina",
+    "mecanismo": "Hidrólisis ácida de enlaces glicosídicos",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 12,
+      "nombre": "Carragenina iota",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "aditivo_1_id": 32,
+    "aditivo_2_id": 11,
+    "tipo": "antagonismo",
+    "efecto": "pH lácteo bajo puede desestabilizar kappa-carragenina",
+    "mecanismo": "Hidrólisis ácida a largo plazo",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 32,
+      "nombre": "Ácido láctico",
+      "codigo_e": "E270",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "aditivo_1_id": 36,
+    "aditivo_2_id": 14,
+    "tipo": "antagonismo",
+    "efecto": "pH acético puede inhibir hinchamiento de goma guar",
+    "mecanismo": "Galactomanano sensible a pH bajo",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      7,
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 36,
+      "nombre": "Ácido acético",
+      "codigo_e": "E260",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 14,
+      "nombre": "Goma guar",
+      "codigo_e": "E412",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "aditivo_1_id": 41,
+    "aditivo_2_id": 37,
+    "tipo": "antagonismo",
+    "efecto": "BHT puede interferir con actividad de ascorbato",
+    "mecanismo": "Competencia por radicales",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 41,
+      "nombre": "BHT (Hidroxitolueno butilado)",
+      "codigo_e": "E321",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 37,
+      "nombre": "Ácido ascórbico",
+      "codigo_e": "E300",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "aditivo_1_id": 50,
+    "aditivo_2_id": 32,
+    "tipo": "antagonismo",
+    "efecto": "Aspartamo se degrada en pH ácido y temperatura",
+    "mecanismo": "Hidrólisis de enlace peptídico",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 50,
+      "nombre": "Aspartamo",
+      "codigo_e": "E951",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 32,
+      "nombre": "Ácido láctico",
+      "codigo_e": "E270",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "aditivo_1_id": 50,
+    "aditivo_2_id": 1,
+    "tipo": "antagonismo",
+    "efecto": "Aspartamo puede degradarse en presencia de sorbato",
+    "mecanismo": "Catalizadores ácidos",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      14
+    ],
+    "aditivo_1": {
+      "id": 50,
+      "nombre": "Aspartamo",
+      "codigo_e": "E951",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 1,
+      "nombre": "Sorbato de potasio",
+      "codigo_e": "E202",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "aditivo_1_id": 42,
+    "aditivo_2_id": 47,
+    "tipo": "antagonismo",
+    "efecto": "Annatto y antocianinas en diferente pH incompatibles",
+    "mecanismo": "Antocianinas requieren pH ácido, annatto pH neutro",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      7,
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 42,
+      "nombre": "Annatto (Bixina)",
+      "codigo_e": "E160b",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 47,
+      "nombre": "Antocianinas",
+      "codigo_e": "E163",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "aditivo_1_id": 46,
+    "aditivo_2_id": 47,
+    "tipo": "antagonismo",
+    "efecto": "TiO2 puede adsorber antocianinas y decolorarlas",
+    "mecanismo": "Adsorción superficial",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 46,
+      "nombre": "Dióxido de titanio",
+      "codigo_e": "E171",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 47,
+      "nombre": "Antocianinas",
+      "codigo_e": "E163",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "aditivo_1_id": 45,
+    "aditivo_2_id": 31,
+    "tipo": "antagonismo",
+    "efecto": "Riboflavina fotosensible, ácido cítrico acelera degradación UV",
+    "mecanismo": "Fotocatálisis",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      1,
+      2,
+      5,
+      14
+    ],
+    "aditivo_1": {
+      "id": 45,
+      "nombre": "Riboflavina",
+      "codigo_e": "E101",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "aditivo_1_id": 41,
+    "aditivo_2_id": 40,
+    "tipo": "antagonismo",
+    "efecto": "BHT puede inhibir absorción de tocoferoles",
+    "mecanismo": "Competencia por lipoproteínas",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 41,
+      "nombre": "BHT (Hidroxitolueno butilado)",
+      "codigo_e": "E321",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 40,
+      "nombre": "Tocoferoles mixtos",
+      "codigo_e": "E306",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "aditivo_1_id": 18,
+    "aditivo_2_id": 31,
+    "tipo": "antagonismo",
+    "efecto": "pH ácido de cítrico puede desnaturalizar gelatina",
+    "mecanismo": "Hidrólisis de proteína",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 18,
+      "nombre": "Gelatina",
+      "codigo_e": "E441",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "aditivo_1_id": 15,
+    "aditivo_2_id": 17,
+    "tipo": "antagonismo",
+    "efecto": "Xantana y agar pueden competir por agua",
+    "mecanismo": "Doble gel con sinéresis",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 15,
+      "nombre": "Goma xantana",
+      "codigo_e": "E415",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 17,
+      "nombre": "Agar-agar",
+      "codigo_e": "E406",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "aditivo_1_id": 51,
+    "aditivo_2_id": 31,
+    "tipo": "antagonismo",
+    "efecto": "pH ácido puede alterar perfil dulce de stevia",
+    "mecanismo": "Cambio de equilibrio de glicósidos",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      14
+    ],
+    "aditivo_1": {
+      "id": 51,
+      "nombre": "Stevia (Glicósidos de esteviol)",
+      "codigo_e": "E960",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "aditivo_1_id": 54,
+    "aditivo_2_id": 11,
+    "tipo": "antagonismo",
+    "efecto": "pH alto de fosfato puede desestabilizar carragenina",
+    "mecanismo": "Cambios iónicos",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 54,
+      "nombre": "Fosfato disódico",
+      "codigo_e": "E339ii",
+      "categoria": "Sal fundente"
+    },
+    "aditivo_2": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "aditivo_1_id": 1,
+    "aditivo_2_id": 11,
+    "tipo": "neutral",
+    "efecto": "Compatibles sin interacción significativa",
+    "mecanismo": "Diferentes mecanismos de acción",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      3,
+      5,
+      10
+    ],
+    "aditivo_1": {
+      "id": 1,
+      "nombre": "Sorbato de potasio",
+      "codigo_e": "E202",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 3,
+        "nombre": "Yogur griego",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "aditivo_1_id": 2,
+    "aditivo_2_id": 14,
+    "tipo": "neutral",
+    "efecto": "Sin interacción significativa",
+    "mecanismo": "Diferentes funciones tecnológicas",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 2,
+      "nombre": "Benzoato de sodio",
+      "codigo_e": "E211",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 14,
+      "nombre": "Goma guar",
+      "codigo_e": "E412",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "aditivo_1_id": 3,
+    "aditivo_2_id": 7,
+    "tipo": "neutral",
+    "efecto": "Compatibles en superficies de quesos",
+    "mecanismo": "Acción independiente en superficie y matriz",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      7,
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 3,
+      "nombre": "Natamicina",
+      "codigo_e": "E235",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 7,
+      "nombre": "Propionato de calcio",
+      "codigo_e": "E282",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "aditivo_1_id": 4,
+    "aditivo_2_id": 11,
+    "tipo": "neutral",
+    "efecto": "Sin interacción significativa",
+    "mecanismo": "Diferentes mecanismos",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      3,
+      5
+    ],
+    "aditivo_1": {
+      "id": 4,
+      "nombre": "Nisina",
+      "codigo_e": "E234",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 3,
+        "nombre": "Yogur griego",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "aditivo_1_id": 7,
+    "aditivo_2_id": 28,
+    "tipo": "neutral",
+    "efecto": "Compatibles en queso procesado",
+    "mecanismo": "Acción independiente",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 7,
+      "nombre": "Propionato de calcio",
+      "codigo_e": "E282",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 28,
+      "nombre": "Estearoil lactilato de sodio (SSL)",
+      "codigo_e": "E481",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "aditivo_1_id": 13,
+    "aditivo_2_id": 14,
+    "tipo": "neutral",
+    "efecto": "Sinérgico leve pero clasificable como compatible",
+    "mecanismo": "Galactomananos compatibles",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 13,
+      "nombre": "Goma garrofín",
+      "codigo_e": "E410",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 14,
+      "nombre": "Goma guar",
+      "codigo_e": "E412",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "aditivo_1_id": 15,
+    "aditivo_2_id": 20,
+    "tipo": "neutral",
+    "efecto": "Compatibles en helados y yogures",
+    "mecanismo": "Diferentes propiedades reológicas",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 15,
+      "nombre": "Goma xantana",
+      "codigo_e": "E415",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 20,
+      "nombre": "Goma arábiga",
+      "codigo_e": "E414",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "aditivo_1_id": 20,
+    "aditivo_2_id": 23,
+    "tipo": "neutral",
+    "efecto": "Compatibles sin interacción",
+    "mecanismo": "Diferentes HLB",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 20,
+      "nombre": "Goma arábiga",
+      "codigo_e": "E414",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 23,
+      "nombre": "Lecitina de soya",
+      "codigo_e": "E322",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "aditivo_1_id": 21,
+    "aditivo_2_id": 22,
+    "tipo": "neutral",
+    "efecto": "Compatibles en yogures y postres",
+    "mecanismo": "Almidón + MCC estabilizan",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 21,
+      "nombre": "Almidón modificado acetilado",
+      "codigo_e": "E1422",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 22,
+      "nombre": "Celulosa microcristalinaa",
+      "codigo_e": "E460i",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "aditivo_1_id": 23,
+    "aditivo_2_id": 31,
+    "tipo": "neutral",
+    "efecto": "Compatibles sin interacción",
+    "mecanismo": "Funciones independientes",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      1,
+      2,
+      5
+    ],
+    "aditivo_1": {
+      "id": 23,
+      "nombre": "Lecitina de soya",
+      "codigo_e": "E322",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "aditivo_1_id": 24,
+    "aditivo_2_id": 32,
+    "tipo": "neutral",
+    "efecto": "Compatibles en leches fermentadas",
+    "mecanismo": "Independientes",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      5
+    ],
+    "aditivo_1": {
+      "id": 24,
+      "nombre": "Mono y diglicéridos destilados",
+      "codigo_e": "E471",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 32,
+      "nombre": "Ácido láctico",
+      "codigo_e": "E270",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "aditivo_1_id": 33,
+    "aditivo_2_id": 37,
+    "tipo": "neutral",
+    "efecto": "Compatibles en productos fortificados",
+    "mecanismo": "Funciones independientes",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      1,
+      2,
+      5
+    ],
+    "aditivo_1": {
+      "id": 33,
+      "nombre": "Ácido málico",
+      "codigo_e": "E296",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 37,
+      "nombre": "Ácido ascórbico",
+      "codigo_e": "E300",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "aditivo_1_id": 34,
+    "aditivo_2_id": 31,
+    "tipo": "neutral",
+    "efecto": "Compatibles en bebidas lácteas",
+    "mecanismo": "Diferentes perfiles ácidos",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      1,
+      5
+    ],
+    "aditivo_1": {
+      "id": 34,
+      "nombre": "Ácido tartárico",
+      "codigo_e": "E334",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "aditivo_1_id": 35,
+    "aditivo_2_id": 36,
+    "tipo": "neutral",
+    "efecto": "Compatibles en quesos",
+    "mecanismo": "Diferentes mecanismos",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      7,
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 35,
+      "nombre": "Ácido fosfórico",
+      "codigo_e": "E338",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 36,
+      "nombre": "Ácido acético",
+      "codigo_e": "E260",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "aditivo_1_id": 38,
+    "aditivo_2_id": 40,
+    "tipo": "neutral",
+    "efecto": "Compatibles como antioxidantes",
+    "mecanismo": "Cobertura de fases",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 38,
+      "nombre": "Ascorbato de sodio",
+      "codigo_e": "E301",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 40,
+      "nombre": "Tocoferoles mixtos",
+      "codigo_e": "E306",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "aditivo_1_id": 39,
+    "aditivo_2_id": 41,
+    "tipo": "neutral",
+    "efecto": "Compatibles en productos grasos",
+    "mecanismo": "Antioxidantes liposolubles",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 39,
+      "nombre": "Palmitato de ascorbilo",
+      "codigo_e": "E304",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 41,
+      "nombre": "BHT (Hidroxitolueno butilado)",
+      "codigo_e": "E321",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "aditivo_1_id": 42,
+    "aditivo_2_id": 44,
+    "tipo": "neutral",
+    "efecto": "Compatibles en quesos coloreados",
+    "mecanismo": "Diferentes colores",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      7,
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 42,
+      "nombre": "Annatto (Bixina)",
+      "codigo_e": "E160b",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 44,
+      "nombre": "Caramelo clase III",
+      "codigo_e": "E150c",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "aditivo_1_id": 43,
+    "aditivo_2_id": 46,
+    "tipo": "neutral",
+    "efecto": "Compatibles en helados",
+    "mecanismo": "Color y opacidad",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 43,
+      "nombre": "Beta-caroteno",
+      "codigo_e": "E160a",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 46,
+      "nombre": "Dióxido de titanio",
+      "codigo_e": "E171",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "aditivo_1_id": 45,
+    "aditivo_2_id": 48,
+    "tipo": "neutral",
+    "efecto": "Compatibles en yogures light",
+    "mecanismo": "Colorante + edulcorante",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 45,
+      "nombre": "Riboflavina",
+      "codigo_e": "E101",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 48,
+      "nombre": "Sucralosa",
+      "codigo_e": "E955",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "aditivo_1_id": 48,
+    "aditivo_2_id": 50,
+    "tipo": "neutral",
+    "efecto": "Compatibles en productos lácteos light",
+    "mecanismo": "Diferentes perfiles dulces",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 48,
+      "nombre": "Sucralosa",
+      "codigo_e": "E955",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 50,
+      "nombre": "Aspartamo",
+      "codigo_e": "E951",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "aditivo_1_id": 49,
+    "aditivo_2_id": 52,
+    "tipo": "neutral",
+    "efecto": "Compatibles en helados light",
+    "mecanismo": "Edulcorante + cuerpo",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 49,
+      "nombre": "Acesulfamo K",
+      "codigo_e": "E950",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 52,
+      "nombre": "Eritritol",
+      "codigo_e": "E968",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "aditivo_1_id": 51,
+    "aditivo_2_id": 52,
+    "tipo": "neutral",
+    "efecto": "Compatibles en productos light",
+    "mecanismo": "Sinergia leve posible",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "aditivo_1": {
+      "id": 51,
+      "nombre": "Stevia (Glicósidos de esteviol)",
+      "codigo_e": "E960",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 52,
+      "nombre": "Eritritol",
+      "codigo_e": "E968",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "aditivo_1_id": 53,
+    "aditivo_2_id": 23,
+    "tipo": "neutral",
+    "efecto": "Compatibles en quesos procesados",
+    "mecanismo": "Funciones independientes",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 53,
+      "nombre": "Citrato de sodio",
+      "codigo_e": "E331",
+      "categoria": "Sal fundente"
+    },
+    "aditivo_2": {
+      "id": 23,
+      "nombre": "Lecitina de soya",
+      "codigo_e": "E322",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "aditivo_1_id": 55,
+    "aditivo_2_id": 24,
+    "tipo": "neutral",
+    "efecto": "Compatibles en quesos fundidos",
+    "mecanismo": "Sales + emulsionante",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 55,
+      "nombre": "Fosfato trisódico",
+      "codigo_e": "E339iii",
+      "categoria": "Sal fundente"
+    },
+    "aditivo_2": {
+      "id": 24,
+      "nombre": "Mono y diglicéridos destilados",
+      "codigo_e": "E471",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "aditivo_1_id": 11,
+    "aditivo_2_id": 14,
+    "tipo": "sinergia",
+    "efecto": "Carragenina kappa + guar: mayor estabilidad y cremosidad",
+    "mecanismo": "Red cooperativa de polisacáridos",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 14,
+      "nombre": "Goma guar",
+      "codigo_e": "E412",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "aditivo_1_id": 12,
+    "aditivo_2_id": 13,
+    "tipo": "sinergia",
+    "efecto": "Iota-carragenina + LBG: gel elástico sin sinéresis",
+    "mecanismo": "Sinergia entre polisacáridos sulfatados y galactomananos",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      4,
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 12,
+      "nombre": "Carragenina iota",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 13,
+      "nombre": "Goma garrofín",
+      "codigo_e": "E410",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "aditivo_1_id": 13,
+    "aditivo_2_id": 20,
+    "tipo": "sinergia",
+    "efecto": "LBG + goma arábiga: textura suave y estable",
+    "mecanismo": "Combinación de baja y alta viscosidad",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 13,
+      "nombre": "Goma garrofín",
+      "codigo_e": "E410",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 20,
+      "nombre": "Goma arábiga",
+      "codigo_e": "E414",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "aditivo_1_id": 14,
+    "aditivo_2_id": 21,
+    "tipo": "sinergia",
+    "efecto": "Guar + almidón modificado: cuerpo mejorado",
+    "mecanismo": "Galactomanano + almidón red cooperativa",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 14,
+      "nombre": "Goma guar",
+      "codigo_e": "E412",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 21,
+      "nombre": "Almidón modificado acetilado",
+      "codigo_e": "E1422",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "aditivo_1_id": 15,
+    "aditivo_2_id": 21,
+    "tipo": "sinergia",
+    "efecto": "Xantana + almidón modificado: textura estable a temperatura",
+    "mecanismo": "Red termoestable",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 15,
+      "nombre": "Goma xantana",
+      "codigo_e": "E415",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 21,
+      "nombre": "Almidón modificado acetilado",
+      "codigo_e": "E1422",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "aditivo_1_id": 16,
+    "aditivo_2_id": 17,
+    "tipo": "sinergia",
+    "efecto": "Alginato + agar: gel firme termorresistente",
+    "mecanismo": "Red interpenetrada de polisacáridos",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 16,
+      "nombre": "Alginato de sodio",
+      "codigo_e": "E401",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 17,
+      "nombre": "Agar-agar",
+      "codigo_e": "E406",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "aditivo_1_id": 18,
+    "aditivo_2_id": 15,
+    "tipo": "sinergia",
+    "efecto": "Gelatina + xantana: textura sedosa y estable",
+    "mecanismo": "Red proteica-polisacárido",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 18,
+      "nombre": "Gelatina",
+      "codigo_e": "E441",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 15,
+      "nombre": "Goma xantana",
+      "codigo_e": "E415",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "aditivo_1_id": 19,
+    "aditivo_2_id": 17,
+    "tipo": "sinergia",
+    "efecto": "Pectina LM + agar: gel firme en medio ácido",
+    "mecanismo": "Cooperatividad de gelificantes",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 19,
+      "nombre": "Pectina de bajo metoxilo",
+      "codigo_e": "E440ii",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 17,
+      "nombre": "Agar-agar",
+      "codigo_e": "E406",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "aditivo_1_id": 22,
+    "aditivo_2_id": 11,
+    "tipo": "sinergia",
+    "efecto": "MCC + carragenina: textura cremosa en helados",
+    "mecanismo": "Suspensión + gelificación",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 22,
+      "nombre": "Celulosa microcristalinaa",
+      "codigo_e": "E460i",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "aditivo_1_id": 23,
+    "aditivo_2_id": 28,
+    "tipo": "sinergia",
+    "efecto": "Lecitina + SSL: emulsión estable en quesos",
+    "mecanismo": "Emulsionantes naturales + sintéticos",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      4,
+      8,
+      9,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 23,
+      "nombre": "Lecitina de soya",
+      "codigo_e": "E322",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 28,
+      "nombre": "Estearoil lactilato de sodio (SSL)",
+      "codigo_e": "E481",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "aditivo_1_id": 25,
+    "aditivo_2_id": 29,
+    "tipo": "sinergia",
+    "efecto": "DATEM + CSL: mejoradores de quesos procesados",
+    "mecanismo": "Acción sinérgica sobre proteínas lácteas",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 25,
+      "nombre": "Esteres de mono y diglicéridos (DATEM)",
+      "codigo_e": "E472e",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 29,
+      "nombre": "Estearoil lactilato de calcio (CSL)",
+      "codigo_e": "E482",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "aditivo_1_id": 31,
+    "aditivo_2_id": 50,
+    "tipo": "sinergia",
+    "efecto": "Ácido cítrico mejora estabilidad de aspartamo en refrigeración",
+    "mecanismo": "Tampón ácido protege aspartamo",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      14
+    ],
+    "aditivo_1": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 50,
+      "nombre": "Aspartamo",
+      "codigo_e": "E951",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "aditivo_1_id": 32,
+    "aditivo_2_id": 50,
+    "tipo": "sinergia",
+    "efecto": "pH láctico estable protege aspartamo en frío",
+    "mecanismo": "Buffer natural",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      2,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 32,
+      "nombre": "Ácido láctico",
+      "codigo_e": "E270",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 50,
+      "nombre": "Aspartamo",
+      "codigo_e": "E951",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "aditivo_1_id": 37,
+    "aditivo_2_id": 41,
+    "tipo": "sinergia",
+    "efecto": "Ascorbato + BHT: antioxidante en fases acuosa y lipídica",
+    "mecanismo": "Cobertura total",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 37,
+      "nombre": "Ácido ascórbico",
+      "codigo_e": "E300",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 41,
+      "nombre": "BHT (Hidroxitolueno butilado)",
+      "codigo_e": "E321",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "aditivo_1_id": 38,
+    "aditivo_2_id": 41,
+    "tipo": "sinergia",
+    "efecto": "Ascorbato de sodio + BHT: sistema antioxidante completo",
+    "mecanismo": "Sistema antioxidante amplio",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 38,
+      "nombre": "Ascorbato de sodio",
+      "codigo_e": "E301",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 41,
+      "nombre": "BHT (Hidroxitolueno butilado)",
+      "codigo_e": "E321",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "aditivo_1_id": 39,
+    "aditivo_2_id": 37,
+    "tipo": "sinergia",
+    "efecto": "Palmitato de ascorbilo + ácido ascórbico: cobertura total",
+    "mecanismo": "Antioxidante anfifílico",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 39,
+      "nombre": "Palmitato de ascorbilo",
+      "codigo_e": "E304",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 37,
+      "nombre": "Ácido ascórbico",
+      "codigo_e": "E300",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "aditivo_1_id": 43,
+    "aditivo_2_id": 45,
+    "tipo": "sinergia",
+    "efecto": "Beta-caroteno + riboflavina: color amarillo natural reforzado",
+    "mecanismo": "Perfil cromático complementario",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      1,
+      2,
+      5,
+      14
+    ],
+    "aditivo_1": {
+      "id": 43,
+      "nombre": "Beta-caroteno",
+      "codigo_e": "E160a",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 45,
+      "nombre": "Riboflavina",
+      "codigo_e": "E101",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "aditivo_1_id": 42,
+    "aditivo_2_id": 45,
+    "tipo": "sinergia",
+    "efecto": "Annatto + riboflavina: color amarillo más estable",
+    "mecanismo": "Colorantes naturales sinérgicos",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      1,
+      2,
+      5,
+      14
+    ],
+    "aditivo_1": {
+      "id": 42,
+      "nombre": "Annatto (Bixina)",
+      "codigo_e": "E160b",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 45,
+      "nombre": "Riboflavina",
+      "codigo_e": "E101",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "aditivo_1_id": 44,
+    "aditivo_2_id": 45,
+    "tipo": "sinergia",
+    "efecto": "Caramelo + riboflavina: color marrón-amarillo atractivo",
+    "mecanismo": "Perfil cromático natural",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      13,
+      14
+    ],
+    "aditivo_1": {
+      "id": 44,
+      "nombre": "Caramelo clase III",
+      "codigo_e": "E150c",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 45,
+      "nombre": "Riboflavina",
+      "codigo_e": "E101",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "aditivo_1_id": 50,
+    "aditivo_2_id": 52,
+    "tipo": "sinergia",
+    "efecto": "Aspartamo + eritritol: perfil dulce con cuerpo",
+    "mecanismo": "Cuerpo + dulzor sinérgico",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      10,
+      14
+    ],
+    "aditivo_1": {
+      "id": 50,
+      "nombre": "Aspartamo",
+      "codigo_e": "E951",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 52,
+      "nombre": "Eritritol",
+      "codigo_e": "E968",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "aditivo_1_id": 49,
+    "aditivo_2_id": 50,
+    "tipo": "sinergia",
+    "efecto": "Acesulfamo K + aspartamo: perfil dulce equilibrado",
+    "mecanismo": "Clásico binomio de edulcorantes",
+    "intensidad": "Muy alta",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      10,
+      14
+    ],
+    "aditivo_1": {
+      "id": 49,
+      "nombre": "Acesulfamo K",
+      "codigo_e": "E950",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 50,
+      "nombre": "Aspartamo",
+      "codigo_e": "E951",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "aditivo_1_id": 48,
+    "aditivo_2_id": 50,
+    "tipo": "sinergia",
+    "efecto": "Sucralosa + aspartamo: dulzor estable",
+    "mecanismo": "Sinergia sinérgica",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      14
+    ],
+    "aditivo_1": {
+      "id": 48,
+      "nombre": "Sucralosa",
+      "codigo_e": "E955",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 50,
+      "nombre": "Aspartamo",
+      "codigo_e": "E951",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "aditivo_1_id": 51,
+    "aditivo_2_id": 49,
+    "tipo": "sinergia",
+    "efecto": "Stevia + acesulfamo: perfil dulce natural y estable",
+    "mecanismo": "Enmascaramiento de retrogusto",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      5,
+      9,
+      10,
+      14
+    ],
+    "aditivo_1": {
+      "id": 51,
+      "nombre": "Stevia (Glicósidos de esteviol)",
+      "codigo_e": "E960",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 49,
+      "nombre": "Acesulfamo K",
+      "codigo_e": "E950",
+      "categoria": "Edulcorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "aditivo_1_id": 53,
+    "aditivo_2_id": 55,
+    "tipo": "sinergia",
+    "efecto": "Citrato + fosfato trisódico: sal fundente completa",
+    "mecanismo": "Sistema de quelación de calcio",
+    "intensidad": "Muy alta",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 53,
+      "nombre": "Citrato de sodio",
+      "codigo_e": "E331",
+      "categoria": "Sal fundente"
+    },
+    "aditivo_2": {
+      "id": 55,
+      "nombre": "Fosfato trisódico",
+      "codigo_e": "E339iii",
+      "categoria": "Sal fundente"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "aditivo_1_id": 31,
+    "aditivo_2_id": 38,
+    "tipo": "sinergia",
+    "efecto": "Ácido cítrico + ascorbato de sodio: antioxidante + quelante",
+    "mecanismo": "Sistema antioxidante amplio",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      1,
+      2,
+      5,
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 38,
+      "nombre": "Ascorbato de sodio",
+      "codigo_e": "E301",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "aditivo_1_id": 31,
+    "aditivo_2_id": 32,
+    "tipo": "sinergia",
+    "efecto": "Ácido cítrico + láctico: buffer en leches fermentadas",
+    "mecanismo": "Sistema buffer complejo",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      5,
+      7,
+      8
+    ],
+    "aditivo_1": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 32,
+      "nombre": "Ácido láctico",
+      "codigo_e": "E270",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "aditivo_1_id": 31,
+    "aditivo_2_id": 53,
+    "tipo": "sinergia",
+    "efecto": "Ácido cítrico + citrato de sodio: buffer óptimo",
+    "mecanismo": "Sistema buffer pH 3-6",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      1,
+      2,
+      5,
+      9,
+      14
+    ],
+    "aditivo_1": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 53,
+      "nombre": "Citrato de sodio",
+      "codigo_e": "E331",
+      "categoria": "Sal fundente"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "aditivo_1_id": 32,
+    "aditivo_2_id": 53,
+    "tipo": "sinergia",
+    "efecto": "Ácido láctico + citrato de sodio: estabilizante de pH",
+    "mecanismo": "Sistema buffer en quesos",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      7,
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 32,
+      "nombre": "Ácido láctico",
+      "codigo_e": "E270",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 53,
+      "nombre": "Citrato de sodio",
+      "codigo_e": "E331",
+      "categoria": "Sal fundente"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "aditivo_1_id": 54,
+    "aditivo_2_id": 53,
+    "tipo": "sinergia",
+    "efecto": "Fosfato + citrato: óptimo para fusión de quesos",
+    "mecanismo": "Sistema completo de sales fundentes",
+    "intensidad": "Muy alta",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 54,
+      "nombre": "Fosfato disódico",
+      "codigo_e": "E339ii",
+      "categoria": "Sal fundente"
+    },
+    "aditivo_2": {
+      "id": 53,
+      "nombre": "Citrato de sodio",
+      "codigo_e": "E331",
+      "categoria": "Sal fundente"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "aditivo_1_id": 55,
+    "aditivo_2_id": 23,
+    "tipo": "sinergia",
+    "efecto": "Fosfato trisódico + lecitina: emulsión en quesos",
+    "mecanismo": "Emulsionante + sal fundente",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 55,
+      "nombre": "Fosfato trisódico",
+      "codigo_e": "E339iii",
+      "categoria": "Sal fundente"
+    },
+    "aditivo_2": {
+      "id": 23,
+      "nombre": "Lecitina de soya",
+      "codigo_e": "E322",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "aditivo_1_id": 11,
+    "aditivo_2_id": 23,
+    "tipo": "sinergia",
+    "efecto": "Carragenina + lecitina: textura cremosa en helados",
+    "mecanismo": "Gelificación + emulsión",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 23,
+      "nombre": "Lecitina de soya",
+      "codigo_e": "E322",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "aditivo_1_id": 15,
+    "aditivo_2_id": 23,
+    "tipo": "sinergia",
+    "efecto": "Xantana + lecitina: emulsión estable",
+    "mecanismo": "Espesante + emulsionante",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 15,
+      "nombre": "Goma xantana",
+      "codigo_e": "E415",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 23,
+      "nombre": "Lecitina de soya",
+      "codigo_e": "E322",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "aditivo_1_id": 14,
+    "aditivo_2_id": 24,
+    "tipo": "sinergia",
+    "efecto": "Guar + monoglicéridos: estabilidad de helados",
+    "mecanismo": "Reducción de sinéresis",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 14,
+      "nombre": "Goma guar",
+      "codigo_e": "E412",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 24,
+      "nombre": "Mono y diglicéridos destilados",
+      "codigo_e": "E471",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "aditivo_1_id": 21,
+    "aditivo_2_id": 23,
+    "tipo": "sinergia",
+    "efecto": "Almidón modificado + lecitina: textura cremosa",
+    "mecanismo": "Cuerpo + emulsión",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 21,
+      "nombre": "Almidón modificado acetilado",
+      "codigo_e": "E1422",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 23,
+      "nombre": "Lecitina de soya",
+      "codigo_e": "E322",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "aditivo_1_id": 13,
+    "aditivo_2_id": 18,
+    "tipo": "sinergia",
+    "efecto": "LBG + gelatina: textura elástica en postres",
+    "mecanismo": "Red cooperativa",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 13,
+      "nombre": "Goma garrofín",
+      "codigo_e": "E410",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 18,
+      "nombre": "Gelatina",
+      "codigo_e": "E441",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "aditivo_1_id": 19,
+    "aditivo_2_id": 18,
+    "tipo": "sinergia",
+    "efecto": "Pectina LM + gelatina: gel mixto estable",
+    "mecanismo": "Red polisacárido-proteína",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 19,
+      "nombre": "Pectina de bajo metoxilo",
+      "codigo_e": "E440ii",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 18,
+      "nombre": "Gelatina",
+      "codigo_e": "E441",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "aditivo_1_id": 16,
+    "aditivo_2_id": 19,
+    "tipo": "sinergia",
+    "efecto": "Alginato + pectina LM: gel con calcio",
+    "mecanismo": "Cooperatividad de gelificantes",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 16,
+      "nombre": "Alginato de sodio",
+      "codigo_e": "E401",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 19,
+      "nombre": "Pectina de bajo metoxilo",
+      "codigo_e": "E440ii",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "aditivo_1_id": 17,
+    "aditivo_2_id": 19,
+    "tipo": "sinergia",
+    "efecto": "Agar + pectina LM: gel estable en medio ácido",
+    "mecanismo": "Red interpenetrada",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 17,
+      "nombre": "Agar-agar",
+      "codigo_e": "E406",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 19,
+      "nombre": "Pectina de bajo metoxilo",
+      "codigo_e": "E440ii",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "aditivo_1_id": 22,
+    "aditivo_2_id": 15,
+    "tipo": "sinergia",
+    "efecto": "MCC + xantana: suspensión estable",
+    "mecanismo": "Red de celulosa + polisacárido",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 22,
+      "nombre": "Celulosa microcristalinaa",
+      "codigo_e": "E460i",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 15,
+      "nombre": "Goma xantana",
+      "codigo_e": "E415",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "aditivo_1_id": 50,
+    "aditivo_2_id": 4,
+    "tipo": "antagonismo",
+    "efecto": "Aspartamo puede inhibir actividad de nisina",
+    "mecanismo": "Cambio de pH y competición",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      2,
+      5
+    ],
+    "aditivo_1": {
+      "id": 50,
+      "nombre": "Aspartamo",
+      "codigo_e": "E951",
+      "categoria": "Edulcorante"
+    },
+    "aditivo_2": {
+      "id": 4,
+      "nombre": "Nisina",
+      "codigo_e": "E234",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "aditivo_1_id": 46,
+    "aditivo_2_id": 42,
+    "tipo": "antagonismo",
+    "efecto": "TiO2 puede adsorber annatto",
+    "mecanismo": "Decoloración superficial",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      7,
+      8,
+      9,
+      13
+    ],
+    "aditivo_1": {
+      "id": 46,
+      "nombre": "Dióxido de titanio",
+      "codigo_e": "E171",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 42,
+      "nombre": "Annatto (Bixina)",
+      "codigo_e": "E160b",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "aditivo_1_id": 45,
+    "aditivo_2_id": 44,
+    "tipo": "antagonismo",
+    "efecto": "Riboflavina puede decolorarse con caramelo",
+    "mecanismo": "Fotocatálisis",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      13,
+      14
+    ],
+    "aditivo_1": {
+      "id": 45,
+      "nombre": "Riboflavina",
+      "codigo_e": "E101",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 44,
+      "nombre": "Caramelo clase III",
+      "codigo_e": "E150c",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      },
+      {
+        "id": 14,
+        "nombre": "Dulce de leche",
+        "tipo": "Dulce"
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "aditivo_1_id": 47,
+    "aditivo_2_id": 42,
+    "tipo": "antagonismo",
+    "efecto": "Antocianinas + annatto: colores opuestos",
+    "mecanismo": "pH incompatible",
+    "intensidad": "Alta",
+    "productos_aplicables": [
+      2,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 47,
+      "nombre": "Antocianinas",
+      "codigo_e": "E163",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 42,
+      "nombre": "Annatto (Bixina)",
+      "codigo_e": "E160b",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "aditivo_1_id": 11,
+    "aditivo_2_id": 12,
+    "tipo": "antagonismo",
+    "efecto": "Kappa + iota: competencia por iones",
+    "mecanismo": "Puede reducir firmeza de gel",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 12,
+      "nombre": "Carragenina iota",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "aditivo_1_id": 16,
+    "aditivo_2_id": 11,
+    "tipo": "antagonismo",
+    "efecto": "Alginato + kappa-carragenina: posible inhibición de gel",
+    "mecanismo": "Competencia por calcio",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 16,
+      "nombre": "Alginato de sodio",
+      "codigo_e": "E401",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 11,
+      "nombre": "Carragenina kappa",
+      "codigo_e": "E407",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "aditivo_1_id": 41,
+    "aditivo_2_id": 39,
+    "tipo": "antagonismo",
+    "efecto": "BHT + palmitato de ascorbilo: competición",
+    "mecanismo": "Diferentes velocidades de oxidación",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 41,
+      "nombre": "BHT (Hidroxitolueno butilado)",
+      "codigo_e": "E321",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 39,
+      "nombre": "Palmitato de ascorbilo",
+      "codigo_e": "E304",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "aditivo_1_id": 5,
+    "aditivo_2_id": 18,
+    "tipo": "antagonismo",
+    "efecto": "Sulfito puede desnaturalizar gelatina",
+    "mecanismo": "Ataque a enlaces disulfuro",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 5,
+      "nombre": "Dióxido de azufre",
+      "codigo_e": "E220",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 18,
+      "nombre": "Gelatina",
+      "codigo_e": "E441",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "aditivo_1_id": 6,
+    "aditivo_2_id": 18,
+    "tipo": "antagonismo",
+    "efecto": "Sulfito de sodio + gelatina: degradación proteica",
+    "mecanismo": "Acción reductora sobre proteínas",
+    "intensidad": "Media",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 6,
+      "nombre": "Sulfito de sodio",
+      "codigo_e": "E221",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 18,
+      "nombre": "Gelatina",
+      "codigo_e": "E441",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "aditivo_1_id": 36,
+    "aditivo_2_id": 17,
+    "tipo": "antagonismo",
+    "efecto": "pH acético + agar: posible hidrólisis",
+    "mecanismo": "Hidrólisis ácida de agarosa",
+    "intensidad": "Baja",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 36,
+      "nombre": "Ácido acético",
+      "codigo_e": "E260",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 17,
+      "nombre": "Agar-agar",
+      "codigo_e": "E406",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "aditivo_1_id": 1,
+    "aditivo_2_id": 33,
+    "tipo": "neutral",
+    "efecto": "Compatibles en yogures con frutas",
+    "mecanismo": "Independientes",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      3,
+      5
+    ],
+    "aditivo_1": {
+      "id": 1,
+      "nombre": "Sorbato de potasio",
+      "codigo_e": "E202",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 33,
+      "nombre": "Ácido málico",
+      "codigo_e": "E296",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 3,
+        "nombre": "Yogur griego",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "aditivo_1_id": 2,
+    "aditivo_2_id": 34,
+    "tipo": "neutral",
+    "efecto": "Compatibles en bebidas lácteas",
+    "mecanismo": "Funciones independientes",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      1,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 2,
+      "nombre": "Benzoato de sodio",
+      "codigo_e": "E211",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 34,
+      "nombre": "Ácido tartárico",
+      "codigo_e": "E334",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 151,
+    "aditivo_1_id": 7,
+    "aditivo_2_id": 8,
+    "tipo": "neutral",
+    "efecto": "Compatibles en quesos",
+    "mecanismo": "Antifúngicos de similar espectro",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      7,
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 7,
+      "nombre": "Propionato de calcio",
+      "codigo_e": "E282",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 8,
+      "nombre": "Ácido sórbico",
+      "codigo_e": "E200",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "aditivo_1_id": 9,
+    "aditivo_2_id": 31,
+    "tipo": "neutral",
+    "efecto": "Compatibles en productos ácidos",
+    "mecanismo": "Acidulante + conservante",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      1,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 9,
+      "nombre": "Ácido benzoico",
+      "codigo_e": "E210",
+      "categoria": "Conservante"
+    },
+    "aditivo_2": {
+      "id": 31,
+      "nombre": "Ácido cítrico",
+      "codigo_e": "E330",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 153,
+    "aditivo_1_id": 13,
+    "aditivo_2_id": 21,
+    "tipo": "neutral",
+    "efecto": "Compatibles en helados",
+    "mecanismo": "Estabilizantes cooperativos",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 13,
+      "nombre": "Goma garrofín",
+      "codigo_e": "E410",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 21,
+      "nombre": "Almidón modificado acetilado",
+      "codigo_e": "E1422",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 154,
+    "aditivo_1_id": 14,
+    "aditivo_2_id": 22,
+    "tipo": "neutral",
+    "efecto": "Compatibles en yogures",
+    "mecanismo": "Espesantes complementarios",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 14,
+      "nombre": "Goma guar",
+      "codigo_e": "E412",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 22,
+      "nombre": "Celulosa microcristalinaa",
+      "codigo_e": "E460i",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "aditivo_1_id": 16,
+    "aditivo_2_id": 23,
+    "tipo": "neutral",
+    "efecto": "Compatibles en postres",
+    "mecanismo": "Gelificante + emulsionante",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 16,
+      "nombre": "Alginato de sodio",
+      "codigo_e": "E401",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 23,
+      "nombre": "Lecitina de soya",
+      "codigo_e": "E322",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 156,
+    "aditivo_1_id": 17,
+    "aditivo_2_id": 18,
+    "tipo": "neutral",
+    "efecto": "Compatibles en flanes",
+    "mecanismo": "Diferentes temperaturas de gelificación",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      10,
+      15
+    ],
+    "aditivo_1": {
+      "id": 17,
+      "nombre": "Agar-agar",
+      "codigo_e": "E406",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 18,
+      "nombre": "Gelatina",
+      "codigo_e": "E441",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 15,
+        "nombre": "Flan de vainilla",
+        "tipo": "Postre"
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "aditivo_1_id": 20,
+    "aditivo_2_id": 14,
+    "tipo": "neutral",
+    "efecto": "Compatibles en helados",
+    "mecanismo": "Diferentes reologías",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 20,
+      "nombre": "Goma arábiga",
+      "codigo_e": "E414",
+      "categoria": "Estabilizante"
+    },
+    "aditivo_2": {
+      "id": 14,
+      "nombre": "Goma guar",
+      "codigo_e": "E412",
+      "categoria": "Estabilizante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "aditivo_1_id": 24,
+    "aditivo_2_id": 25,
+    "tipo": "neutral",
+    "efecto": "Compatibles en helados",
+    "mecanismo": "Emulsionantes compatibles",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 24,
+      "nombre": "Mono y diglicéridos destilados",
+      "codigo_e": "E471",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 25,
+      "nombre": "Esteres de mono y diglicéridos (DATEM)",
+      "codigo_e": "E472e",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 159,
+    "aditivo_1_id": 26,
+    "aditivo_2_id": 30,
+    "tipo": "neutral",
+    "efecto": "Compatibles en chocolates",
+    "mecanismo": "Diferente HLB",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 26,
+      "nombre": "Polisorbato 60",
+      "codigo_e": "E435",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 30,
+      "nombre": "Poliglicerol polirricinoleato (PGPR)",
+      "codigo_e": "E476",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "aditivo_1_id": 27,
+    "aditivo_2_id": 29,
+    "tipo": "neutral",
+    "efecto": "Compatibles en helados",
+    "mecanismo": "Emulsionantes complementarios",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      4,
+      10,
+      11
+    ],
+    "aditivo_1": {
+      "id": 27,
+      "nombre": "Polisorbato 80",
+      "codigo_e": "E433",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 29,
+      "nombre": "Estearoil lactilato de calcio (CSL)",
+      "codigo_e": "E482",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      },
+      {
+        "id": 11,
+        "nombre": "Helado light",
+        "tipo": "Helado"
+      }
+    ]
+  },
+  {
+    "id": 161,
+    "aditivo_1_id": 28,
+    "aditivo_2_id": 30,
+    "tipo": "neutral",
+    "efecto": "Compatibles en quesos",
+    "mecanismo": "Emulsionantes en fases diferentes",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 28,
+      "nombre": "Estearoil lactilato de sodio (SSL)",
+      "codigo_e": "E481",
+      "categoria": "Emulsionante"
+    },
+    "aditivo_2": {
+      "id": 30,
+      "nombre": "Poliglicerol polirricinoleato (PGPR)",
+      "codigo_e": "E476",
+      "categoria": "Emulsionante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 162,
+    "aditivo_1_id": 33,
+    "aditivo_2_id": 32,
+    "tipo": "neutral",
+    "efecto": "Compatibles en yogures",
+    "mecanismo": "Diferentes ácidos orgánicos",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      5
+    ],
+    "aditivo_1": {
+      "id": 33,
+      "nombre": "Ácido málico",
+      "codigo_e": "E296",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 32,
+      "nombre": "Ácido láctico",
+      "codigo_e": "E270",
+      "categoria": "Acidulante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "aditivo_1_id": 34,
+    "aditivo_2_id": 37,
+    "tipo": "neutral",
+    "efecto": "Compatibles en productos fortificados",
+    "mecanismo": "Funciones independientes",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      1,
+      2,
+      5
+    ],
+    "aditivo_1": {
+      "id": 34,
+      "nombre": "Ácido tartárico",
+      "codigo_e": "E334",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 37,
+      "nombre": "Ácido ascórbico",
+      "codigo_e": "E300",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "aditivo_1_id": 35,
+    "aditivo_2_id": 37,
+    "tipo": "neutral",
+    "efecto": "Compatibles en leches fortificadas",
+    "mecanismo": "Independientes",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      1,
+      2
+    ],
+    "aditivo_1": {
+      "id": 35,
+      "nombre": "Ácido fosfórico",
+      "codigo_e": "E338",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 37,
+      "nombre": "Ácido ascórbico",
+      "codigo_e": "E300",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 1,
+        "nombre": "Leche UHT entera",
+        "tipo": "Leche líquida"
+      },
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "aditivo_1_id": 36,
+    "aditivo_2_id": 7,
+    "tipo": "neutral",
+    "efecto": "Compatibles en quesos",
+    "mecanismo": "Diferentes mecanismos",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      7,
+      8,
+      9
+    ],
+    "aditivo_1": {
+      "id": 36,
+      "nombre": "Ácido acético",
+      "codigo_e": "E260",
+      "categoria": "Acidulante"
+    },
+    "aditivo_2": {
+      "id": 7,
+      "nombre": "Propionato de calcio",
+      "codigo_e": "E282",
+      "categoria": "Conservante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 7,
+        "nombre": "Queso mozzarella",
+        "tipo": "Queso"
+      },
+      {
+        "id": 8,
+        "nombre": "Queso madurado (Cheddar)",
+        "tipo": "Queso"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "aditivo_1_id": 40,
+    "aditivo_2_id": 41,
+    "tipo": "neutral",
+    "efecto": "Compatibles en mantequilla",
+    "mecanismo": "Antioxidantes liposolubles",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      12,
+      13
+    ],
+    "aditivo_1": {
+      "id": 40,
+      "nombre": "Tocoferoles mixtos",
+      "codigo_e": "E306",
+      "categoria": "Antioxidante"
+    },
+    "aditivo_2": {
+      "id": 41,
+      "nombre": "BHT (Hidroxitolueno butilado)",
+      "codigo_e": "E321",
+      "categoria": "Antioxidante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 12,
+        "nombre": "Mantequilla con sal",
+        "tipo": "Mantequilla"
+      },
+      {
+        "id": 13,
+        "nombre": "Crema de leche UHT",
+        "tipo": "Crema"
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "aditivo_1_id": 44,
+    "aditivo_2_id": 47,
+    "tipo": "neutral",
+    "efecto": "Compatibles en productos con frutas",
+    "mecanismo": "Diferentes colores",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      5,
+      9
+    ],
+    "aditivo_1": {
+      "id": 44,
+      "nombre": "Caramelo clase III",
+      "codigo_e": "E150c",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 47,
+      "nombre": "Antocianinas",
+      "codigo_e": "E163",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 5,
+        "nombre": "Bebida láctea fermentada",
+        "tipo": "Bebida láctea"
+      },
+      {
+        "id": 9,
+        "nombre": "Queso procesado (rebanadas)",
+        "tipo": "Queso"
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "aditivo_1_id": 46,
+    "aditivo_2_id": 45,
+    "tipo": "neutral",
+    "efecto": "Compatibles en helados",
+    "mecanismo": "Opacificante + colorante",
+    "intensidad": "N/A",
+    "productos_aplicables": [
+      2,
+      4,
+      10
+    ],
+    "aditivo_1": {
+      "id": 46,
+      "nombre": "Dióxido de titanio",
+      "codigo_e": "E171",
+      "categoria": "Colorante"
+    },
+    "aditivo_2": {
+      "id": 45,
+      "nombre": "Riboflavina",
+      "codigo_e": "E101",
+      "categoria": "Colorante"
+    },
+    "productos_aplicables_detalle": [
+      {
+        "id": 2,
+        "nombre": "Yogur natural entero",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 4,
+        "nombre": "Yogur con frutas (fresa)",
+        "tipo": "Yogur"
+      },
+      {
+        "id": 10,
+        "nombre": "Helado de crema vainilla",
+        "tipo": "Helado"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2191 @@
+[
+  {
+    "id": 1,
+    "nombre": "BASF SE",
+    "pais": "Alemania",
+    "ciudad": "Ludwigshafen",
+    "contacto_nombre": "Klaus Müller",
+    "contacto_email": "k.muller@basf.com",
+    "contacto_telefono": "+49 621 60-0",
+    "sitio_web": "https://www.basf.com",
+    "aditivos_ofrece": [
+      1,
+      2,
+      7,
+      8,
+      9,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "ISO 22000",
+      "FSSC 22000",
+      "GMP",
+      "Kosher",
+      "Halal"
+    ],
+    "condiciones_pago": "30 días neto / LC a 60 días",
+    "tiempo_entrega_dias": 45,
+    "aditivos_ofrecidos": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "CP Kelco",
+    "pais": "Estados Unidos",
+    "ciudad": "Atlanta, GA",
+    "contacto_nombre": "Sarah Johnson",
+    "contacto_email": "sarah.j@cpkelco.com",
+    "contacto_telefono": "+1 404-504-4200",
+    "sitio_web": "https://www.cpkelco.com",
+    "aditivos_ofrece": [
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "ISO 14001",
+      "FSSC 22000",
+      "Halal"
+    ],
+    "condiciones_pago": "30 días neto",
+    "tiempo_entrega_dias": 30,
+    "aditivos_ofrecidos": [
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Cargill Inc.",
+    "pais": "Estados Unidos",
+    "ciudad": "Minneapolis, MN",
+    "contacto_nombre": "James Anderson",
+    "contacto_email": "janderson@cargill.com",
+    "contacto_telefono": "+1 800-227-4455",
+    "sitio_web": "https://www.cargill.com",
+    "aditivos_ofrece": [
+      5,
+      6,
+      21,
+      22,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      53,
+      54,
+      55
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "FSSC 22000",
+      "GMP",
+      "BRC",
+      "Kosher"
+    ],
+    "condiciones_pago": "45 días neto",
+    "tiempo_entrega_dias": 25,
+    "aditivos_ofrecidos": [
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "DuPont Nutrition & Biosciences",
+    "pais": "Estados Unidos",
+    "ciudad": "Wilmington, DE",
+    "contacto_nombre": "Emily Davis",
+    "contacto_email": "emily.davis@dupont.com",
+    "contacto_telefono": "+1 302-774-1000",
+    "sitio_web": "https://www.dupontnutritionandbiosciences.com",
+    "aditivos_ofrece": [
+      1,
+      2,
+      7,
+      8,
+      9,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "ISO 22000",
+      "FSSC 22000",
+      "GMP",
+      "BRC"
+    ],
+    "condiciones_pago": "30 días neto",
+    "tiempo_entrega_dias": 35,
+    "aditivos_ofrecidos": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "Ingredion Inc.",
+    "pais": "Estados Unidos",
+    "ciudad": "Westchester, IL",
+    "contacto_nombre": "Michael Brown",
+    "contacto_email": "m.brown@ingredion.com",
+    "contacto_telefono": "+1 708-450-6000",
+    "sitio_web": "https://www.ingredion.com",
+    "aditivos_ofrece": [
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      19,
+      20,
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "FSSC 22000",
+      "BRC",
+      "Kosher",
+      "Halal"
+    ],
+    "condiciones_pago": "30 días neto",
+    "tiempo_entrega_dias": 28,
+    "aditivos_ofrecidos": [
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "DSM Food Specialties",
+    "pais": "Países Bajos",
+    "ciudad": "Delft",
+    "contacto_nombre": "Lars van der Berg",
+    "contacto_email": "l.vandenberg@dsm.com",
+    "contacto_telefono": "+31 15 276 8000",
+    "sitio_web": "https://www.dsm.com",
+    "aditivos_ofrece": [
+      4,
+      10,
+      15,
+      18,
+      21,
+      22
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "ISO 22000",
+      "FSSC 22000",
+      "GMP",
+      "Kosher"
+    ],
+    "condiciones_pago": "30 días neto",
+    "tiempo_entrega_dias": 40,
+    "aditivos_ofrecidos": [
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "nombre": "Archer Daniels Midland (ADM)",
+    "pais": "Estados Unidos",
+    "ciudad": "Decatur, IL",
+    "contacto_nombre": "Robert Wilson",
+    "contacto_email": "rwilson@adm.com",
+    "contacto_telefono": "+1 217-424-5200",
+    "sitio_web": "https://www.adm.com",
+    "aditivos_ofrece": [
+      5,
+      6,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      53,
+      54,
+      55
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "FSSC 22000",
+      "BRC",
+      "GMP",
+      "Kosher"
+    ],
+    "condiciones_pago": "30 días neto",
+    "tiempo_entrega_dias": 30,
+    "aditivos_ofrecidos": [
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "nombre": "Kerry Group",
+    "pais": "Irlanda",
+    "ciudad": "Tralee",
+    "contacto_nombre": "Aoife O'Brien",
+    "contacto_email": "aoife.obrien@kerrygroup.com",
+    "contacto_telefono": "+353 66 7148000",
+    "sitio_web": "https://www.kerrygroup.com",
+    "aditivos_ofrece": [
+      1,
+      2,
+      7,
+      8,
+      9,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "FSSC 22000",
+      "BRC",
+      "GMP"
+    ],
+    "condiciones_pago": "45 días neto",
+    "tiempo_entrega_dias": 35,
+    "aditivos_ofrecidos": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "nombre": "Tate & Lyle",
+    "pais": "Reino Unido",
+    "ciudad": "Londres",
+    "contacto_nombre": "Oliver Smith",
+    "contacto_email": "o.smith@tateandlyle.com",
+    "contacto_telefono": "+44 20 7626 6525",
+    "sitio_web": "https://www.tateandlyle.com",
+    "aditivos_ofrece": [
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      19,
+      20,
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "FSSC 22000",
+      "BRC",
+      "Kosher",
+      "Halal"
+    ],
+    "condiciones_pago": "30 días neto",
+    "tiempo_entrega_dias": 40,
+    "aditivos_ofrecidos": [
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "nombre": "Givaudan",
+    "pais": "Suiza",
+    "ciudad": "Vernier",
+    "contacto_nombre": "Pierre Dubois",
+    "contacto_email": "p.dubois@givaudan.com",
+    "contacto_telefono": "+41 22 780 9111",
+    "sitio_web": "https://www.givaudan.com",
+    "aditivos_ofrece": [
+      4,
+      10,
+      15,
+      18,
+      21,
+      22
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "FSSC 22000",
+      "GMP",
+      "BRC"
+    ],
+    "condiciones_pago": "30 días neto",
+    "tiempo_entrega_dias": 45,
+    "aditivos_ofrecidos": [
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "nombre": "Nestlé Professional Ecuador",
+    "pais": "Ecuador",
+    "ciudad": "Guayaquil",
+    "contacto_nombre": "Carlos Mendoza",
+    "contacto_email": "carlos.mendoza@ec.nestle.com",
+    "contacto_telefono": "+593 4 268-3500",
+    "sitio_web": "https://www.nestle.com.ec",
+    "aditivos_ofrece": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      53,
+      54,
+      55
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "FSSC 22000",
+      "BRC",
+      "INEN"
+    ],
+    "condiciones_pago": "30 días neto / contado",
+    "tiempo_entrega_dias": 7,
+    "aditivos_ofrecidos": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "nombre": "ToniFood Ecuador",
+    "pais": "Ecuador",
+    "ciudad": "Quito",
+    "contacto_nombre": "María Fernanda Sánchez",
+    "contacto_email": "mf.sanchez@tonifood.com.ec",
+    "contacto_telefono": "+593 2 245-8900",
+    "sitio_web": "https://www.tonifood.com.ec",
+    "aditivos_ofrece": [
+      1,
+      2,
+      7,
+      8,
+      9,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "INEN",
+      "ARCSA"
+    ],
+    "condiciones_pago": "30 días neto",
+    "tiempo_entrega_dias": 5,
+    "aditivos_ofrecidos": [
+      {
+        "id": 1,
+        "nombre": "Sorbato de potasio",
+        "codigo_e": "E202",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 2,
+        "nombre": "Benzoato de sodio",
+        "codigo_e": "E211",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 7,
+        "nombre": "Propionato de calcio",
+        "codigo_e": "E282",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 8,
+        "nombre": "Ácido sórbico",
+        "codigo_e": "E200",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 9,
+        "nombre": "Ácido benzoico",
+        "codigo_e": "E210",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 23,
+        "nombre": "Lecitina de soya",
+        "codigo_e": "E322",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 25,
+        "nombre": "Esteres de mono y diglicéridos (DATEM)",
+        "codigo_e": "E472e",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 26,
+        "nombre": "Polisorbato 60",
+        "codigo_e": "E435",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 27,
+        "nombre": "Polisorbato 80",
+        "codigo_e": "E433",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 29,
+        "nombre": "Estearoil lactilato de calcio (CSL)",
+        "codigo_e": "E482",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 30,
+        "nombre": "Poliglicerol polirricinoleato (PGPR)",
+        "codigo_e": "E476",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "nombre": "Inalvid Ecuador",
+    "pais": "Ecuador",
+    "ciudad": "Guayaquil",
+    "contacto_nombre": "Pedro García",
+    "contacto_email": "p.garcia@inalvid.com.ec",
+    "contacto_telefono": "+593 4 229-1100",
+    "sitio_web": "https://www.inalvid.com.ec",
+    "aditivos_ofrece": [
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "certificaciones": [
+      "ISO 22000",
+      "INEN",
+      "ARCSA"
+    ],
+    "condiciones_pago": "30 días neto / contado",
+    "tiempo_entrega_dias": 3,
+    "aditivos_ofrecidos": [
+      {
+        "id": 3,
+        "nombre": "Natamicina",
+        "codigo_e": "E235",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 11,
+        "nombre": "Carragenina kappa",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 12,
+        "nombre": "Carragenina iota",
+        "codigo_e": "E407",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 13,
+        "nombre": "Goma garrofín",
+        "codigo_e": "E410",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 14,
+        "nombre": "Goma guar",
+        "codigo_e": "E412",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 16,
+        "nombre": "Alginato de sodio",
+        "codigo_e": "E401",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 17,
+        "nombre": "Agar-agar",
+        "codigo_e": "E406",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 19,
+        "nombre": "Pectina de bajo metoxilo",
+        "codigo_e": "E440ii",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 20,
+        "nombre": "Goma arábiga",
+        "codigo_e": "E414",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "nombre": "Proalva Ecuador",
+    "pais": "Ecuador",
+    "ciudad": "Cuenca",
+    "contacto_nombre": "Andrés Vega",
+    "contacto_email": "a.vega@proalva.ec",
+    "contacto_telefono": "+593 7 288-4500",
+    "sitio_web": "https://www.proalva.ec",
+    "aditivos_ofrece": [
+      4,
+      10,
+      15,
+      18,
+      21,
+      22
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "FSSC 22000",
+      "INEN"
+    ],
+    "condiciones_pago": "30 días neto",
+    "tiempo_entrega_dias": 7,
+    "aditivos_ofrecidos": [
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 15,
+        "nombre": "Goma xantana",
+        "codigo_e": "E415",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 22,
+        "nombre": "Celulosa microcristalinaa",
+        "codigo_e": "E460i",
+        "categoria": "Estabilizante"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "nombre": "Disproalquim Ecuador",
+    "pais": "Ecuador",
+    "ciudad": "Quito",
+    "contacto_nombre": "Lucía Torres",
+    "contacto_email": "l.torres@disproalquim.ec",
+    "contacto_telefono": "+593 2 380-1200",
+    "sitio_web": "https://www.disproalquim.ec",
+    "aditivos_ofrece": [
+      5,
+      6,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      53,
+      54,
+      55
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "INEN",
+      "ARCSA"
+    ],
+    "condiciones_pago": "Contado / 15 días",
+    "tiempo_entrega_dias": 5,
+    "aditivos_ofrecidos": [
+      {
+        "id": 5,
+        "nombre": "Dióxido de azufre",
+        "codigo_e": "E220",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 6,
+        "nombre": "Sulfito de sodio",
+        "codigo_e": "E221",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 35,
+        "nombre": "Ácido fosfórico",
+        "codigo_e": "E338",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 36,
+        "nombre": "Ácido acético",
+        "codigo_e": "E260",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 39,
+        "nombre": "Palmitato de ascorbilo",
+        "codigo_e": "E304",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 40,
+        "nombre": "Tocoferoles mixtos",
+        "codigo_e": "E306",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 41,
+        "nombre": "BHT (Hidroxitolueno butilado)",
+        "codigo_e": "E321",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 54,
+        "nombre": "Fosfato disódico",
+        "codigo_e": "E339ii",
+        "categoria": "Sal fundente"
+      },
+      {
+        "id": 55,
+        "nombre": "Fosfato trisódico",
+        "codigo_e": "E339iii",
+        "categoria": "Sal fundente"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "nombre": "Chr. Hansen México",
+    "pais": "México",
+    "ciudad": "Ciudad de México",
+    "contacto_nombre": "Diego Hernández",
+    "contacto_email": "d.hernandez@chr-hansen.com",
+    "contacto_telefono": "+52 55 5545 5000",
+    "sitio_web": "https://www.chr-hansen.com",
+    "aditivos_ofrece": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "ISO 22000",
+      "FSSC 22000",
+      "GMP",
+      "Kosher"
+    ],
+    "condiciones_pago": "30 días neto",
+    "tiempo_entrega_dias": 20,
+    "aditivos_ofrecidos": [
+      {
+        "id": 42,
+        "nombre": "Annatto (Bixina)",
+        "codigo_e": "E160b",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 43,
+        "nombre": "Beta-caroteno",
+        "codigo_e": "E160a",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 44,
+        "nombre": "Caramelo clase III",
+        "codigo_e": "E150c",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 45,
+        "nombre": "Riboflavina",
+        "codigo_e": "E101",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 46,
+        "nombre": "Dióxido de titanio",
+        "codigo_e": "E171",
+        "categoria": "Colorante"
+      },
+      {
+        "id": 47,
+        "nombre": "Antocianinas",
+        "codigo_e": "E163",
+        "categoria": "Colorante"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "nombre": "PureCircle Brasil",
+    "pais": "Brasil",
+    "ciudad": "São Paulo",
+    "contacto_nombre": "Rafael Santos",
+    "contacto_email": "r.santos@purecircle.com.br",
+    "contacto_telefono": "+55 11 3000-5000",
+    "sitio_web": "https://www.purecircle.com.br",
+    "aditivos_ofrece": [
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "FSSC 22000",
+      "BRC",
+      "Kosher",
+      "Halal"
+    ],
+    "condiciones_pago": "30 días neto",
+    "tiempo_entrega_dias": 25,
+    "aditivos_ofrecidos": [
+      {
+        "id": 48,
+        "nombre": "Sucralosa",
+        "codigo_e": "E955",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 49,
+        "nombre": "Acesulfamo K",
+        "codigo_e": "E950",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 50,
+        "nombre": "Aspartamo",
+        "codigo_e": "E951",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 51,
+        "nombre": "Stevia (Glicósidos de esteviol)",
+        "codigo_e": "E960",
+        "categoria": "Edulcorante"
+      },
+      {
+        "id": 52,
+        "nombre": "Eritritol",
+        "codigo_e": "E968",
+        "categoria": "Edulcorante"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "nombre": "FrieslandCampina Ingredients",
+    "pais": "Países Bajos",
+    "ciudad": "Amersfoort",
+    "contacto_nombre": "Jan Jansen",
+    "contacto_email": "j.jansen@frieslandcampina.com",
+    "contacto_telefono": "+31 33 713 3333",
+    "sitio_web": "https://www.frieslandcampinaingredients.com",
+    "aditivos_ofrece": [
+      18,
+      21,
+      24,
+      28
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "FSSC 22000",
+      "GMP",
+      "Kosher"
+    ],
+    "condiciones_pago": "45 días neto",
+    "tiempo_entrega_dias": 50,
+    "aditivos_ofrecidos": [
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 21,
+        "nombre": "Almidón modificado acetilado",
+        "codigo_e": "E1422",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "nombre": "Arla Foods Ingredients",
+    "pais": "Dinamarca",
+    "ciudad": "Viby J",
+    "contacto_nombre": "Søren Nielsen",
+    "contacto_email": "s.nielsen@arlafoods.com",
+    "contacto_telefono": "+45 89 38 1000",
+    "sitio_web": "https://www.arlafoodsingredients.com",
+    "aditivos_ofrece": [
+      4,
+      10,
+      18,
+      24,
+      28
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "FSSC 22000",
+      "GMP",
+      "Kosher"
+    ],
+    "condiciones_pago": "30 días neto",
+    "tiempo_entrega_dias": 45,
+    "aditivos_ofrecidos": [
+      {
+        "id": 4,
+        "nombre": "Nisina",
+        "codigo_e": "E234",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 10,
+        "nombre": "Lisozima",
+        "codigo_e": "E1105",
+        "categoria": "Conservante"
+      },
+      {
+        "id": 18,
+        "nombre": "Gelatina",
+        "codigo_e": "E441",
+        "categoria": "Estabilizante"
+      },
+      {
+        "id": 24,
+        "nombre": "Mono y diglicéridos destilados",
+        "codigo_e": "E471",
+        "categoria": "Emulsionante"
+      },
+      {
+        "id": 28,
+        "nombre": "Estearoil lactilato de sodio (SSL)",
+        "codigo_e": "E481",
+        "categoria": "Emulsionante"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "nombre": "Corbion",
+    "pais": "Países Bajos",
+    "ciudad": "Gorinchem",
+    "contacto_nombre": "Hendrik Visser",
+    "contacto_email": "h.visser@corbion.com",
+    "contacto_telefono": "+31 183 673 333",
+    "sitio_web": "https://www.corbion.com",
+    "aditivos_ofrece": [
+      31,
+      32,
+      33,
+      34,
+      37,
+      38,
+      53
+    ],
+    "certificaciones": [
+      "ISO 9001",
+      "FSSC 22000",
+      "BRC",
+      "Kosher"
+    ],
+    "condiciones_pago": "30 días neto",
+    "tiempo_entrega_dias": 35,
+    "aditivos_ofrecidos": [
+      {
+        "id": 31,
+        "nombre": "Ácido cítrico",
+        "codigo_e": "E330",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 32,
+        "nombre": "Ácido láctico",
+        "codigo_e": "E270",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 33,
+        "nombre": "Ácido málico",
+        "codigo_e": "E296",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 34,
+        "nombre": "Ácido tartárico",
+        "codigo_e": "E334",
+        "categoria": "Acidulante"
+      },
+      {
+        "id": 37,
+        "nombre": "Ácido ascórbico",
+        "codigo_e": "E300",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 38,
+        "nombre": "Ascorbato de sodio",
+        "codigo_e": "E301",
+        "categoria": "Antioxidante"
+      },
+      {
+        "id": 53,
+        "nombre": "Citrato de sodio",
+        "codigo_e": "E331",
+        "categoria": "Sal fundente"
+      }
+    ]
+  }
+]

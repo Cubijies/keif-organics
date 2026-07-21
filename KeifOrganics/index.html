@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Keif Organics · Manual Técnico de Aditivos Lácteos</title>
+<meta name="description" content="Manual técnico integral de aditivos alimentarios en productos lácteos. Calculadoras, base de datos, regulación ARCSA/INEN, asistente IA.">
+<meta name="theme-color" content="#467375">
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/icons/icon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<link rel="apple-touch-icon" href="assets/icons/logo-proalim-small.png">
+
+<!-- Fuentes: Lora (display serif) + Inter (body) + JetBrains Mono (código) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- KaTeX para fórmulas matemáticas/químicas -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+<!-- Chart.js para gráficos de reportes -->
+<script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js" crossorigin="anonymous"></script>
+
+<!-- Hojas de estilo Keif Organics -->
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/academic-doc.css">
+<link rel="stylesheet" href="css/print.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ═══ TOPBAR ═════════════════════════════════════════════════════ -->
+<header id="topbar">
+  <button class="tb-hamburger" id="tb-hamburger" aria-label="Abrir menú">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+  </button>
+
+  <div class="tb-logo" id="tb-logo">
+    <img src="assets/icons/logo-proalim-small.png" alt="Keif Organics" style="height:36px;max-width:120px;object-fit:contain;border-radius:4px"/>
+    <div class="tb-logo-text">
+      <div class="tb-title">Keif Organics</div>
+      <div class="tb-subtitle">Manual Aditivos Lácteos · v2.3</div>
+    </div>
+  </div>
+
+  <div class="tb-spacer"></div>
+
+  <div class="tb-search-wrap">
+    <svg class="tb-search-ico" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5"/><path d="M11 11l3 3"/></svg>
+    <input type="search" id="tb-search" placeholder="Buscar aditivo, E-number, capítulo…" aria-label="Búsqueda global">
+  </div>
+
+  <button class="tb-btn" id="tb-save" title="Guardar documento en disco (ISO 9001)">
+    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13V3h7l3 3v7H3z"/><path d="M10 3v3h3"/><path d="M5 9h6"/></svg>
+    <span>Guardar</span>
+  </button>
+
+  <button class="tb-btn" id="tb-print" title="Imprimir documento (ISO 9001)">
+    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6V2h8v4"/><rect x="2" y="6" width="12" height="6" rx="1"/><path d="M4 12v2h8v-2"/></svg>
+    <span>Imprimir</span>
+  </button>
+
+  <button class="tb-btn" id="tb-ia" title="Asistente IA">
+    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2a5 5 0 0 1 0 10H4l-2 2V7a5 5 0 0 1 6-5z"/></svg>
+    <span>IA</span>
+  </button>
+</header>
+
+<!-- ═══ SIDEBAR ════════════════════════════════════════════════════ -->
+<nav id="sidebar">
+  <!-- SISTEMA -->
+  <div class="sb-section">
+    <div class="sb-label">Sistema</div>
+    <div class="sb-item" id="sb-dashboard" onclick="navigate('dashboard')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="5" height="5"/><rect x="9" y="2" width="5" height="3"/><rect x="9" y="7" width="5" height="7"/><rect x="2" y="9" width="5" height="5"/></svg>
+      Dashboard
+    </div>
+    <div class="sb-item" id="sb-busqueda" onclick="navigate('busqueda')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="7" r="5"/><path d="M11 11l3 3"/></svg>
+      Buscador avanzado
+    </div>
+    <div class="sb-item" id="sb-aditivos" onclick="navigate('aditivos')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 1v14M1 8h14"/><circle cx="8" cy="8" r="6"/></svg>
+      Base de datos
+      <span class="sb-badge proalim" id="sb-badge-aditivos">82</span>
+    </div>
+    <div class="sb-item" id="sb-productos" onclick="navigate('productos')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5l5-3 5 3v6l-5 3-5-3z"/><path d="M3 5l5 3 5-3"/><path d="M8 8v6"/></svg>
+      Productos lácteos
+      <span class="sb-badge" id="sb-badge-productos">15</span>
+    </div>
+    <div class="sb-item" id="sb-sinergias" onclick="navigate('sinergias')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="5" cy="8" r="3"/><circle cx="11" cy="8" r="3"/></svg>
+      Sinergias e interacciones
+      <span class="sb-badge ok" id="sb-badge-sinergias">168</span>
+    </div>
+  </div>
+
+  <!-- MANUAL TÉCNICO -->
+  <div class="sb-section">
+    <div class="sb-label">Manual técnico</div>
+    <div class="sb-vol-toggle" onclick="toggleVol('vol1',this)">
+      Volumen I · Fundamentos <span class="sb-badge">6</span>
+    </div>
+    <div class="sb-vol-children" id="vol1-children">
+      <div class="sb-cap-item" onclick="navigate('cap',{num:1})"><span class="sb-cap-num">01</span> Bioquímica de Conservantes</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:2})"><span class="sb-cap-num">02</span> Bioquímica de Estabilizantes</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:3})"><span class="sb-cap-num">03</span> Bioquímica de Emulsionantes</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:4})"><span class="sb-cap-num">04</span> Sinergias y Antagonismos</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:5})"><span class="sb-cap-num">05</span> PCC y HACCP</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:6})"><span class="sb-cap-num">06</span> Introducción General</div>
+    </div>
+
+    <div class="sb-vol-toggle" onclick="toggleVol('vol2',this)">
+      Volumen II · Regulación <span class="sb-badge">4</span>
+    </div>
+    <div class="sb-vol-children" id="vol2-children">
+      <div class="sb-cap-item" onclick="navigate('cap',{num:7})"><span class="sb-cap-num">07</span> POES</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:8})"><span class="sb-cap-num">08</span> ARCSA Ecuador</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:9})"><span class="sb-cap-num">09</span> INEN Ecuador</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:10})"><span class="sb-cap-num">10</span> Regulación Internacional</div>
+    </div>
+
+    <div class="sb-vol-toggle" onclick="toggleVol('vol3',this)">
+      Volumen III · Operaciones <span class="sb-badge">9</span>
+    </div>
+    <div class="sb-vol-children" id="vol3-children">
+      <div class="sb-cap-item" onclick="navigate('cap',{num:11})"><span class="sb-cap-num">11</span> Tablas de Dosificación</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:12})"><span class="sb-cap-num">12</span> Fichas Técnicas (55)</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:13})"><span class="sb-cap-num">13</span> Métodos Analíticos</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:14})"><span class="sb-cap-num">14</span> BPM</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:15})"><span class="sb-cap-num">15</span> Vida Útil</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:16})"><span class="sb-cap-num">16</span> Análisis Económico</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:17})"><span class="sb-cap-num">17</span> Manual de Formulación</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:18})"><span class="sb-cap-num">18</span> Almacenamiento y Trazabilidad</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:19})"><span class="sb-cap-num">19</span> Interacciones Aditivo-Proceso</div>
+    </div>
+
+    <div class="sb-vol-toggle" onclick="toggleVol('vol4',this)">
+      Volumen IV · Aplicaciones <span class="sb-badge">10</span>
+    </div>
+    <div class="sb-vol-children" id="vol4-children">
+      <div class="sb-cap-item" onclick="navigate('cap',{num:20})"><span class="sb-cap-num">20</span> Toxicología</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:21})"><span class="sb-cap-num">21</span> HACCP Detallado</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:22})"><span class="sb-cap-num">22</span> Análisis Sensorial</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:23})"><span class="sb-cap-num">23</span> Innovación y Futuro</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:24})"><span class="sb-cap-num">24</span> Aditivos en Leche</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:25})"><span class="sb-cap-num">25</span> Aditivos en Fermentados</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:26})"><span class="sb-cap-num">26</span> Aditivos en Quesos</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:27})"><span class="sb-cap-num">27</span> Aditivos en Helados</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:28})"><span class="sb-cap-num">28</span> Aditivos en Mantequilla</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:29})"><span class="sb-cap-num">29</span> Aditivos en Otros Productos</div>
+    </div>
+
+    <div class="sb-vol-toggle" onclick="toggleVol('vol5',this)">
+      Volumen V · Innovación <span class="sb-badge">2</span>
+    </div>
+    <div class="sb-vol-children" id="vol5-children">
+      <div class="sb-cap-item" onclick="navigate('cap',{num:30})"><span class="sb-cap-num">30</span> Aditivos Naturales</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:31})"><span class="sb-cap-num">31</span> Ingredientes Emergentes</div>
+    </div>
+
+    <div class="sb-vol-toggle" onclick="toggleVol('vol6',this)">
+      Volumen VI · Anexos <span class="sb-badge">6</span>
+    </div>
+    <div class="sb-vol-children" id="vol6-children">
+      <div class="sb-cap-item" onclick="navigate('cap',{num:32})"><span class="sb-cap-num">32</span> Bioquímico Complementario</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:33})"><span class="sb-cap-num">33</span> Formatos y Registros</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:34})"><span class="sb-cap-num">34</span> Atlas de Compatibilidad</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:35})"><span class="sb-cap-num">35</span> Glosario (350)</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:36})"><span class="sb-cap-num">36</span> Índice Alfabético</div>
+      <div class="sb-cap-item" onclick="navigate('cap',{num:37})"><span class="sb-cap-num">37</span> Bibliografía Consolidada</div>
+    </div>
+  </div>
+
+  <!-- HERRAMIENTAS -->
+  <div class="sb-section">
+    <div class="sb-label">Herramientas</div>
+    <div class="sb-item" id="sb-calc" onclick="navigate('calc')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="12" height="12" rx="1"/><path d="M5 6h6M5 9h2M9 9h2M5 12h2M9 12h2"/></svg>
+      Calculadoras
+      <span class="sb-badge proalim" id="sb-badge-calc">25</span>
+    </div>
+    <div class="sb-item" id="sb-analisis" onclick="navigate('analisis')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14V4M6 14V8M10 14V6M14 14V2"/></svg>
+      Análisis y decisiones
+      <span class="sb-badge" id="sb-badge-analisis">8</span>
+    </div>
+    <div class="sb-item" id="sb-reportes" onclick="navigate('reportes')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 1h7l3 3v11H3z"/><path d="M10 1v3h3"/><path d="M5 8h6M5 11h6M5 5h3"/></svg>
+      Reportes operativos
+      <span class="sb-badge" id="sb-badge-reportes">8</span>
+    </div>
+    <div class="sb-item" id="sb-casos" onclick="navigate('casos')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h12v10H2z"/><path d="M5 7h6M5 10h4"/></svg>
+      Casos prácticos
+      <span class="sb-badge ok" id="sb-badge-casos">43</span>
+    </div>
+    <div class="sb-item" id="sb-etiquetas" onclick="navigate('etiquetas')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4h12v8H2z"/><path d="M5 8h6M5 6h6"/></svg>
+      Generador de Etiquetas
+      <span class="sb-badge proalim">INEN</span>
+    </div>
+    <div class="sb-item" id="sb-haccp" onclick="navigate('haccp')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 1v6l4 2"/><circle cx="8" cy="8" r="6"/></svg>
+      HACCP Digital
+      <span class="sb-badge proalim">PCC</span>
+    </div>
+    <div class="sb-item" id="sb-doe" onclick="navigate('doe')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14V4M6 14V8M10 14V6M14 14V2"/></svg>
+      DOE / Estadística
+      <span class="sb-badge proalim">R&D</span>
+    </div>
+    <div class="sb-item" id="sb-integracion" onclick="navigate('integracion')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6l5-3 5 3M3 6v4l5 3 5-3V6M3 6l5 3 5-3"/></svg>
+      Integración ERP/LIMS
+    </div>
+    <div class="sb-item" id="sb-predictivo" onclick="navigate('predictivo')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12l4-4 3 3 5-6"/><path d="M10 5h4v4"/></svg>
+      Análisis Predictivo
+      <span class="sb-badge proalim">ML</span>
+    </div>
+    <div class="sb-item" id="sb-simulador" onclick="navigate('simulador')" style="background:var(--proalim-pale);border-radius:6px">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><path d="M8 2v12M2 8h12"/><circle cx="8" cy="8" r="2"/></svg>
+      <strong>Simulador Transversal</strong>
+      <span class="sb-badge proalim">★</span>
+    </div>
+    <div class="sb-item" id="sb-regulacion" onclick="navigate('regulacion')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 1h7l3 3v11H3z"/><path d="M10 1v3h3"/><path d="M5 8h6M5 11h4"/></svg>
+      Marco regulatorio
+      <span class="sb-badge" id="sb-badge-regulacion">80</span>
+    </div>
+    <div class="sb-item" id="sb-glosario" onclick="navigate('glosario')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 2h6v12H2z"/><path d="M8 2h6v12H8z"/><path d="M4 6h2M4 9h2M10 6h2M10 9h2"/></svg>
+      Glosario técnico
+      <span class="sb-badge" id="sb-badge-glosario">350</span>
+    </div>
+  </div>
+
+  <!-- INTELIGENCIA -->
+  <div class="sb-section">
+    <div class="sb-label">Inteligencia artificial</div>
+    <div class="sb-item" id="sb-ia" onclick="navigate('ia')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><path d="M8 4v8M4 8h8"/></svg>
+      Asistente IA
+      <span class="sb-badge proalim" id="sb-badge-ia">Z.AI</span>
+    </div>
+    <div class="sb-item" id="sb-formulador" onclick="navigate('formulador')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l3 3 7-7"/></svg>
+      Formulador IA
+    </div>
+  </div>
+
+  <!-- MÓDULOS NUEVOS v2.3 · Aditivos -->
+  <div class="sb-section">
+    <div class="sb-label">Módulos v2.3 · Aditivos</div>
+    <div class="sb-item" id="sb-consultor" onclick="navigate('consultor')" style="background:var(--proalim-pale);border-radius:6px">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><circle cx="6" cy="7" r="0.8" fill="currentColor"/><circle cx="10" cy="7" r="0.8" fill="currentColor"/><path d="M5 10c1 1 5 1 6 0"/></svg>
+      <strong>Consultor IA</strong>
+      <span class="sb-badge proalim">NEW</span>
+    </div>
+    <div class="sb-item" id="sb-estudio" onclick="navigate('estudio')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h3l2-4 2 8 2-4h3"/></svg>
+      Estudio Aplicado 6D
+      <span class="sb-badge proalim">NEW</span>
+    </div>
+    <div class="sb-item" id="sb-mezclas" onclick="navigate('mezclas')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3h5v5H3zM8 8h5v5H8z"/><path d="M8 3l5 5M3 8l5 5"/></svg>
+      Calc. Mezclas IA
+      <span class="sb-badge proalim">NEW</span>
+    </div>
+    <div class="sb-item" id="sb-validador" onclick="navigate('validador')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8l3 3 9-9"/></svg>
+      Validador Regulatorio
+      <span class="sb-badge proalim">NEW</span>
+    </div>
+    <div class="sb-item" id="sb-carryover" onclick="navigate('carryover')">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8a5 5 0 0 1 9-3M13 8a5 5 0 0 1-9 3"/><path d="M11 2v3h3M5 14v-3H2"/></svg>
+      Carry-Over (Art. 18 UE)
+      <span class="sb-badge proalim">NEW</span>
+    </div>
+  </div>
+
+  <!-- Módulo de fermentos -->
+  <div class="sb-section">
+    <div class="sb-label">Fermentos</div>
+    <a class="sb-item" id="sb-fermentos" href="./fermentos/" style="background:var(--proalim-pale);border-radius:6px;text-decoration:none;color:inherit">
+      <svg class="sb-item-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 2h8l1 4v7a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6z"/><path d="M6 2v2M10 2v2"/><circle cx="8" cy="9.5" r="2"/></svg>
+      <strong>Kéfir BioSystem</strong>
+      <span class="sb-badge proalim">NEW</span>
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="sb-footer">
+    <div class="sb-footer-line"><strong>Keif Organics</strong> · Procesadora de Alimentos</div>
+    <div class="sb-footer-line">Manual Técnico v2.3 · 2026</div>
+    <div class="sb-footer-line sb-footer-em">Ecuador · LATAM</div>
+    <div class="sb-footer-line" style="margin-top:6px;color:var(--ink-4)">852.138 palabras · 511 ingredientes</div>
+    <div class="sb-footer-line" style="color:var(--ink-4)">37 caps · 168 interacciones · 8 mercados</div>
+  </div>
+</nav>
+
+<!-- ═══ MAIN CONTENT ══════════════════════════════════════════════ -->
+<main id="main">
+  <div id="content">
+    <div class="card" style="text-align:center;padding:4rem 2rem">
+      <div class="spinner" style="margin:0 auto 1rem"></div>
+      <p>Cargando Keif Organics — Manual Técnico de Aditivos Lácteos…</p>
+    </div>
+  </div>
+</main>
+
+<!-- ═══ BACKDROP para sidebar móvil ═══════════════════════════════ -->
+<div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+<!-- ═══ TOAST ══════════════════════════════════════════════════════ -->
+<div id="toast"></div>
+
+<!-- ═══ SCRIPTS ════════════════════════════════════════════════════ -->
+<script src="js/utils.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/markdown.js"></script>
+<script src="js/data.js"></script>
+<script src="js/search.js"></script>
+<script src="js/ia.js"></script>
+<script src="js/doc-template.js"></script>
+
+<!-- Páginas (lazy loaded pero con scripts cargados para simplicidad) -->
+<script src="js/calcs/basics.js"></script>
+<script src="js/calcs/advanced.js"></script>
+<script src="js/calcs/operativas.js"></script>
+<script src="js/calcs/analisis.js"></script>
+<script src="js/pages/dashboard.js"></script>
+<script src="js/pages/aditivos.js"></script>
+<script src="js/pages/productos.js"></script>
+<script src="js/pages/sinergias.js"></script>
+<script src="js/pages/cap.js"></script>
+<script src="js/pages/busqueda.js"></script>
+<script src="js/pages/calc.js"></script>
+<script src="js/pages/casos.js"></script>
+<script src="js/pages/reportes.js"></script>
+<script src="js/pages/placeholders.js"></script>
+<script src="js/pages/ia.js"></script>
+<script src="js/pages/formulador.js"></script>
+<script src="js/pages/etiquetas.js"></script>
+<script src="js/pages/haccp.js"></script>
+<script src="js/pages/doe.js"></script>
+<script src="js/pages/integracion.js"></script>
+<script src="js/pages/predictivo.js"></script>
+<script src="js/pages/simulador.js"></script>
+
+<!-- v2.3 · Módulos nuevos de aditivos -->
+<script src="js/consultor.js"></script>
+<script src="js/modulos_v23.js"></script>
+
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+{
+  "yogur_liquido": {
+    "sintomas": [
+      "viscosidad < 25 mPa·s",
+      "sinéresis > 4%",
+      "textura lechosa"
+    ],
+    "causas_posibles": [
+      {
+        "causa": "bajo_EPS_cultivo",
+        "probabilidad": 0.35,
+        "diagnostico": "Cepa no productora de exopolisacáridos",
+        "solucion": "Cambiar a cepa EPS+ (S. thermophilus ST-M5)",
+        "tiempo_dias": 7
+      },
+      {
+        "causa": "fermentacion_incompleta",
+        "probabilidad": 0.25,
+        "diagnostico": "Corte pH > 4.6",
+        "solucion": "Bajar pH de corte a 4.4",
+        "tiempo_dias": 1
+      },
+      {
+        "causa": "MSNF_bajo",
+        "probabilidad": 0.2,
+        "diagnostico": "MSNF < 11%",
+        "solucion": "Ajustar con leche en polvo descremada",
+        "tiempo_dias": 1
+      },
+      {
+        "causa": "estabilizante_insuficiente",
+        "probabilidad": 0.2,
+        "diagnostico": "Sin estabilizantes o dosis subóptima",
+        "solucion": "Sistema xantana+algarrobo 1:3, 0.5% total",
+        "tiempo_dias": 1
+      }
+    ]
+  },
+  "queso_fundido_aceita": {
+    "sintomas": [
+      "separación de grasa visible",
+      "exudado en superficie"
+    ],
+    "causas_posibles": [
+      {
+        "causa": "sales_fundentes_insuficientes",
+        "probabilidad": 0.55,
+        "diagnostico": "Citrato+Fosfato < 2%",
+        "solucion": "Ajustar a 3% total (60:40 citrato:fosfato)",
+        "tiempo_dias": 1
+      },
+      {
+        "causa": "temperatura_fusion_baja",
+        "probabilidad": 0.3,
+        "diagnostico": "T < 80°C",
+        "solucion": "Subir a 85°C por 5 min",
+        "tiempo_dias": 0
+      },
+      {
+        "causa": "homogeneizacion_inadecuada",
+        "probabilidad": 0.15,
+        "diagnostico": "Sin homogeneización post-fusión",
+        "solucion": "Homogeneizar 100 bar post-fusión",
+        "tiempo_dias": 1
+      }
+    ]
+  },
+  "sinéresis_alta_yogur": {
+    "sintomas": [
+      "suero en superficie >2%",
+      "textura corta"
+    ],
+    "causas_posibles": [
+      {
+        "causa": "ag_excesiva_post_fermentacion",
+        "probabilidad": 0.4,
+        "diagnostico": "Agitación >30 rpm",
+        "solucion": "Reducir a 20 rpm, 5 min",
+        "tiempo_dias": 0
+      },
+      {
+        "causa": "pH_corte_alto",
+        "probabilidad": 0.3,
+        "diagnostico": "pH > 4.6",
+        "solucion": "Bajar a 4.4",
+        "tiempo_dias": 1
+      },
+      {
+        "causa": "sin_pectina",
+        "probabilidad": 0.2,
+        "diagnostico": "Sin pectina o estabilizante",
+        "solucion": "Agregar pectina 0.3% o sistema xantana+algarrobo",
+        "tiempo_dias": 1
+      },
+      {
+        "causa": "enfriamiento_lento",
+        "probabilidad": 0.1,
+        "diagnostico": ">30 min a 20°C",
+        "solucion": "Enfriar más rápido con intercambiador",
+        "tiempo_dias": 1
+      }
+    ]
+  },
+  "manjar_cristalizacion": {
+    "sintomas": [
+      "cristales de lactosa visibles",
+      "textura arenosa"
+    ],
+    "causas_posibles": [
+      {
+        "causa": "lactosa_no_disuelta",
+        "probabilidad": 0.45,
+        "diagnostico": "T cocción < 95°C",
+        "solucion": "Subir a 105°C para disolver lactosa completamente",
+        "tiempo_dias": 0
+      },
+      {
+        "causa": "enfriamiento_lento",
+        "probabilidad": 0.3,
+        "diagnostico": "Enfriamiento >2h",
+        "solucion": "Enfriar rápido a <60°C en 30 min",
+        "tiempo_dias": 0
+      },
+      {
+        "causa": "almacenamiento_largo",
+        "probabilidad": 0.25,
+        "diagnostico": ">30 días almacenamiento",
+        "solucion": "Agregar glicerol 1-2% como anticristalizante",
+        "tiempo_dias": 1
+      }
+    ]
+  },
+  "queso_amargo": {
+    "sintomas": [
+      "sabor amargo persistente"
+    ],
+    "causas_posibles": [
+      {
+        "causa": "cultivo_proteolitico_excesivo",
+        "probabilidad": 0.5,
+        "diagnostico": "Cepa muy proteolítica o dosis alta",
+        "solucion": "Reducir dosis cultivo o cambiar cepa",
+        "tiempo_dias": 7
+      },
+      {
+        "causa": "maduracion_excesiva",
+        "probabilidad": 0.3,
+        "diagnostico": "Tiempo >óptimo producto",
+        "solucion": "Reducir tiempo maduración",
+        "tiempo_dias": 0
+      },
+      {
+        "causa": "salmuera_concentrada",
+        "probabilidad": 0.2,
+        "diagnostico": "Sal >25%",
+        "solucion": "Ajustar salmuera a 20-22%",
+        "tiempo_dias": 1
+      }
+    ]
+  }
+}

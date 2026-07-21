@@ -1,0 +1,164 @@
+[
+  {
+    "producto": "Yogur Natural",
+    "categoria": "Estabilizante",
+    "aditivo": "Pectina HM",
+    "codigo_e": "E440",
+    "dosis_min_mg_kg": 1000,
+    "dosis_opt_mg_kg": 2000,
+    "dosis_max_mg_kg": 5000
+  },
+  {
+    "producto": "Yogur Natural",
+    "categoria": "Conservante",
+    "aditivo": "Sorbato de Potasio",
+    "codigo_e": "E202",
+    "dosis_min_mg_kg": 500,
+    "dosis_opt_mg_kg": 1000,
+    "dosis_max_mg_kg": 1500
+  },
+  {
+    "producto": "Yogur con Frutas",
+    "categoria": "Estabilizante",
+    "aditivo": "Pectina HM",
+    "codigo_e": "E440",
+    "dosis_min_mg_kg": 1500,
+    "dosis_opt_mg_kg": 2500,
+    "dosis_max_mg_kg": 5000
+  },
+  {
+    "producto": "Yogur Bebible",
+    "categoria": "Espesante",
+    "aditivo": "Goma Guar",
+    "codigo_e": "E412",
+    "dosis_min_mg_kg": 1000,
+    "dosis_opt_mg_kg": 2000,
+    "dosis_max_mg_kg": 5000
+  },
+  {
+    "producto": "Yogur Griego",
+    "categoria": "Estabilizante",
+    "aditivo": "Pectina LM",
+    "codigo_e": "E440",
+    "dosis_min_mg_kg": 2000,
+    "dosis_opt_mg_kg": 3000,
+    "dosis_max_mg_kg": 5000
+  },
+  {
+    "producto": "Helado Cremoso",
+    "categoria": "Estabilizante",
+    "aditivo": "Goma Guar",
+    "codigo_e": "E412",
+    "dosis_min_mg_kg": 1000,
+    "dosis_opt_mg_kg": 2000,
+    "dosis_max_mg_kg": 5000
+  },
+  {
+    "producto": "Helado Cremoso",
+    "categoria": "Emulsionante",
+    "aditivo": "Mono-Digliceridos",
+    "codigo_e": "E471",
+    "dosis_min_mg_kg": 1000,
+    "dosis_opt_mg_kg": 2000,
+    "dosis_max_mg_kg": 5000
+  },
+  {
+    "producto": "Queso Fresco",
+    "categoria": "Saborizante",
+    "aditivo": "Sal (NaCl)",
+    "codigo_e": "N/A",
+    "dosis_min_mg_kg": 5000,
+    "dosis_opt_mg_kg": 15000,
+    "dosis_max_mg_kg": 25000
+  },
+  {
+    "producto": "Queso Procesado",
+    "categoria": "Sal Fundente",
+    "aditivo": "Citrato de Sodio",
+    "codigo_e": "E331",
+    "dosis_min_mg_kg": 15000,
+    "dosis_opt_mg_kg": 20000,
+    "dosis_max_mg_kg": 30000
+  },
+  {
+    "producto": "Queso Procesado",
+    "categoria": "Conservante",
+    "aditivo": "Sorbato de Potasio",
+    "codigo_e": "E202",
+    "dosis_min_mg_kg": 1000,
+    "dosis_opt_mg_kg": 2000,
+    "dosis_max_mg_kg": 3000
+  },
+  {
+    "producto": "Leche UHT",
+    "categoria": "Estabilizante",
+    "aditivo": "Citrato de Sodio",
+    "codigo_e": "E331",
+    "dosis_min_mg_kg": 1000,
+    "dosis_opt_mg_kg": 1500,
+    "dosis_max_mg_kg": 2000
+  },
+  {
+    "producto": "Leche Chocolatada",
+    "categoria": "Estabilizante",
+    "aditivo": "Carragenina",
+    "codigo_e": "E407",
+    "dosis_min_mg_kg": 200,
+    "dosis_opt_mg_kg": 400,
+    "dosis_max_mg_kg": 1000
+  },
+  {
+    "producto": "Mantequilla con Sal",
+    "categoria": "Saborizante",
+    "aditivo": "Sal (NaCl)",
+    "codigo_e": "N/A",
+    "dosis_min_mg_kg": 10000,
+    "dosis_opt_mg_kg": 15000,
+    "dosis_max_mg_kg": 20000
+  },
+  {
+    "producto": "Mantequilla con Sal",
+    "categoria": "Colorante",
+    "aditivo": "Annatto",
+    "codigo_e": "E160b",
+    "dosis_min_mg_kg": 5,
+    "dosis_opt_mg_kg": 20,
+    "dosis_max_mg_kg": 50
+  },
+  {
+    "producto": "Crema de Leche",
+    "categoria": "Estabilizante",
+    "aditivo": "Carragenina",
+    "codigo_e": "E407",
+    "dosis_min_mg_kg": 200,
+    "dosis_opt_mg_kg": 500,
+    "dosis_max_mg_kg": 1000
+  },
+  {
+    "producto": "Dulce de Leche",
+    "categoria": "Conservante",
+    "aditivo": "Sorbato de Potasio",
+    "codigo_e": "E202",
+    "dosis_min_mg_kg": 500,
+    "dosis_opt_mg_kg": 1000,
+    "dosis_max_mg_kg": 1500
+  },
+  {
+    "producto": "Flan/Pudding",
+    "categoria": "Gelificante",
+    "aditivo": "Pectina",
+    "codigo_e": "E440",
+    "dosis_min_mg_kg": 2000,
+    "dosis_opt_mg_kg": 5000,
+    "dosis_max_mg_kg": 10000
+  },
+  {
+    "producto": "Bebida Lactea",
+    "categoria": "Estabilizante",
+    "aditivo": "Goma Guar",
+    "codigo_e": "E412",
+    "dosis_min_mg_kg": 500,
+    "dosis_opt_mg_kg": 1000,
+    "dosis_max_mg_kg": 3000
+  }
+]

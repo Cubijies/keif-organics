@@ -1,0 +1,183 @@
+/* ==========================================================================
+   PROALIM · layout.css — Topbar + Sidebar + Main + Page structure
+   Basado en el script de referencia, adaptado a PROALIM
+   ========================================================================== */
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:15px;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--font-body);
+  background:var(--surface);
+  color:var(--ink);
+  line-height:1.65;
+  overflow-x:hidden;
+}
+button{font-family:var(--font-body);cursor:pointer;background:none;border:none;color:inherit}
+input,select,textarea{font-family:var(--font-body);color:var(--ink)}
+a{color:var(--proalim);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* ── TOPBAR ──────────────────────────────────────────────────── */
+#topbar{
+  position:fixed;top:0;left:0;right:0;height:var(--header-h);
+  background:var(--proalim);z-index:200;
+  display:flex;align-items:center;padding:0 1rem;gap:1rem;
+  border-bottom:2px solid var(--proalim-2);
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+.tb-logo{display:flex;align-items:center;gap:10px;cursor:pointer}
+.tb-logo-mark{
+  width:30px;height:30px;background:var(--amber-2);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  font-family:var(--font-display);font-weight:700;color:var(--proalim);font-size:0.78rem;
+  letter-spacing:-0.02em;
+}
+.tb-logo-text{display:flex;flex-direction:column;line-height:1.2}
+.tb-title{font-family:var(--font-display);font-size:1.05rem;color:#fff;font-weight:600}
+.tb-subtitle{font-size:0.65rem;color:rgba(255,255,255,0.65);letter-spacing:0.06em;text-transform:uppercase}
+.tb-spacer{flex:1}
+
+.tb-search-wrap{position:relative;width:280px;max-width:30vw}
+.tb-search-wrap input{
+  width:100%;background:rgba(255,255,255,0.12);
+  border:1px solid rgba(255,255,255,0.2);border-radius:6px;
+  padding:7px 10px 7px 32px;color:#fff;font-size:0.8rem;
+  transition:background var(--transition);
+}
+.tb-search-wrap input:focus{outline:none;background:rgba(255,255,255,0.2);border-color:rgba(255,255,255,0.4)}
+.tb-search-wrap input::placeholder{color:rgba(255,255,255,0.55)}
+.tb-search-ico{
+  position:absolute;left:9px;top:50%;transform:translateY(-50%);
+  width:14px;height:14px;stroke:rgba(255,255,255,0.7);fill:none;stroke-width:2;
+  pointer-events:none;
+}
+.tb-btn{
+  background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.2);
+  border-radius:6px;padding:6px 12px;color:#fff;font-size:0.78rem;
+  display:flex;align-items:center;gap:5px;transition:background var(--transition);
+}
+.tb-btn:hover{background:rgba(255,255,255,0.22)}
+.tb-hamburger{display:none;background:none;border:none;padding:4px;color:#fff;cursor:pointer}
+
+/* ── SIDEBAR ─────────────────────────────────────────────────── */
+#sidebar{
+  position:fixed;top:var(--header-h);left:0;bottom:0;
+  width:var(--sidebar-w);background:var(--surface-2);
+  border-right:1px solid var(--border);
+  overflow-y:auto;z-index:100;
+  transition:transform 0.25s ease;
+  padding-bottom:2rem;
+}
+#sidebar::-webkit-scrollbar{width:6px}
+#sidebar::-webkit-scrollbar-thumb{background:var(--border-2);border-radius:3px}
+#sidebar::-webkit-scrollbar-track{background:transparent}
+
+.sb-section{padding:0.5rem 0;border-bottom:1px solid var(--border)}
+.sb-section:last-child{border-bottom:none}
+.sb-label{
+  font-size:0.65rem;font-weight:600;color:var(--ink-3);
+  letter-spacing:0.08em;text-transform:uppercase;
+  padding:0.7rem 1rem 0.35rem;
+}
+.sb-caps-label{
+  font-size:0.62rem;font-weight:600;color:var(--proalim-3);
+  letter-spacing:0.05em;text-transform:uppercase;
+  padding:0.45rem 1rem 0.2rem;
+}
+.sb-item{
+  display:flex;align-items:center;gap:8px;
+  padding:7px 1rem;cursor:pointer;color:var(--ink-2);
+  font-size:0.82rem;transition:all 0.12s;
+  border-left:2px solid transparent;user-select:none;
+}
+.sb-item:hover{background:var(--surface-3);color:var(--ink)}
+.sb-item.active{
+  background:var(--proalim-pale);color:var(--proalim);
+  border-left-color:var(--proalim-2);font-weight:500;
+}
+.sb-item-ico{width:14px;height:14px;flex-shrink:0;opacity:0.7}
+.sb-item.active .sb-item-ico{opacity:1}
+.sb-badge{
+  margin-left:auto;font-size:0.62rem;padding:1px 7px;
+  border-radius:10px;background:var(--surface-3);color:var(--ink-3);font-weight:600;
+}
+.sb-badge.ok{background:var(--lacteo-pale);color:var(--lacteo-2)}
+.sb-badge.warn{background:var(--warn-pale);color:var(--warn)}
+.sb-badge.danger{background:var(--danger-pale);color:var(--danger)}
+.sb-badge.proalim{background:var(--proalim-pale);color:var(--proalim)}
+
+/* Sub-árbol caps (volúmenes plegables) */
+.sb-vol-toggle{
+  display:flex;align-items:center;gap:6px;
+  padding:5px 1rem;cursor:pointer;color:var(--ink-2);
+  font-size:0.78rem;font-weight:600;user-select:none;
+}
+.sb-vol-toggle:hover{color:var(--proalim)}
+.sb-vol-toggle::before{
+  content:'▾';font-size:0.6rem;color:var(--ink-3);
+  transition:transform 0.2s;
+  display:inline-block;width:10px;
+}
+.sb-vol-toggle.collapsed::before{transform:rotate(-90deg)}
+.sb-vol-children{padding:0 0 4px}
+.sb-vol-children.collapsed{display:none}
+.sb-cap-item{
+  display:flex;align-items:center;gap:6px;
+  padding:4px 1rem 4px 1.75rem;
+  font-size:0.75rem;color:var(--ink-2);
+  cursor:pointer;transition:color 0.12s;
+  border-left:2px solid transparent;
+}
+.sb-cap-item:hover{color:var(--proalim);background:var(--surface)}
+.sb-cap-item.active{color:var(--proalim);font-weight:500;border-left-color:var(--proalim-3);background:var(--proalim-pale)}
+.sb-cap-num{
+  font-family:var(--font-mono);font-size:0.65rem;
+  color:var(--ink-4);min-width:22px;
+}
+.sb-cap-item.active .sb-cap-num{color:var(--proalim-2)}
+
+/* Footer sidebar */
+.sb-footer{
+  padding:1rem;font-size:0.7rem;color:var(--ink-4);
+  border-top:1px solid var(--border);margin-top:1rem;
+}
+.sb-footer-line{margin-bottom:2px}
+.sb-footer-em{color:var(--proalim-3);font-weight:500}
+
+/* ── MAIN ────────────────────────────────────────────────────── */
+#main{
+  margin-left:var(--sidebar-w);margin-top:var(--header-h);
+  min-height:calc(100vh - var(--header-h));
+}
+#content{padding:2rem 2.5rem 4rem;max-width:var(--content-max);margin:0 auto}
+
+/* ── PAGES ───────────────────────────────────────────────────── */
+.page{display:none}
+.page.active{display:block;animation:fadeIn 0.18s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+.page-header{
+  margin-bottom:2rem;padding-bottom:1.25rem;
+  border-bottom:1px solid var(--border);
+}
+.page-eyebrow{
+  font-size:0.7rem;font-weight:600;letter-spacing:0.1em;
+  text-transform:uppercase;color:var(--proalim-3);margin-bottom:0.4rem;
+}
+.page-title{
+  font-family:var(--font-display);font-size:var(--fs-2xl);
+  color:var(--ink);line-height:1.25;margin-bottom:0.5rem;font-weight:600;
+}
+.page-desc{
+  font-size:0.88rem;color:var(--ink-2);
+  max-width:680px;line-height:1.7;
+}
+.page-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:0.5rem}
+
+/* ── BACKDROP para sidebar móvil ─────────────────────────────── */
+.sidebar-backdrop{
+  position:fixed;top:var(--header-h);left:0;right:0;bottom:0;
+  background:rgba(0,0,0,0.4);z-index:90;
+  opacity:0;pointer-events:none;transition:opacity 0.25s;
+}
+.sidebar-backdrop.show{opacity:1;pointer-events:auto}

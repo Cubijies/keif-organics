@@ -1,0 +1,101 @@
+[
+  {
+    "id": "regla_001",
+    "titulo": "Antes de aditivos, optimiza proceso",
+    "aplica_a": [
+      "yogur",
+      "queso_fresco",
+      "leche_fermentada"
+    ],
+    "texto": "El 60% de los problemas de textura se resuelven con ajuste de proceso (T, t, pH, agitación). Agotar proceso antes de aditivos.",
+    "fuente": "IDF 2009"
+  },
+  {
+    "id": "regla_002",
+    "titulo": "Sistemas de gomas > goma sola",
+    "aplica_a": [
+      "yogur",
+      "helado",
+      "postre_lacteo"
+    ],
+    "texto": "Xantana+algarrobo (1:3) supera a cualquier goma sola en yogur.",
+    "fuente": "Sworn 2009",
+    "dosis_optima": "0.5% total"
+  },
+  {
+    "id": "regla_003",
+    "titulo": "Nunca exceder límite Mercosur",
+    "aplica_a": [
+      "todos"
+    ],
+    "texto": "Si límite es 0.5%, usar 0.49% máximo para margen analítico.",
+    "fuente": "Best practice ARCSA"
+  },
+  {
+    "id": "regla_004",
+    "titulo": "Cultivos EPS+ reemplazan estabilizantes",
+    "aplica_a": [
+      "yogur",
+      "leche_fermentada"
+    ],
+    "texto": "Cepas S. thermophilus productoras EPS eliminan necesidad de pectina. Clean label efectivo.",
+    "fuente": "Hassan 2008 DOI:10.3168/jds.2007-0608"
+  },
+  {
+    "id": "regla_005",
+    "titulo": "Citrato+Fosfato 60:40 en queso fundido",
+    "aplica_a": [
+      "queso_fundido",
+      "queso_procesado"
+    ],
+    "texto": "Para queso fundido estándar, ratio 60:40 citrato:fosfato da mejor untuosidad. Para polvo, invertir a 40:60.",
+    "fuente": "Guinee 2011",
+    "limite_total_g100g": 3.0
+  },
+  {
+    "id": "regla_006",
+    "titulo": "Clean label primero",
+    "aplica_a": [
+      "todos"
+    ],
+    "texto": "Tendencia global: menos aditivos = mayor valor de mercado. Explorar alternativas naturales primero.",
+    "fuente": "Mintel 2025"
+  },
+  {
+    "id": "regla_007",
+    "titulo": "MSNF objetivo yogur 11-13%",
+    "aplica_a": [
+      "yogur"
+    ],
+    "texto": "MSNF < 11% = textura débil. MSNF > 13% = sabor a leche en polvo. Rango óptimo 11.5-12.5%.",
+    "fuente": "Tamime 2007"
+  },
+  {
+    "id": "regla_008",
+    "titulo": "pH corte yogur 4.4-4.6",
+    "aplica_a": [
+      "yogur"
+    ],
+    "texto": "pH > 4.6 = gel débil, sinéresis alta. pH < 4.4 = ácido excesivo, sinéresis. Rango óptimo 4.4-4.6.",
+    "fuente": "Walstra 2006"
+  },
+  {
+    "id": "regla_009",
+    "titulo": "Verificar madurezRegulatoria antes de exportar",
+    "aplica_a": [
+      "todos"
+    ],
+    "texto": "Aditivos nivel 7-8 requieren sustitución. Niveles 4-6 requieren validación específica mercado destino.",
+    "fuente": "Keif Organics v2.3"
+  },
+  {
+    "id": "regla_010",
+    "titulo": "Sinergia stevia+sucralosa 60:40",
+    "aplica_a": [
+      "yogur_light",
+      "manjar_light"
+    ],
+    "texto": "Mejor perfil sensorial y 42% ahorro de costo vs stevia sola.",
+    "fuente": "Porto Nunes 2015"
+  }
+]

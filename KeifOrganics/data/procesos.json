@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "nombre": "Pasteurización HTST",
+    "tipo": "térmico",
+    "parametros": "72-75°C por 15-20 segundos",
+    "aditivos_punto_adicion": "Post-pasteurización para sensibles; pre-pasteurización para estables",
+    "equipos": "Intercambiador de calor de placas, desairador, homogeneizador",
+    "tiempo": "20-30 segundos",
+    "temperatura": "72-75°C"
+  },
+  {
+    "id": 2,
+    "nombre": "Uperización UHT",
+    "tipo": "térmico",
+    "parametros": "135-150°C por 2-4 segundos, enfriamiento rápido",
+    "aditivos_punto_adicion": "Pre-UHT para termoestables (carrageninas, almidones modificados); post-UHT para termosensibles (vitaminas, probióticos)",
+    "equipos": "Intercambiador tubular o de placas, sistema de llenado aséptico",
+    "tiempo": "2-4 segundos",
+    "temperatura": "135-150°C"
+  },
+  {
+    "id": 3,
+    "nombre": "Estandarización de leche",
+    "tipo": "mecánico",
+    "parametros": "Ajuste de grasa a 0.5-3.5%, proteína 3.0-3.5%",
+    "aditivos_punto_adicion": "Pre-estandarización: lecitina para emulsión; pre-pasteurización: estabilizantes",
+    "equipos": "Separadora centrífuga, tanques de mezcla, básculas",
+    "tiempo": "30-60 minutos",
+    "temperatura": "50-60°C"
+  },
+  {
+    "id": 4,
+    "nombre": "Inoculación de cultivos",
+    "tipo": "biológico",
+    "parametros": "2-3% cultivo láctico, 42-43°C",
+    "aditivos_punto_adicion": "Pre-inoculación: cultivos; post-coagulación: conservantes",
+    "equipos": "Tanque de inoculación, liofilizador de cultivos, agitador",
+    "tiempo": "5-15 minutos",
+    "temperatura": "42-43°C"
+  },
+  {
+    "id": 5,
+    "nombre": "Fermentación láctica",
+    "tipo": "biológico",
+    "parametros": "42-43°C por 4-6 horas, pH final 4.5-4.6",
+    "aditivos_punto_adicion": "Pre-fermentación: estabilizantes; post-fermentación: colorantes, saborizantes, conservantes",
+    "equipos": "Tanques de fermentación, control de pH, sistema de enfriamiento",
+    "tiempo": "4-6 horas",
+    "temperatura": "42-43°C"
+  },
+  {
+    "id": 6,
+    "nombre": "Concentración por ultrafiltración",
+    "tipo": "mecánico",
+    "parametros": "Membranas 10-100 kDa, concentración 2-5x",
+    "aditivos_punto_adicion": "Pre-filtración: estabilizantes termoestables; post: estabilizantes sensibles",
+    "equipos": "Equipo de ultrafiltración, bombas de alta presión, membranas",
+    "tiempo": "2-4 horas",
+    "temperatura": "50-55°C"
+  },
+  {
+    "id": 7,
+    "nombre": "Homogeneización",
+    "tipo": "mecánico",
+    "parametros": "Presión 150-200 bar, 2 etapas, 60-70°C",
+    "aditivos_punto_adicion": "Pre-homogeneización: emulsionantes (lecitina, monoglicéridos)",
+    "equipos": "Homogeneizador de alta presión, válvulas 2 etapas",
+    "tiempo": "Continuo",
+    "temperatura": "60-70°C"
+  },
+  {
+    "id": 8,
+    "nombre": "Coagulación enzimática",
+    "tipo": "biológico",
+    "parametros": "Cuajo 0.02-0.03%, 32-35°C, pH 6.4-6.6, 30-45 min",
+    "aditivos_punto_adicion": "Pre-coagulación: cloruro de calcio, cultivos; post: colorantes, conservantes",
+    "equipos": "Tina de cuajado, liras de corte, control de temperatura",
+    "tiempo": "30-45 minutos",
+    "temperatura": "32-35°C"
+  },
+  {
+    "id": 9,
+    "nombre": "Desuerado",
+    "tipo": "mecánico",
+    "parametros": "Corte de cuajada, agitación, separación de suero",
+    "aditivos_punto_adicion": "Post-desuerado: sal, conservantes en superficie",
+    "equipos": "Tina de desuerado, filtros, bombas de suero",
+    "tiempo": "1-3 horas",
+    "temperatura": "35-40°C"
+  },
+  {
+    "id": 10,
+    "nombre": "Prensado",
+    "tipo": "mecánico",
+    "parametros": "Presión 0.5-5 kg/cm², 2-12 horas",
+    "aditivos_punto_adicion": "Pre-prensado: cultivos, sal; post-prensado: recubrimientos",
+    "equipos": "Prensa neumática o hidráulica, moldes",
+    "tiempo": "2-12 horas",
+    "temperatura": "ambiente"
+  },
+  {
+    "id": 11,
+    "nombre": "Filatura (Pasta filata)",
+    "tipo": "térmico-mecánico",
+    "parametros": "Inmersión en agua 70-80°C, estiramiento",
+    "aditivos_punto_adicion": "Pre-filatura: sales fundentes; post: salmuera con conservantes",
+    "equipos": "Tina de filatura, moldeadora, enfriadora",
+    "tiempo": "5-15 minutos",
+    "temperatura": "70-80°C"
+  },
+  {
+    "id": 12,
+    "nombre": "Maduración de quesos",
+    "tipo": "biológico",
+    "parametros": "4-20°C, 85-95% HR, 2 semanas a 24 meses",
+    "aditivos_punto_adicion": "Pre-maduración: cultivos secundarios, recubrimientos con antimicrobianos",
+    "equipos": "Cámara de maduración, control de HR, ventilación",
+    "tiempo": "2 semanas a 24 meses",
+    "temperatura": "4-20°C"
+  },
+  {
+    "id": 13,
+    "nombre": "Fusión de queso procesado",
+    "tipo": "térmico-mecánico",
+    "parametros": "75-95°C, 4-8 minutos, agitación constante",
+    "aditivos_punto_adicion": "Durante fusión: sales fundentes (citratos, fosfatos), emulsionantes",
+    "equipos": "Marmita de fusión, homogeneizador, envasadora",
+    "tiempo": "4-8 minutos",
+    "temperatura": "75-95°C"
+  },
+  {
+    "id": 14,
+    "nombre": "Pasteurización y maduración de mezcla de helado",
+    "tipo": "térmico",
+    "parametros": "Pasteurización 80°C por 25 s, maduración 4°C por 4-24 horas",
+    "aditivos_punto_adicion": "Pre-pasteurización: estabilizantes termoestables; pre-maduración: emulsionantes, colorantes",
+    "equipos": "Pasteurizador de mezcla, tanques de maduración refrigerados",
+    "tiempo": "4-24 horas",
+    "temperatura": "4°C"
+  },
+  {
+    "id": 15,
+    "nombre": "Congelación y batido de helado",
+    "tipo": "térmico-mecánico",
+    "parametros": "Batido a -5 a -7°C, congelación final -30°C",
+    "aditivos_punto_adicion": "Pre-batido: estabilizantes; post: saborizantes, colorantes en cobertura",
+    "equipos": "Mantecadora, endurecedor, túnel de congelación",
+    "tiempo": "8-15 minutos",
+    "temperatura": "-5 a -30°C"
+  }
+]
